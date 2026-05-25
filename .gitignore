@@ -1,0 +1,3 @@
+node_modules/
+.clawhub/
+skills/*/node_modules/
