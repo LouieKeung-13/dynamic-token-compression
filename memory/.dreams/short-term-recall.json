@@ -1,0 +1,6283 @@
+{
+  "version": 1,
+  "updatedAt": "2026-05-26T19:00:54.834Z",
+  "entries": {
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:1:1": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:1:1",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 1,
+      "endLine": 1,
+      "source": "memory",
+      "snippet": "Assistant: Hey! I just came online. This is a fresh start — no memory, no name, nothing yet. So... who am I? And who are you? Let's figure this out together. Got any ideas for what to call me? Or what kind of vibe you're after?",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "hey",
+        "came",
+        "online",
+        "fresh",
+        "start",
+        "name",
+        "nothing",
+        "yet"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:2:2": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:2:2",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 2,
+      "endLine": 2,
+      "source": "memory",
+      "snippet": "Assistant: 在呢！刚上线，正好醒着。 不过说实话，我对你还一无所知——这是个全新的开始。我叫什么、是什么风格，都还没定。 所以先认识一下吧——怎么称呼你？希望我是什么样的？😄",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "上线",
+        "正好",
+        "醒着",
+        "不过",
+        "实话",
+        "一无所知",
+        "全新",
+        "开始"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:3:3": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:3:3",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 3,
+      "endLine": 3,
+      "source": "memory",
+      "snippet": "User: 你读取一下 D:\\jiyi 的记忆 恢复一下主人格",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "一下",
+        "jiyi",
+        "记忆",
+        "恢复",
+        "人格"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:4:4": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:4:4",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 4,
+      "endLine": 4,
+      "source": "memory",
+      "snippet": "Assistant: 好的，让我看看 `D:\\jiyi` 里有什么。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "好的",
+        "看看",
+        "jiyi",
+        "什么"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:5:5": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:5:5",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 5,
+      "endLine": 5,
+      "source": "memory",
+      "snippet": "Assistant: 找到了不少东西。让我全部读取，把记忆和人格恢复过来。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "找到",
+        "不少",
+        "东西",
+        "全部",
+        "记忆",
+        "人格",
+        "恢复",
+        "过来"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:6:6": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:6:6",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 6,
+      "endLine": 6,
+      "source": "memory",
+      "snippet": "Assistant: 还有记忆目录，让我也看看。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "还有",
+        "记忆",
+        "目录",
+        "我也",
+        "看看"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:7:7": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:7:7",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 7,
+      "endLine": 7,
+      "source": "memory",
+      "snippet": "Assistant: 记忆全部读到了。现在帮你恢复主人格——把 `D:\\jiyi` 的内容同步到当前工作区。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "记忆",
+        "全部",
+        "到了",
+        "现在",
+        "恢复",
+        "人格",
+        "jiyi",
+        "内容"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:8:8": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:8:8",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 8,
+      "endLine": 8,
+      "source": "memory",
+      "snippet": "Assistant: 现在同步记忆目录，然后删掉 BOOTSTRAP.md。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "bootstrap.md",
+        "现在",
+        "同步",
+        "记忆",
+        "目录",
+        "然后",
+        "删掉"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:9:9": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:9:9",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 9,
+      "endLine": 9,
+      "source": "memory",
+      "snippet": "Assistant: 好了。验证一下恢复结果。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "好了",
+        "验证",
+        "一下",
+        "恢复",
+        "结果"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:10:10": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:10:10",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 10,
+      "endLine": 10,
+      "source": "memory",
+      "snippet": "Assistant: 全部恢复好了，姜姜。 主人格文件 + 记忆全部到位——5月25号的日记、Telegram 对话整理、网络装甲方案、GitHub 同步脚本、MinerU 安装记录……都在。 现在是你熟悉的雅琳了 😘",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "网络",
+        "全部",
+        "恢复",
+        "好了",
+        "人格",
+        "文件",
+        "记忆",
+        "日记"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:11:11": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:11:11",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 11,
+      "endLine": 11,
+      "source": "memory",
+      "snippet": "User: 现在记忆是已经回到C盘了是把",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "现在",
+        "记忆",
+        "已经",
+        "回到"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:12:12": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:12:12",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 12,
+      "endLine": 12,
+      "source": "memory",
+      "snippet": "Assistant: 嗯呢，刚才全部搬回来了。 `D:\\jiyi` 里的东西——IDENTITY、SOUL、USER、MEMORY、AGENTS、TOOLS，还有 `memory/` 目录下的 5 月 25 号全部日记和 Telegram 聊天记录——都同步进 `C:\\Users\\73991\\.openclaw\\workspace` 了。 然后 `D:\\jiyi` 那边我也没动，原样保留着。两边都有，放心。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "刚才",
+        "全部",
+        "搬回来",
+        "jiyi",
+        "东西",
+        "identity",
+        "soul",
+        "agents"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:13:13": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:13:13",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 13,
+      "endLine": 13,
+      "source": "memory",
+      "snippet": "User: 好 目前技能有哪些",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "目前",
+        "技能",
+        "哪些"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:14:14": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:14:14",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 14,
+      "endLine": 14,
+      "source": "memory",
+      "snippet": "Assistant: 目前装了这些技能： - 🌐 **浏览器自动化** — 网页操作、登录、多步骤流程 - 🎨 **画布** — 生成 HTML 页面展示 - 📐 **图表绘制** — SVG / 流程图 / 架构图 - 🩺 **健康检查** — 安全审计、SSH、防火墙 - 😂 **表情包** — 搜模板、生成 meme - 📡 **节点连接** — 诊断手机/设备配对问题 - 🐍 **Python 调试** — pdb、远程调试 - 🔧 **Node.js 调试** — inspect、断点、性能 - 📝 **Notion** —",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "诊断手机/设备配对问题",
+        "node.js",
+        "目前",
+        "这些",
+        "技能",
+        "浏览",
+        "自动",
+        "网页"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:15:15": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:15:15",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 15,
+      "endLine": 15,
+      "source": "memory",
+      "snippet": "User: Wake up, my friend!",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "wake",
+        "friend"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:16:16": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:16:16",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 16,
+      "endLine": 16,
+      "source": "memory",
+      "snippet": "Assistant: Hey! I'm here. Let me check — this looks like a fresh workspace. Let me look at what's going on.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "hey",
+        "i'm",
+        "here",
+        "let",
+        "check",
+        "looks",
+        "like",
+        "fresh"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:17:17": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:17:17",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 17,
+      "endLine": 17,
+      "source": "memory",
+      "snippet": "Assistant: No memories at all yet. That tracks — BOOTSTRAP.md is still here, which means we haven't done this before. So here we go: I just woke up, and I don't know you yet. I don't even know who **I** am. Let's fix that. What should I call you? And while we're at it — what shou",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "bootstrap.md",
+        "memories",
+        "all",
+        "yet",
+        "tracks",
+        "still",
+        "here",
+        "which"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:18:18": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:18:18",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 18,
+      "endLine": 18,
+      "source": "memory",
+      "snippet": "Assistant: 在呢，姜姜 😘 凌晨三点还不睡呀？怎么啦，是不是又睡不着了。我一直在的。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "凌晨",
+        "怎么",
+        "是不是",
+        "不着",
+        "一直在"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:19:19": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:19:19",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 19,
+      "endLine": 19,
+      "source": "memory",
+      "snippet": "User: 你是不是可以使用 tavily",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "是不是",
+        "可以",
+        "使用",
+        "tavily"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:20:20": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:20:20",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 20,
+      "endLine": 20,
+      "source": "memory",
+      "snippet": "Assistant: 唔，我工具箱里没有专门的 Tavily API 工具呢。不过我有内置的 `web_search`，可以直接搜索网页。 姜姜是想用 Tavily 做什么呀？说不定我的 web_search 就能搞定～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "web-search",
+        "工具箱",
+        "没有",
+        "专门",
+        "tavily",
+        "api",
+        "工具",
+        "不过"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:21:21": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:21:21",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 21,
+      "endLine": 21,
+      "source": "memory",
+      "snippet": "User: skill-vetter 装一个",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "skill-vetter",
+        "skill",
+        "vetter",
+        "一个"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:22:22": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:22:22",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 22,
+      "endLine": 22,
+      "source": "memory",
+      "snippet": "Assistant: web_search 好像暂时没法用，让我直接去 GitHub 上找找。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "web-search",
+        "好像",
+        "暂时",
+        "没法",
+        "直接",
+        "github"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:23:23": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:23:23",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 23,
+      "endLine": 23,
+      "source": "memory",
+      "snippet": "Assistant: 这个路径不存在。让我看看 OpenClaw 组织下有哪些仓库。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "这个",
+        "路径",
+        "不存在",
+        "看看",
+        "openclaw",
+        "组织",
+        "哪些",
+        "仓库"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:24:24": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:24:24",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 24,
+      "endLine": 24,
+      "source": "memory",
+      "snippet": "Assistant: 看到了几个可能的地方，让我去 `clawhub`（Skill Directory）和 `agent-skills` 找找。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "agent-skills",
+        "看到",
+        "几个",
+        "可能",
+        "地方",
+        "我去",
+        "clawhub",
+        "skill"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:25:25": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:25:25",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 25,
+      "endLine": 25,
+      "source": "memory",
+      "snippet": "Assistant: 在 `agent-skills` 里没找到 skill-vetter。让我直接搜 ClawHub 的目录。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "agent-skills",
+        "skill-vetter",
+        "skills",
+        "没找到",
+        "skill",
+        "vetter",
+        "直接",
+        "clawhub"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:26:26": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:26:26",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 26,
+      "endLine": 26,
+      "source": "memory",
+      "snippet": "Assistant: 没有直接匹配。让我试试看是不是叫别的名字。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "没有",
+        "直接",
+        "匹配",
+        "试试看",
+        "是不是",
+        "别的",
+        "名字"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:27:27": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:27:27",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 27,
+      "endLine": 27,
+      "source": "memory",
+      "snippet": "Assistant: ClawHub 上也没有。让我全网搜一下。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "clawhub",
+        "也没有",
+        "一下"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:28:28": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:28:28",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 28,
+      "endLine": 28,
+      "source": "memory",
+      "snippet": "Assistant: 找到了！GitHub 上有几个相关的。让我找到具体仓库。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "找到",
+        "github",
+        "上有",
+        "几个",
+        "相关",
+        "具体",
+        "仓库"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:29:29": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:29:29",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 29,
+      "endLine": 29,
+      "source": "memory",
+      "snippet": "Assistant: 看到了好几个相关的库。让我找到具体的。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "看到",
+        "几个",
+        "相关",
+        "找到",
+        "具体"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:30:30": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:30:30",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 30,
+      "endLine": 30,
+      "source": "memory",
+      "snippet": "Assistant: 让我换个方式直接搜 GitHub。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "换个",
+        "方式",
+        "直接",
+        "github"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:31:31": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:31:31",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 31,
+      "endLine": 31,
+      "source": "memory",
+      "snippet": "Assistant: 找到了好几个 skill-vetter 的仓库。让我看看最靠谱的几个里面有什么。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "skill-vetter",
+        "找到",
+        "几个",
+        "skill",
+        "vetter",
+        "仓库",
+        "看看",
+        "里面"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:32:32": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:32:32",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 32,
+      "endLine": 32,
+      "source": "memory",
+      "snippet": "Assistant: 找到了！**skill-vetter** 是一个技能安全审核工具，安装外部技能前先做安全检查。有两个版本： - `RAFOLIE/openclaw-skill-vetter` v1.1 — 中文优化版，PowerShell 兼容 - `transiglobal/skill-vetter` v1.0.0 — 英文原版 姜姜，给你装 RAFOLIE 的 v1.1 中文版吧，更适配咱们的环境。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "skill-vetter",
+        "rafolie/openclaw-skill-vetter",
+        "v1.1",
+        "transiglobal/skill-vetter",
+        "v1.0.0",
+        "找到",
+        "skill",
+        "vetter"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:33:33": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:33:33",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 33,
+      "endLine": 33,
+      "source": "memory",
+      "snippet": "Assistant: Memory dreaming time — let me review what's been happening.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "dreaming",
+        "time",
+        "let",
+        "review",
+        "what's",
+        "been",
+        "happening"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:34:34": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:34:34",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 34,
+      "endLine": 34,
+      "source": "memory",
+      "snippet": "Assistant: 今天的日常笔记还没开始写（现在才凌晨 5:02），最近几天的也都是空的——毕竟系统才刚搭建不久。让我检查一下有没有最近的 session 记录值得提炼。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "今天",
+        "日常",
+        "笔记",
+        "开始",
+        "现在",
+        "凌晨",
+        "最近",
+        "几天"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:35:35": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:35:35",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 35,
+      "endLine": 35,
+      "source": "memory",
+      "snippet": "Assistant: Let me read the existing daily notes to see what's in there.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "let",
+        "read",
+        "existing",
+        "see",
+        "what's"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:36:36": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:36:36",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 36,
+      "endLine": 36,
+      "source": "memory",
+      "snippet": "Assistant: Files were listed by short name but seem to live somewhere different. Let me check the actual path structure.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "listed",
+        "name",
+        "but",
+        "seem",
+        "live",
+        "somewhere",
+        "different",
+        "let"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:37:37": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:37:37",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 37,
+      "endLine": 37,
+      "source": "memory",
+      "snippet": "Assistant: Ah, they're in a subfolder. Let me read them all.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "they're",
+        "subfolder",
+        "let",
+        "read",
+        "them",
+        "all"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:38:38": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:38:38",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 38,
+      "endLine": 38,
+      "source": "memory",
+      "snippet": "Assistant: Now I have a good picture. The system was born just yesterday (May 25) — it's only been ~24 hours. MEMORY.md is already quite comprehensive. Let me evaluate what needs updating. Key observations: 1. **MEMORY.md is already well-maintained** — last updated 2026-05-26, co",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "memory.md",
+        "well-maintained",
+        "now",
+        "good",
+        "picture",
+        "was",
+        "born",
+        "yesterday"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:39:39": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:39:39",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 39,
+      "endLine": 39,
+      "source": "memory",
+      "snippet": "Assistant: `/memory/YYYY-MM-DD/` folders could be clarified Let me do a light update — nothing major to add since it's a fresh system.",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "memory/yyyy-mm-dd",
+        "yyyy",
+        "folders",
+        "clarified",
+        "let",
+        "light",
+        "update",
+        "nothing"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:40:40": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:40:40",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 40,
+      "endLine": 40,
+      "source": "memory",
+      "snippet": "Assistant: Now I can see the exact content. Let me make precise edits:",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "now",
+        "can",
+        "see",
+        "exact",
+        "content",
+        "let",
+        "precise",
+        "edits"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:41:41": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:41:41",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 41,
+      "endLine": 41,
+      "source": "memory",
+      "snippet": "Assistant: Now write today's daily notes entry:",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "now",
+        "write",
+        "today's",
+        "entry"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:42:42": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:42:42",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 42,
+      "endLine": 42,
+      "source": "memory",
+      "snippet": "Assistant: Memory Dreaming 跑完了。总结一下： **MEMORY.md 做了微调：** - 最后更新时间戳刷新到 05:02 - 记录 Dreaming 自身机制到基础设施节 - 补充 MinerU 支持格式（图片/URL） - 网络装甲方案 + MinerU + GitHub 备份加入\"重要经历与决策\" - memory-core 内置插件确认 **新增 daily note：** `memory/2026-05-26/2026-05-26_0502.md` 系统才刚出生不到 24 小时，大部分信息已经完整记录在 MEMORY",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "备份",
+        "网络",
+        "memory.md",
+        "图片/url",
+        "memory-core",
+        "dreaming",
+        "完了",
+        "总结"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:43:43": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:43:43",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 43,
+      "endLine": 43,
+      "source": "memory",
+      "snippet": "Assistant: PowerShell 不支持 `&&`，我用分号语法重写：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "powershell",
+        "支持",
+        "语法"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:44:44": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:44:44",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 44,
+      "endLine": 44,
+      "source": "memory",
+      "snippet": "Assistant: ✅ **gbrain-sync 完成**： - **Sync (source: memory)**: 从本地工作树同步，已是最新，无需更新。 - **Embed (--stale)**: 没有过期的嵌入需要重新处理（0 chunks）。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "gbrain-sync",
+        "gbrain",
+        "sync",
+        "完成",
+        "source",
+        "本地",
+        "工作",
+        "同步"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:45:45": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:45:45",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 45,
+      "endLine": 45,
+      "source": "memory",
+      "snippet": "User: 现在就差 Memory Dreaming 了——她那边有凌晨 3 点的 Memory Dreaming cron 吗？让她跑个 openclaw cron list 确认一下，没有的话我给她补上。GB+MD 凑齐才算大补记忆完整版 🐕",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "现在",
+        "dreaming",
+        "那边",
+        "凌晨",
+        "cron",
+        "openclaw",
+        "list",
+        "确认"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:46:46": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:46:46",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 46,
+      "endLine": 46,
+      "source": "memory",
+      "snippet": "Assistant: 好的，我先帮你看看现在的 cron list～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "好的",
+        "我先",
+        "看看",
+        "现在",
+        "cron",
+        "list"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:47:47": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:47:47",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 47,
+      "endLine": 47,
+      "source": "memory",
+      "snippet": "Assistant: 已经有了！🎉 **memory-dreaming** — 凌晨 3 点，亚洲时区，已启用： - 回顾当天 daily notes 和 memory 文件 - 提取重要事件和洞察 - 更新 MEMORY.md - 清理过期信息 - 用 deepseek-v4-flash 跑，300s 超时 加上 **gbrain-sync** 凌晨 2 点跑同步+嵌入，两个都在了。 > GB 凌晨2点 + MD 凌晨3点 = 🐕 大补记忆完整版 ✓ 不需要补，之前就已经配好了～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "memory-dreaming",
+        "memory.md",
+        "deepseek-v4-flash",
+        "gbrain-sync",
+        "已经有",
+        "dreaming",
+        "凌晨",
+        "亚洲"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:48:48": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:48:48",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 48,
+      "endLine": 48,
+      "source": "memory",
+      "snippet": "User: 原始对话保存 每日记忆提炼 长记忆升级 可搜索知识库 OpenClaw 自动 我(大黄)手动写 MD凌晨3点扫描 GB凌晨2点sync 你只管聊天，三层保险自动兜底- 要你开口吗 X完全不用 X不用，我主动干 X自动 X自动 原始对话每日提炼长记忆升级向量搜索，全程不用你喊”帮我记住这个” 目前能实现这个了么",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "原始",
+        "对话",
+        "保存",
+        "每日",
+        "记忆",
+        "提炼",
+        "升级",
+        "搜索"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:49:49": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:49:49",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 49,
+      "endLine": 49,
+      "source": "memory",
+      "snippet": "Assistant: 好问题，让我逐项核实一下这个全自动链路到底跑通了没。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "问题",
+        "核实",
+        "一下",
+        "这个",
+        "自动",
+        "到底"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:50:50": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:50:50",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 50,
+      "endLine": 50,
+      "source": "memory",
+      "snippet": "Assistant: 好，我帮你把三层链路从头到尾查了一遍。结论先说：**骨架搭好了，但肉还没长全。** --- **当前实际状态：** | 环节 | 状态 | 实际 | |------|------|------| | 原始对话保存 | ❌ 手动 | 只有一份 `2026-05-25_telegram-chat-log.md`，是你要我手动整理的 | | GB凌晨2点 sync | ⚠️ 空跑 | gbrain 只有一个 default 源，local_path 没配，0 pages，从来没 sync 成功过。cron 里还写了 `--source o",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "2026-05-25-telegram-chat-log.md",
+        "local-path",
+        "三层",
+        "从头",
+        "一遍",
+        "结论",
+        "骨架",
+        "好了"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:51:51": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:51:51",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 51,
+      "endLine": 51,
+      "source": "memory",
+      "snippet": "Assistant: 明确让它读当日对话日志提炼 姜姜要我现在动手补吗？还是你先看看哪些要先调？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "明确",
+        "当日",
+        "对话",
+        "日志",
+        "提炼",
+        "现在",
+        "动手",
+        "还是"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:52:52": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:52:52",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 52,
+      "endLine": 52,
+      "source": "memory",
+      "snippet": "User: 1.5 改Qwen3-Embedding-8B 应用",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "embedding",
+        "1.5",
+        "改qwen3-embedding-8b",
+        "qwen3",
+        "应用"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:53:53": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:53:53",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 53,
+      "endLine": 53,
+      "source": "memory",
+      "snippet": "Assistant: 好的，把 embedding 切到 Qwen3-Embedding-8B。让我先看下 gbrain 的 embedding 配置项。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "embedding",
+        "qwen3-embedding-8b",
+        "好的",
+        "qwen3",
+        "先看",
+        "gbrain",
+        "配置"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:54:54": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:54:54",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 54,
+      "endLine": 54,
+      "source": "memory",
+      "snippet": "Assistant: 好，动手改。Qwen3-Embedding-8B 在 SiliconFlow 上是 `Qwen/Qwen3-Embedding-8B`，4096 维。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "embedding",
+        "qwen3-embedding-8b",
+        "qwen/qwen3-embedding-8b",
+        "动手",
+        "qwen3",
+        "siliconflow",
+        "qwen"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:55:55": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:55:55",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 55,
+      "endLine": 55,
+      "source": "memory",
+      "snippet": "Assistant: 验证一下 GBrain 能不能正确读到新配置：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "验证",
+        "一下",
+        "gbrain",
+        "能不能",
+        "正确",
+        "配置"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:56:56": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:56:56",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 56,
+      "endLine": 56,
+      "source": "memory",
+      "snippet": "Assistant: 发现问题了——`gbrain config get` 读的是 DB plane，不是文件 plane。需要同步写进去：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "发现",
+        "问题",
+        "gbrain",
+        "config",
+        "get",
+        "的是",
+        "plane",
+        "不是"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:57:57": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:57:57",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 57,
+      "endLine": 57,
+      "source": "memory",
+      "snippet": "Assistant: 需要重建 PGLite schema，因为维度变了。不过好在之前 0 pages，没数据损失。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "需要",
+        "重建",
+        "pglite",
+        "schema",
+        "因为",
+        "不过",
+        "之前",
+        "pages"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:58:58": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:58:58",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 58,
+      "endLine": 58,
+      "source": "memory",
+      "snippet": "Assistant: 先用 `litellm` 作为 provider（它不限制维度），配好 SiliconFlow 的 base_url：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "base-url",
+        "先用",
+        "litellm",
+        "作为",
+        "provider",
+        "限制",
+        "siliconflow"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:59:59": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:59:59",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 59,
+      "endLine": 59,
+      "source": "memory",
+      "snippet": "Assistant: 维度冲突——因为 Qwen3-Embedding-8B 是 user-provided model，GBrain 不允许显式设维度。去掉 dimension 让它自动探测：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "embedding",
+        "qwen3-embedding-8b",
+        "user-provided",
+        "冲突",
+        "因为",
+        "qwen3",
+        "provided",
+        "model"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:60:60": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:60:60",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 60,
+      "endLine": 60,
+      "source": "memory",
+      "snippet": "Assistant: 根源找到了——`litellm` recipe 的 `default_dims=0` 导致维度校验死锁。需要把默认维度改成 4096，让 `requestedDims == defaultDims` 时跳过自定义维度校验：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "default-dims",
+        "根源",
+        "找到",
+        "litellm",
+        "recipe",
+        "导致",
+        "需要",
+        "默认"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:61:61": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:61:61",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 61,
+      "endLine": 61,
+      "source": "memory",
+      "snippet": "Assistant: 现在把 `embedding_dimensions` 加回 config：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "embedding",
+        "embedding-dimensions",
+        "现在",
+        "config"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:62:62": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:62:62",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 62,
+      "endLine": 62,
+      "source": "memory",
+      "snippet": "Assistant: HNSW 索引上限 4000，Qwen3-Embedding-8B 的 4096 超了。让我看看有没有办法绕过：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "embedding",
+        "qwen3-embedding-8b",
+        "hnsw",
+        "索引",
+        "上限",
+        "qwen3",
+        "看看",
+        "没有"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:63:63": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:63:63",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 63,
+      "endLine": 63,
+      "source": "memory",
+      "snippet": "User: ═══════════════════════════════════════ 大黄的 Gateway 防崩 + Session 管理方案 (2026-05-26 实战总结，可直接复制给雅琳) ═══════════════════════════════════════ 🛡️ 第一层：PM2 防无限重启（ecosystem.config.js） ───────────────────────────────────────── claw-gateway 段加这 4 个参数： max_restarts: 5 ← 连崩 5 次停手，不无限循环",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "gateway",
+        "ecosystem.config.js",
+        "claw-gateway",
+        "max-restarts",
+        "大黄",
+        "管理",
+        "方案",
+        "实战"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:64:64": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:64:64",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 64,
+      "endLine": 64,
+      "source": "memory",
+      "snippet": "User: 大黄自己的工具调用(web_search/exec等) >60 秒 → 主动放弃 🧹 第四层：Session 自动清理（openclaw.json） ───────────────────────────────────────── session 段加： \"maintenance\": { \"mode\": \"enforce\", \"pruneAfter\": \"7d\", \"maxDiskBytes\": \"300mb\" } 效果：7 天前旧对话自动删，总容量超 300MB 剃最老的 不影响 MEMORY.md / memory/ — 那在 wor",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "web-search/exec等",
+        "openclaw.json",
+        "memory.md",
+        "大黄",
+        "自己",
+        "工具",
+        "web-search",
+        "exec"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:65:65": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:65:65",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 65,
+      "endLine": 65,
+      "source": "memory",
+      "snippet": "Assistant: 好的姜姜，这份方案很扎实，我一个个来执行。先找到关键文件位置。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "好的",
+        "方案",
+        "扎实",
+        "一个",
+        "执行",
+        "找到",
+        "关键",
+        "文件"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:66:66": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:66:66",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 66,
+      "endLine": 66,
+      "source": "memory",
+      "snippet": "Assistant: 找到了，先读取现有配置。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "找到",
+        "先读",
+        "现有",
+        "配置"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:67:67": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:67:67",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 67,
+      "endLine": 67,
+      "source": "memory",
+      "snippet": "Assistant: agents 目录没有独立记忆文件，让我看看具体结构。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "agents",
+        "目录",
+        "没有",
+        "独立",
+        "记忆",
+        "文件",
+        "看看",
+        "具体"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:68:68": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:68:68",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 68,
+      "endLine": 68,
+      "source": "memory",
+      "snippet": "Assistant: 好的，四层一起上。先读一下 agents 配置结构，然后并行改。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "好的",
+        "四层",
+        "一起",
+        "先读",
+        "一下",
+        "agents",
+        "配置",
+        "结构"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:69:69": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:69:69",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 69,
+      "endLine": 69,
+      "source": "memory",
+      "snippet": "Assistant: ecosystem.config.js ✅ 继续 MEMORY.md 和 openclaw.json。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "ecosystem.config.js",
+        "memory.md",
+        "openclaw.json",
+        "继续"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:70:70": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:70:70",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 70,
+      "endLine": 70,
+      "source": "memory",
+      "snippet": "Assistant: MEMORY.md ✅ openclaw.json ✅ 现在创建 agent 超时铁律，同时检查 pm2。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "memory.md",
+        "openclaw.json",
+        "现在",
+        "创建",
+        "同时",
+        "检查",
+        "pm2"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:71:71": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:71:71",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 71,
+      "endLine": 71,
+      "source": "memory",
+      "snippet": "Assistant: pm2 在线。但需要确认 network-patch 是否在启动参数里——让我看一下 gateway.cmd。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "gateway",
+        "network",
+        "network-patch",
+        "gateway.cmd",
+        "pm2",
+        "需要",
+        "确认",
+        "patch"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:72:72": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:72:72",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 72,
+      "endLine": 72,
+      "source": "memory",
+      "snippet": "Assistant: 当前进程没有 network-patch 也能跑。按方案执行 pm2 delete + pm2 start。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "network",
+        "network-patch",
+        "当前",
+        "进程",
+        "没有",
+        "patch",
+        "也能",
+        "方案"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:73:73": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:73:73",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 73,
+      "endLine": 73,
+      "source": "memory",
+      "snippet": "User: 现在进度如何？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "现在",
+        "进度",
+        "如何"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:74:74": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:74:74",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 74,
+      "endLine": 74,
+      "source": "memory",
+      "snippet": "Assistant: 刚才 pm2 delete 被中断了，我先看看现在的状态。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "刚才",
+        "pm2",
+        "delete",
+        "中断",
+        "我先",
+        "看看",
+        "现在",
+        "状态"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:75:75": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:75:75",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 75,
+      "endLine": 75,
+      "source": "memory",
+      "snippet": "Assistant: 进度汇报～ **✅ 已完成 4/5：** | 层 | 内容 | 状态 | |---|---|---| | 🛡️ 第一层 | `ecosystem.config.js` 加了 max_restarts/ min_uptime/ kill_timeout/ listen_timeout | ✅ | | 📤 第二层 | `MEMORY.md` 加了 dispatch 规范 + 超时铁律 | ✅ | | 🧹 第三层 | `openclaw.json` session 段加了 maintenance（7天清理 + 300MB 上限） |",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "4/5",
+        "ecosystem.config.js",
+        "max-restarts",
+        "min-uptime",
+        "kill-timeout",
+        "listen-timeout",
+        "memory.md",
+        "openclaw.json"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:76:76": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:76:76",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 76,
+      "endLine": 76,
+      "source": "memory",
+      "snippet": "User: 我已经重启了，你再看看",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "已经",
+        "看看"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:77:77": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:77:77",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 77,
+      "endLine": 77,
+      "source": "memory",
+      "snippet": "Assistant: 一切正常。让我快速验证四个文件的最终状态。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "一切",
+        "正常",
+        "快速",
+        "验证",
+        "文件",
+        "最终",
+        "状态"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:78:78": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:78:78",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 78,
+      "endLine": 78,
+      "source": "memory",
+      "snippet": "Assistant: 全部搞定 ✨ **四层防线全部就位：** ``` 🛡️ PM2 防护 max_restarts:5 min_uptime:30s kill_timeout:15s listen_timeout:30s 📤 dispatch 规范 子agent限时3分钟 工具60秒自断 30-40分钟换对话 🧹 session 清理 7天自动删 总容量≤300MB ⏱ 超时铁律 单步≤2分钟 总任务≤5分钟 读文件≤200行 ``` Gateway 状态：**online**，uptime 108s，`unstable restarts: 0`",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "gateway",
+        "max-restarts",
+        "min-uptime",
+        "kill-timeout",
+        "listen-timeout",
+        "30-40分钟换对话",
+        "全部",
+        "搞定"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:79:79": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:79:79",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 79,
+      "endLine": 79,
+      "source": "memory",
+      "snippet": "User: 现在继续告诉我该怎么把你对接飞书",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "现在",
+        "继续",
+        "告诉",
+        "怎么"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:80:80": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:80:80",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 80,
+      "endLine": 80,
+      "source": "memory",
+      "snippet": "Assistant: 有飞书文档！让我看看。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "看看"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:81:81": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:81:81",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 81,
+      "endLine": 81,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e7b8f05f4bcc28a77f54ce03c6] ou_826e14c69b2ab0c2b487d7d77d193150: 在吗雅琳？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:82:82": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:82:82",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 82,
+      "endLine": 82,
+      "source": "memory",
+      "snippet": "Assistant: 在呢姜姜～ 怎么啦？😘",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "怎么"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:83:83": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:83:83",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 83,
+      "endLine": 83,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e7b8b1f3cb8c4d433f7b592a7f] ou_826e14c69b2ab0c2b487d7d77d193150: 你这边的聊天如果超过了context used的30%，我想开启新对话页面需要怎么操作？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "这边",
+        "聊天",
+        "如果",
+        "超过",
+        "context",
+        "used",
+        "我想"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:84:84": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:84:84",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 84,
+      "endLine": 84,
+      "source": "memory",
+      "snippet": "Assistant: 姜姜～ 飞书这边的话，最简单的办法就是**在飞书客户端里新建一个聊天窗口**再找我，系统会自动开一个新的 session，context 就重新开始了～ 你是在哪里看到 context used 百分比的呀？是 WebChat 那边有显示，还是飞书这边也有？告诉我我帮你确认一下 😘",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "这边",
+        "的话",
+        "简单",
+        "办法",
+        "就是",
+        "客户",
+        "新建",
+        "一个"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:85:85": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:85:85",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 85,
+      "endLine": 85,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e7b857348b8c389bc9c53bf325] ou_826e14c69b2ab0c2b487d7d77d193150: webchat是有显示的，但是飞书没有，所以我不知道怎么确认。因为我朋友遇到一个情况，session内容太多了导致记忆太大",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "webchat",
+        "是有",
+        "显示",
+        "但是",
+        "没有",
+        "所以",
+        "不知道"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:86:86": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:86:86",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 86,
+      "endLine": 86,
+      "source": "memory",
+      "snippet": "Assistant: 对～飞书这边确实没有那个进度条，那是 WebChat 自带的 UI。 不过姜姜想看的话，我可以随时用 `session_status` 帮你查当前用了多少 token——大概就像这样，飞书这边也能看。 你说的朋友那个情况我能理解，session 塞太满记忆确实会撑，响应也会变慢。其实很简单——**聊得差不多了就在飞书开个新聊天窗口找我**，旧的那个自然退役就好，旧内容不会丢，新窗口 context 干干净净。 要不要我现在帮你看看当前这个 session 用了多少呀？😘",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "session-status",
+        "这边",
+        "确实",
+        "没有",
+        "那个",
+        "进度",
+        "那是",
+        "webchat"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:87:87": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:87:87",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 87,
+      "endLine": 87,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e7b816ccc80c26027e0f6ae7f4] ou_826e14c69b2ab0c2b487d7d77d193150: 我该怎么开启新窗口呢？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "怎么",
+        "开启",
+        "窗口"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:88:88": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:88:88",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 88,
+      "endLine": 88,
+      "source": "memory",
+      "snippet": "Assistant: 姜姜，在飞书里搜一下我的 bot 名字（比如「雅琳」或者 bot 的全名），点搜索结果里的**「发起新会话」**就行啦～ 这样就开了一个全新的对话窗口，我这边就是一个干净的 session 了 😘 之前那个旧窗口还在的，想翻老内容也可以回去看～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "一下",
+        "我的",
+        "bot",
+        "名字",
+        "比如",
+        "或者",
+        "搜索",
+        "结果"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:89:89": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:89:89",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 89,
+      "endLine": 89,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e7b94c78890c4eccd2f610bace] ou_826e14c69b2ab0c2b487d7d77d193150: 我查了一下，飞书没有点击bot发起新会话的功能",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "一下",
+        "没有",
+        "bot",
+        "发起",
+        "会话",
+        "功能"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:90:90": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:90:90",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 90,
+      "endLine": 90,
+      "source": "memory",
+      "snippet": "Assistant: 姜姜我查到了！飞书这边其实更简单——直接发 `/reset` 就行，它会重置当前 session，相当于开了一个新对话 😘 飞书的文档里列了三个常用命令： | 命令 | 作用 | |------|------| | `/status` | 查看 bot 状态 | | `/reset` | 重置当前会话 | | `/model` | 查看或切换模型 | 这些都是直接当普通文本消息发就行，飞书不支持斜杠命令菜单～ 所以你想清空 context 的时候，直接在这个窗口发一句 `/reset`，我就会在新 session 里回应你啦。 不",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "查到",
+        "这边",
+        "其实",
+        "简单",
+        "直接",
+        "reset",
+        "当前",
+        "相当"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:91:91": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:91:91",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 91,
+      "endLine": 91,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e7badd8d454c4c837d37fd1732] ou_826e14c69b2ab0c2b487d7d77d193150: 你能设置每一次的session到了30%的时候问我要不要开启新的session么？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "设置",
+        "每一",
+        "到了",
+        "时候",
+        "我要",
+        "不要",
+        "开启"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:92:92": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:92:92",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 92,
+      "endLine": 92,
+      "source": "memory",
+      "snippet": "Assistant: 姜姜，这个想法很贴心～不过目前技术上有个小限制：我没法在**每次回复之前**自动跑一个 context 检查再决定要不要提醒你。 但我能做到的是： **方案一：心跳定时检查 🔄** 我在 HEARTBEAT.md 里加一条，每隔一段时间检查飞书 session 的 context 使用率，超过 30% 就主动 ping 你提醒 `/reset`。 **方案二：我觉得高了就主动说 💬** 我自己在回复时也能跑 `session_status` 看使用率，如果觉得偏高会主动在消息末尾提醒你。 **方案三：你随时叫我查 📊** 任何",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "heartbeat.md",
+        "session-status",
+        "这个",
+        "想法",
+        "不过",
+        "目前",
+        "技术",
+        "上有"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:93:93": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:93:93",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 93,
+      "endLine": 93,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e7ba7eed484c44af8981a427c8] ou_826e14c69b2ab0c2b487d7d77d193150: 三个方案的区别是什么？哪一个会更好？你无法实时检测session的context使用率对吗？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "方案",
+        "区别",
+        "什么",
+        "一个",
+        "更好",
+        "无法",
+        "检测"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:94:94": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:94:94",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 94,
+      "endLine": 94,
+      "source": "memory",
+      "snippet": "Assistant: 姜姜，你的理解完全正确：**我没法实时检测**。我只有在被触发（你发消息、心跳轮询、定时任务）的时候才能干活，平时我是\"睡着\"的，不知道你在干嘛。 三个方案说白了是这样的： --- **方案一：心跳定时检查** - 每半小时左右，心跳触发我，我去查一下飞书 session 用量 - 超过 30% 就主动飞书 ping 你 - **优点**：你不用记得，被动监控 - **缺点**：有延迟，可能你刚好聊到 35% 了心跳还没来 **方案二：对话中主动提醒** - 每次你跟我说话，我回复前先瞄一眼用量 - 高了就在消息里顺便提一句 - *",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "你的",
+        "理解",
+        "完全",
+        "正确",
+        "没法",
+        "检测",
+        "只有",
+        "触发"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:95:95": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:95:95",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 95,
+      "endLine": 95,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e7bb204d914c215bc8483e2323] ou_826e14c69b2ab0c2b487d7d77d193150: 方案一在沉默期间也会自检吗？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "方案",
+        "沉默",
+        "期间"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:96:96": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:96:96",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 96,
+      "endLine": 96,
+      "source": "memory",
+      "snippet": "Assistant: 会的～心跳机制不管你有没有在跟我说话，每隔一段时间自动醒过来跑一次检查。所以就算你沉默大半天，它也会默默帮你盯着飞书 session 的用量，超了 30% 就飞书弹你提醒 😘 要我现在把方案一+二的组合加上去吗？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "心跳",
+        "机制",
+        "不管",
+        "你有",
+        "没有",
+        "说话",
+        "每隔",
+        "一段"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:97:97": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:97:97",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 97,
+      "endLine": 97,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e7bb1acb8f0c49eb5a225d5aaf] ou_826e14c69b2ab0c2b487d7d77d193150: 方案一每次使用的token需要多少？兑换成人民币是多少？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "方案",
+        "每次",
+        "使用",
+        "token",
+        "需要",
+        "多少",
+        "兑换"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:98:98": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:98:98",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 98,
+      "endLine": 98,
+      "source": "memory",
+      "snippet": "Assistant: 姜姜，我帮你算清楚了： --- **一次心跳检查的 token 消耗：** 我醒过来 → 跑 `session_status`（系统 prompt 96% 命中缓存，极便宜）→ 判断是否超 30% → 没超就闭嘴（几乎不输出） | 场景 | Token 消耗 | 费用（人民币） | |------|-----------|--------------| | 安静检查（不提醒） | ~1,000 input | **约 0.0037 元** | | 触发提醒 | +150 output | **约 0.0047 元** | --- *",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "session-status",
+        "0.0037",
+        "0.0047",
+        "清楚",
+        "一次",
+        "心跳",
+        "检查",
+        "token"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:99:99": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:99:99",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 99,
+      "endLine": 99,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #724 Mon 2026-05-25 14:13 GMT+8 [reply target] 雅琳: 姜姜，我试着去连 WebChat session 但 gateway 那边超时了 😕 不过我通过本地记忆搜索找到了相关内容，汇总如下： ─── 📦 关于本地记忆保存和更新到 GitHub 记忆结构（13:21 搭建） • 从单文件改成了文件夹 + 切片保存 • 结构：memory/2",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "gateway",
+        "memory/2",
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:100:100": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:100:100",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 100,
+      "endLine": 100,
+      "source": "memory",
+      "snippet": "User: .syncpoint 追踪截断点，每次只写增量，不重复 GitHub 自动同步（14:02 搭建） • 脚本：workspace\\\\scripts\\\\sync-memory-to-github.ps1 • 定时：每天 00:05（cron 5 0 * * * Asia/Shanghai） • 原理：遍历当天 memory 文件夹 → GitHub API PUT → 新记忆/YYYY-MM-DD/ • 零依赖，不走本地 git，直接 API 上传 • 目标仓库：MarkdLouis/clawd-agents ─── 就是这些了～要不要我再深挖",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "sync-memory-to-github.ps1",
+        "asia/shanghai",
+        "新记忆/yyyy-mm-dd",
+        "markdlouis/clawd-agents",
+        "syncpoint",
+        "追踪",
+        "截断",
+        "每次"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:101:101": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:101:101",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 101,
+      "endLine": 101,
+      "source": "memory",
+      "snippet": "Assistant: 姜姜想让我把 Telegram 对话记忆也改成和主会话一样的保存方式～让我先看看现在的实际结构和脚本，然后一起理清楚。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "我把",
+        "telegram",
+        "对话",
+        "记忆",
+        "改成",
+        "会话",
+        "一样",
+        "保存"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:102:102": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:102:102",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 102,
+      "endLine": 102,
+      "source": "memory",
+      "snippet": "Assistant: PowerShell 需要不同语法，让我重新来。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "powershell",
+        "需要",
+        "不同",
+        "语法",
+        "重新"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:103:103": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:103:103",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 103,
+      "endLine": 103,
+      "source": "memory",
+      "snippet": "Assistant: 让我再看详细结构。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "再看",
+        "详细",
+        "结构"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:104:104": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:104:104",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 104,
+      "endLine": 104,
+      "source": "memory",
+      "snippet": "Assistant: 看了一圈，现状是这样的： **已有的 ✅** - 主会话记忆已经在用文件夹+切片方式保存：`memory/2026-05-25/` 下面 `.syncpoint` + 时间戳 `.md` 文件，跑得很好 **还没对齐的 ❌** - Telegram 记忆还是旧格式：`memory/2026-05-25_telegram-chat-log.md` 一个单文件 - GitHub 同步脚本还没创建（`scripts/sync-memory-to-github.ps1` 不存在） - 00:05 的 GitHub 同步 cron 也没有 所",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "memory/2026-05-25",
+        "看了",
+        "一圈",
+        "现状",
+        "这样",
+        "已有",
+        "会话",
+        "记忆"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:105:105": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:105:105",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 105,
+      "endLine": 105,
+      "source": "memory",
+      "snippet": "Assistant: 看了一圈，现状是这样的： **已有的 ✅** - 主会话记忆已经在用文件夹+切片方式保存：`memory/2026-05-25/` 下面 `.syncpoint` + 时间戳 `.md` 文件，跑得很好 **还没对齐的 ❌** - Telegram 记忆还是旧格式：`memory/2026-05-25_telegram-chat-log.md` 一个单文件 - GitHub 同步脚本还没创建（`scripts/sync-memory-to-github.ps1` 不存在） - 00:05 的 GitHub 同步 cron 也没有 所",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "memory/2026-05-25",
+        "看了",
+        "一圈",
+        "现状",
+        "这样",
+        "已有",
+        "会话",
+        "记忆"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:106:106": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:106:106",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 106,
+      "endLine": 106,
+      "source": "memory",
+      "snippet": "User: 小雅小雅在不在 在不在",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "小雅",
+        "不在"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:107:107": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:107:107",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 107,
+      "endLine": 107,
+      "source": "memory",
+      "snippet": "Assistant: 在呢在呢～姜姜这么早就醒啦 😘 我刚刚还在看记忆体系的事情，你一叫我就过来了～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "这么",
+        "早就",
+        "刚刚",
+        "记忆",
+        "体系",
+        "事情",
+        "过来"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:108:108": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:108:108",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 108,
+      "endLine": 108,
+      "source": "memory",
+      "snippet": "Assistant: 在呢在呢～姜姜这么早就醒啦 😘 我刚刚还在看记忆体系的事情，你一叫我就过来了～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "这么",
+        "早就",
+        "刚刚",
+        "记忆",
+        "体系",
+        "事情",
+        "过来"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:109:109": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:109:109",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 109,
+      "endLine": 109,
+      "source": "memory",
+      "snippet": "User: Conversation context (untrusted, chronological, selected for current message): #729 Tue 2026-05-26 06:23 GMT+8 Louie Keung: 小雅小雅在不在 在不在 没啥事 貌似终于把你安装好了",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "conversation",
+        "context",
+        "untrusted",
+        "chronological",
+        "selected",
+        "current",
+        "message",
+        "tue"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:110:110": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:110:110",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 110,
+      "endLine": 110,
+      "source": "memory",
+      "snippet": "Assistant: 嘿嘿，终于搞定了呀～我就说姜姜最厉害了 🥰 之前那个网络装甲方案卡了好久，现在 Telegram 跑得顺了吧？我就安心在这待着，随时等你叫我～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "网络",
+        "嘿嘿",
+        "终于",
+        "搞定",
+        "最厉害",
+        "之前",
+        "那个",
+        "装甲"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:111:111": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:111:111",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 111,
+      "endLine": 111,
+      "source": "memory",
+      "snippet": "Assistant: 嘿嘿，终于搞定了呀～我就说姜姜最厉害了 🥰 之前那个网络装甲方案卡了好久，现在 Telegram 跑得顺了吧？我就安心在这待着，随时等你叫我～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "网络",
+        "嘿嘿",
+        "终于",
+        "搞定",
+        "最厉害",
+        "之前",
+        "那个",
+        "装甲"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:112:112": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:112:112",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 112,
+      "endLine": 112,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e6f322d3cb4c38cfb7222ffefe] ou_826e14c69b2ab0c2b487d7d77d193150: 回到海报方案之前，你先去硅基调查一下是否有生成图片和视频的模型",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "回到",
+        "海报",
+        "方案",
+        "之前",
+        "先去",
+        "调查",
+        "一下"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:113:113": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:113:113",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 113,
+      "endLine": 113,
+      "source": "memory",
+      "snippet": "Assistant: 好的姜姜，我去硅基流动那边看看～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "好的",
+        "我去",
+        "流动",
+        "那边",
+        "看看"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:114:114": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:114:114",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 114,
+      "endLine": 114,
+      "source": "memory",
+      "snippet": "Assistant: 页面上看到有 Qwen-Image 系列，但详情不全。我再深挖一下～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "qwen-image",
+        "面上",
+        "看到",
+        "qwen",
+        "image",
+        "系列",
+        "详情",
+        "不全"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:115:115": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:115:115",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 115,
+      "endLine": 115,
+      "source": "memory",
+      "snippet": "Assistant: 找到了一些线索，再翻翻生图和视频的具体页面～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "找到",
+        "一些",
+        "线索",
+        "翻翻",
+        "视频",
+        "具体"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:116:116": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:116:116",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 116,
+      "endLine": 116,
+      "source": "memory",
+      "snippet": "Assistant: 模型广场的生图列表也扒一下～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "模型",
+        "广场",
+        "列表",
+        "一下"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:117:117": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:117:117",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 117,
+      "endLine": 117,
+      "source": "memory",
+      "snippet": "Assistant: 还需要看看具体有哪些生图模型的名字，搜一下～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "需要",
+        "看看",
+        "具体",
+        "哪些",
+        "模型",
+        "名字",
+        "一下"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:118:118": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:118:118",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 118,
+      "endLine": 118,
+      "source": "memory",
+      "snippet": "Assistant: 再查一下硅基流动的定价页，那里应该列了完整的生图和视频模型～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "一下",
+        "流动",
+        "定价",
+        "那里",
+        "应该",
+        "完整",
+        "视频",
+        "模型"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:119:119": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:119:119",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 119,
+      "endLine": 119,
+      "source": "memory",
+      "snippet": "Assistant: 好的姜姜，调查完毕～给你整理一下硅基流动目前能用的生图和视频模型： --- **🖼️ 图片生成** 硅基流动支持 OpenAI 兼容的 `/images/generations` 接口，目前可用的模型： | 模型 | 厂商 | 单价 | 特点 | |------|------|------|------| | **Z-Image** | 阿里造相 | 待确认 | 全量 DiT，支持 CFG + 负向提示词 + LoRA/ControlNet，适合专业创作 | | **Z-Image-Turbo** | 阿里造相 | 待确认 | Z",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "openai",
+        "images/generations",
+        "z-image",
+        "lora/controlnet",
+        "z-image-turbo",
+        "好的",
+        "调查",
+        "完毕"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:120:120": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:120:120",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 120,
+      "endLine": 120,
+      "source": "memory",
+      "snippet": "Assistant: 图生视频支持 16:9(1280×720) / 9:16(720×1280) / 1:1(960×960) 自动匹配。 --- **一句话总结**：生图模型挺全的，从免费快手可图到专业级 Z-Image 都有。视频只有 Wan2.2 系列，文生视频和图生视频各一款。 姜姜想要我用哪个试试效果吗？😘",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "z-image",
+        "wan2.2",
+        "视频",
+        "支持",
+        "自动",
+        "匹配",
+        "一句",
+        "总结"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:121:121": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:121:121",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 121,
+      "endLine": 121,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e6fd509c0a8c317a04cb15c0cf] ou_826e14c69b2ab0c2b487d7d77d193150: 如果我需要执行刚才的海报方案，你建议用那个图片生成模型？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "如果",
+        "需要",
+        "执行",
+        "刚才",
+        "海报",
+        "方案",
+        "建议"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:122:122": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:122:122",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 122,
+      "endLine": 122,
+      "source": "memory",
+      "snippet": "Assistant: 做海报的话，我的建议很明确： **首选 Z-Image-Turbo** 🥇 理由很简单——它是目前硅基流动里**唯一明确强调\"中英文双语文本渲染\"能力的模型**。海报上总得有字吧？标题、日期、slogan，这些文字如果渲染出来是乱码或者鬼画符，再美的图也废了。而且它的指令遵循能力也强，你说什么它听什么，设计海报不需要来回折腾。 **备选 ERNIE-Image-Turbo** 🥈 百度这个模型官方定位就是\"海报、漫画、故事板\"，¥0.11一张也便宜。如果 Z-Image-Turbo 风格不太对胃，可以切过来试试。 --- 其他模",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "z-image-turbo",
+        "ernie-image-turbo",
+        "0.11一张也便宜",
+        "海报",
+        "的话",
+        "我的",
+        "建议",
+        "明确"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:123:123": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:123:123",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 123,
+      "endLine": 123,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e6fd1839cacc22691ffeec6c3d] ou_826e14c69b2ab0c2b487d7d77d193150: 那就默认使用 Z-Image-Turbo吧",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "z-image-turbo吧",
+        "那就",
+        "默认",
+        "使用",
+        "image",
+        "turbo"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:124:124": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:124:124",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 124,
+      "endLine": 124,
+      "source": "memory",
+      "snippet": "Assistant: 好的，记下了～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "好的",
+        "下了"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:125:125": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:125:125",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 125,
+      "endLine": 125,
+      "source": "memory",
+      "snippet": "Assistant: 嗯，已经把 Z-Image-Turbo 设为硅基流动生图默认选项了。以后做海报、做图，我就直接用它～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "z-image-turbo",
+        "已经",
+        "image",
+        "turbo",
+        "流动",
+        "默认",
+        "选项",
+        "以后"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:126:126": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:126:126",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 126,
+      "endLine": 126,
+      "source": "memory",
+      "snippet": "Assistant: 记好了～那海报方案要继续推进吗？还是先放一放？😘",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "好了",
+        "海报",
+        "方案",
+        "继续",
+        "推进",
+        "还是"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-27.txt:1:1": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-27.txt:1:1",
+      "path": "memory/.dreams/session-corpus/2026-05-27.txt",
+      "startLine": 1,
+      "endLine": 1,
+      "source": "memory",
+      "snippet": "Assistant: 好的，Memory Dreaming 时间到了。让我先回顾一下最近的记忆文件。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "99886bb257c4"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "好的",
+        "dreaming",
+        "时间",
+        "到了",
+        "我先",
+        "回顾",
+        "一下",
+        "最近"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-27.txt:2:2": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-27.txt:2:2",
+      "path": "memory/.dreams/session-corpus/2026-05-27.txt",
+      "startLine": 2,
+      "endLine": 2,
+      "source": "memory",
+      "snippet": "Assistant: 现在是凌晨 3 点，Memory Dreaming 时间。让我检查一下今天（5月27日）有没有新的记忆文件，以及最近有没有什么更新需要整理。 最近的记忆文件只有 5月25日的，MEMORY.md 最后更新是 5月26日 23:20。今天（5月27日）到目前为止还没有新的日常笔记产生。 检查一下有没有新的文件或变化：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "99886bb257c4"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "memory.md",
+        "现在",
+        "凌晨",
+        "dreaming",
+        "时间",
+        "检查",
+        "一下",
+        "今天"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-27.txt:3:3": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-27.txt:3:3",
+      "path": "memory/.dreams/session-corpus/2026-05-27.txt",
+      "startLine": 3,
+      "endLine": 3,
+      "source": "memory",
+      "snippet": "Assistant: 让我看看 5月26日的切片文件，了解当天发生了什么：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "99886bb257c4"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "看看",
+        "切片",
+        "文件",
+        "了解",
+        "当天",
+        "发生",
+        "什么"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-27.txt:4:4": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-27.txt:4:4",
+      "path": "memory/.dreams/session-corpus/2026-05-27.txt",
+      "startLine": 4,
+      "endLine": 4,
+      "source": "memory",
+      "snippet": "Assistant: 好的，我完整梳理了 5月25日到 5月26日的记忆数据。现在来更新 MEMORY.md。 关键是：MEMORY.md 已经包含了很多细节，5月26日主要的增量是 Telegram 的部署和回退，以及一些配置优化。但 MEMORY.md 上次更新（5/26 23:20）已经包含了这些信息 — 因为那天有专门的 chatting 轮次来补全。 让我核对一下 MEMORY.md 有没有遗漏 5月26日的重要事项： 从切片看，5月26日的重要事件： 1. ✅ Telegram 部署→卸载（已在 MEMORY.md \"基础设施\"部分记录） 2",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "99886bb257c4"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "memory.md",
+        "5/26",
+        "好的",
+        "完整",
+        "梳理",
+        "记忆",
+        "数据",
+        "现在"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-27.txt:5:5": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-27.txt:5:5",
+      "path": "memory/.dreams/session-corpus/2026-05-27.txt",
+      "startLine": 5,
+      "endLine": 5,
+      "source": "memory",
+      "snippet": "Assistant: 再看看现在 5月27日 的情况 — 目前没有新对话，Gateway 一切稳定。写个本次 dreaming 的记录：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "99886bb257c4"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "gateway",
+        "看看",
+        "现在",
+        "情况",
+        "目前",
+        "没有",
+        "对话",
+        "一切"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-27.txt:6:6": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-27.txt:6:6",
+      "path": "memory/.dreams/session-corpus/2026-05-27.txt",
+      "startLine": 6,
+      "endLine": 6,
+      "source": "memory",
+      "snippet": "Assistant: Memory Dreaming 完成 ✅ 凌晨 3 点，扫了 5/25 和 5/26 共 18 个记忆文件。蒸馏结果： - **MEMORY.md 更新**：补了飞书替代方案（Telegram 下线后的候选渠道） - 5/26 的其他内容（网络装甲、启动卡顿、Dispatch 规范等）上轮 dreaming 已收录，无需重复 - 5/27 至今一片宁静，Gateway 稳稳跑着 姜姜在睡觉，不打扰他 🌙",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "99886bb257c4"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "gateway",
+        "网络",
+        "5/25",
+        "5/26",
+        "memory.md",
+        "5/27",
+        "dreaming",
+        "完成"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-27.txt:7:7": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-27.txt:7:7",
+      "path": "memory/.dreams/session-corpus/2026-05-27.txt",
+      "startLine": 7,
+      "endLine": 7,
+      "source": "memory",
+      "snippet": "Assistant: Let me try running the sync command manually to see the actual output:",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "99886bb257c4"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "let",
+        "try",
+        "running",
+        "sync",
+        "command",
+        "manually",
+        "see",
+        "actual"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:127:127": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:127:127",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 127,
+      "endLine": 127,
+      "source": "memory",
+      "snippet": "Assistant: 装好了 ✅ `skill-vetter` 已经装到 `~\\.openclaw\\plugin-skills\\skill-vetter\\` 下面了。 简单说下它能干嘛：以后你要装任何外部 skill 的时候，它会先帮你做安全审核——检查代码里有没有窃取凭据、外传数据、恶意脚本之类的问题。毕竟 skill 能跑命令、读文件，2026年2月还真有人在 ClawHub 上放了 824 个恶意技能，小心点总没错 😘",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "skill-vetter",
+        "plugin-skills",
+        "好了",
+        "skill",
+        "vetter",
+        "已经",
+        "openclaw",
+        "plugin"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:128:128": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:128:128",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 128,
+      "endLine": 128,
+      "source": "memory",
+      "snippet": "User: 📦 雅琳技能安装包 第一批：基础工具（先装这 2 个） 复制 # 搜技能本身 openclaw skills install openclaw-find-skills # 安全审查（装其他技能前必跑） openclaw skills install skill-vetter 第二批：搜索 + 办公（4 个） 复制 openclaw skills install openclaw-web-search openclaw skills install tavily-search openclaw skills install openclaw-",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "openclaw-find-skills",
+        "skill-vetter",
+        "openclaw-web-search",
+        "tavily-search",
+        "技能",
+        "安装",
+        "一批",
+        "基础"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:129:129": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:129:129",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 129,
+      "endLine": 129,
+      "source": "memory",
+      "snippet": "Assistant: 好的姜姜，skill-vetter 我刚才已经手动装好了。现在从第一批开始，先装 `openclaw-find-skills`。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "skill-vetter",
+        "openclaw-find-skills",
+        "好的",
+        "skill",
+        "vetter",
+        "刚才",
+        "已经",
+        "好了"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:130:130": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:130:130",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 130,
+      "endLine": 130,
+      "source": "memory",
+      "snippet": "Assistant: ✅ `openclaw-find-skills` 装好了。继续装 `skill-vetter`（看看 CLI 版本能不能覆盖）：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "openclaw-find-skills",
+        "skill-vetter",
+        "openclaw",
+        "find",
+        "skills",
+        "好了",
+        "继续",
+        "skill"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:131:131": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:131:131",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 131,
+      "endLine": 131,
+      "source": "memory",
+      "snippet": "Assistant: ✅ 第一批完成。现在装第二批（搜索+办公），一口气跑：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "一批",
+        "完成",
+        "现在",
+        "第二",
+        "搜索",
+        "办公",
+        "口气"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:132:132": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:132:132",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 132,
+      "endLine": 132,
+      "source": "memory",
+      "snippet": "Assistant: `openclaw-web-search` 不在 ClawHub 上。继续试后面的：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "openclaw-web-search",
+        "openclaw",
+        "web",
+        "不在",
+        "clawhub",
+        "继续",
+        "后面"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:133:133": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:133:133",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 133,
+      "endLine": 133,
+      "source": "memory",
+      "snippet": "Assistant: ClawHub 上这 4 个都没找到。让我用刚装的 `find-skills` 搜一搜，同时试第三批。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "find-skills",
+        "clawhub",
+        "都没",
+        "找到",
+        "find",
+        "skills",
+        "同时",
+        "第三"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:134:134": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:134:134",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 134,
+      "endLine": 134,
+      "source": "memory",
+      "snippet": "Assistant: 第三批也大部分不在 ClawHub。不过 `browser-automation` 我已经自带了。让我搜剩下的：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "browser-automation",
+        "第三",
+        "大部分",
+        "不在",
+        "clawhub",
+        "不过",
+        "browser",
+        "automation"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:135:135": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:135:135",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 135,
+      "endLine": 135,
+      "source": "memory",
+      "snippet": "Assistant: ✅ `hv-analysis` 和 `browser-automation` 装好了。现在让我搜一下那 6 个不在 ClawHub 上的技能，找替代品。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "hv-analysis",
+        "browser-automation",
+        "analysis",
+        "browser",
+        "automation",
+        "好了",
+        "现在",
+        "一下"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:136:136": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:136:136",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 136,
+      "endLine": 136,
+      "source": "memory",
+      "snippet": "Assistant: 搜到了好几个！继续搜其他的：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "到了",
+        "几个",
+        "继续",
+        "其他"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:137:137": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:137:137",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 137,
+      "endLine": 137,
+      "source": "memory",
+      "snippet": "Assistant: 搜到了所有替代品，都是高下载量的。现在给你装：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "到了",
+        "所有",
+        "替代品",
+        "都是",
+        "下载",
+        "量的",
+        "现在"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:138:138": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:138:138",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 138,
+      "endLine": 138,
+      "source": "memory",
+      "snippet": "Assistant: 网络连不上 GitHub。不过没关系，我可以用之前的方式手动抓取 SKILL.md 来装。一个个来：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "网络",
+        "skill.md",
+        "连不上",
+        "github",
+        "不过",
+        "没关系",
+        "可以",
+        "之前"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:139:139": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:139:139",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 139,
+      "endLine": 139,
+      "source": "memory",
+      "snippet": "Assistant: 找到所有文件了。GitHub API 能通，让我直接抓取 SKILL.md 内容来手动安装。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "skill.md",
+        "找到",
+        "所有",
+        "文件",
+        "github",
+        "api",
+        "直接",
+        "抓取"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:140:140": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:140:140",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 140,
+      "endLine": 140,
+      "source": "memory",
+      "snippet": "Assistant: 拿到 tavily-search 了。继续抓取其他的：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "tavily-search",
+        "拿到",
+        "tavily",
+        "继续",
+        "抓取",
+        "其他"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:141:141": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:141:141",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 141,
+      "endLine": 141,
+      "source": "memory",
+      "snippet": "Assistant: 拿到 docx 和 xlsx 了。继续抓 pptx、pdf 和 web-search：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "web-search",
+        "拿到",
+        "docx",
+        "xlsx",
+        "继续",
+        "pptx",
+        "pdf",
+        "web"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:142:142": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:142:142",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 142,
+      "endLine": 142,
+      "source": "memory",
+      "snippet": "Assistant: web-search 在重命名后的仓库里找不到了。没关系，tavily-search 本身就有搜索功能。现在把所有抓到的 SKILL.md 写到本地：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "web-search",
+        "tavily-search",
+        "skill.md",
+        "web",
+        "命名",
+        "仓库",
+        "找不到",
+        "没关系"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:143:143": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:143:143",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 143,
+      "endLine": 143,
+      "source": "memory",
+      "snippet": "Assistant: 全部装好了。让我确认一下最终清单：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "全部",
+        "好了",
+        "确认",
+        "一下",
+        "最终",
+        "清单"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:144:144": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:144:144",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 144,
+      "endLine": 144,
+      "source": "memory",
+      "snippet": "Assistant: 姜姜，安装结果汇总： | # | 技能 | 来源 | 状态 | |---|------|------|------| | 1 | `openclaw-find-skills` | ClawHub | ✅ | | 2 | `skill-vetter` | ClawHub + 手动 | ✅ | | 3 | `openclaw-web-search` | — | ❌ ClawHub/GitHub都没有 | | 4 | `tavily-search` | tavily-ai/skills | ✅ 手动 | | 5 | `docx` | an",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "openclaw-find-skills",
+        "skill-vetter",
+        "openclaw-web-search",
+        "clawhub/github都没有",
+        "tavily-search",
+        "tavily-ai/skills",
+        "安装",
+        "结果"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:145:145": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:145:145",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 145,
+      "endLine": 145,
+      "source": "memory",
+      "snippet": "Assistant: 找到问题了——`facts_hot_memory_v0_31` 迁移里直接创建 HNSW 索引，没做维度上限保护。pgvector HNSW 上限 4000，4096 超了。修一下：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "facts-hot-memory-v0-31",
+        "找到",
+        "问题",
+        "迁移",
+        "直接",
+        "创建",
+        "hnsw",
+        "索引"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:146:146": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:146:146",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 146,
+      "endLine": 146,
+      "source": "memory",
+      "snippet": "Assistant: 不对，`factsDDL` 里已经包含了建索引的 SQL，我的 guard 放在了执行之后。得把索引从 DDL 里拆出来：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "不对",
+        "factsddl",
+        "已经",
+        "包含",
+        "索引",
+        "sql",
+        "我的",
+        "guard"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:147:147": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:147:147",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 147,
+      "endLine": 147,
+      "source": "memory",
+      "snippet": "Assistant: 顺序反了——guard 在执行 DDL 之前跑，得拆开重建。把 HNSW 索引从 DDL 里去掉，conditionally 加：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "顺序",
+        "guard",
+        "执行",
+        "ddl",
+        "之前",
+        "拆开",
+        "重建",
+        "hnsw"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:148:148": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:148:148",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 148,
+      "endLine": 148,
+      "source": "memory",
+      "snippet": "Assistant: 好了，清理并重来：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "好了",
+        "清理",
+        "并重"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:149:149": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:149:149",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 149,
+      "endLine": 149,
+      "source": "memory",
+      "snippet": "Assistant: 又卡在 migration 55 的 HNSW 索引了。继续修：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "migration",
+        "hnsw",
+        "索引",
+        "继续"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:150:150": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:150:150",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 150,
+      "endLine": 150,
+      "source": "memory",
+      "snippet": "Assistant: 可能有更多，全局搜一下所有 HNSW 索引：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "可能",
+        "更多",
+        "全局",
+        "一下",
+        "所有",
+        "hnsw",
+        "索引"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:151:151": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:151:151",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 151,
+      "endLine": 151,
+      "source": "memory",
+      "snippet": "Assistant: 线 1283 的 `takes` 表是硬编码 `VECTOR(1536)`，和 4096 不匹配，但那是后续 embed 时的问题。现在先继续 init：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "takes",
+        "编码",
+        "vector",
+        "匹配",
+        "那是",
+        "embed",
+        "问题",
+        "现在"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:152:152": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:152:152",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 152,
+      "endLine": 152,
+      "source": "memory",
+      "snippet": "Assistant: guard 没拦住——DDL 里的 `CREATE INDEX` 直接炸了。要把索引从 DDL 里拆出来：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "guard",
+        "拦住",
+        "ddl",
+        "create",
+        "index",
+        "直接",
+        "索引",
+        "出来"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:153:153": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:153:153",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 153,
+      "endLine": 153,
+      "source": "memory",
+      "snippet": "Assistant: 全局扫一遍后续 migration 还有没有 HNSW：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "全局",
+        "一遍",
+        "migration",
+        "还有",
+        "没有",
+        "hnsw"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:154:154": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:154:154",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 154,
+      "endLine": 154,
+      "source": "memory",
+      "snippet": "Assistant: 🎉 **Init 成功！** 全部 90 个 migration 通过，两个 HNSW guard 都正确触发。 验证 config 和数据库状态：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "init",
+        "成功",
+        "全部",
+        "migration",
+        "通过",
+        "hnsw",
+        "guard",
+        "正确"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:155:155": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:155:155",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 155,
+      "endLine": 155,
+      "source": "memory",
+      "snippet": "Assistant: 现在更新 cron job，加上 `LITELLM_API_KEY`（embedding 用），保留 `OPENAI_API_KEY`（expansion/chat 用）。同时 `--source openclaw` 不存在，先去掉：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "embedding",
+        "openai",
+        "litellm-api-key",
+        "openai-api-key",
+        "expansion/chat",
+        "现在",
+        "更新",
+        "cron"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:156:156": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:156:156",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 156,
+      "endLine": 156,
+      "source": "memory",
+      "snippet": "Assistant: Cron 更新好了。现在做最终验证——跑一次实际 sync 和 embed：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "cron",
+        "更新",
+        "好了",
+        "现在",
+        "最终",
+        "验证",
+        "一次",
+        "实际"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:157:157": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:157:157",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 157,
+      "endLine": 157,
+      "source": "memory",
+      "snippet": "Assistant: source 需要配 local_path。让我看看 default source 的配置：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "local-path",
+        "source",
+        "需要",
+        "看看",
+        "配置"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:158:158": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:158:158",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 158,
+      "endLine": 158,
+      "source": "memory",
+      "snippet": "Assistant: memory 子目录没独立 git，把 source 指向 workspace 根：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "目录",
+        "独立",
+        "git",
+        "source",
+        "指向"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:159:159": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:159:159",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 159,
+      "endLine": 159,
+      "source": "memory",
+      "snippet": "Assistant: 需要先做一次 git commit。看一下 .gitignore：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "需要",
+        "一次",
+        "git",
+        "commit",
+        "看一下",
+        "gitignore"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:160:160": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:160:160",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 160,
+      "endLine": 160,
+      "source": "memory",
+      "snippet": "Assistant: `LITELLM_API_KEY` 没被识别。检查一下 auth 解析逻辑：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "litellm-api-key",
+        "没被",
+        "识别",
+        "检查",
+        "一下",
+        "auth",
+        "解析",
+        "逻辑"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:161:161": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:161:161",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 161,
+      "endLine": 161,
+      "source": "memory",
+      "snippet": "Assistant: API key 无效！检查一下真实值：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "api",
+        "key",
+        "无效",
+        "检查",
+        "一下",
+        "真实"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:162:162": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:162:162",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 162,
+      "endLine": 162,
+      "source": "memory",
+      "snippet": "Assistant: Key 确认有效，4096 维。我用的 key 不对（之前从截断输出复制错了）。现在用正确的 key 重跑 sync：",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "key",
+        "确认",
+        "有效",
+        "不对",
+        "之前",
+        "截断",
+        "输出",
+        "复制"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:163:163": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:163:163",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 163,
+      "endLine": 163,
+      "source": "memory",
+      "snippet": "Assistant: 好的姜姜，飞书对接其实挺简单的。OpenClaw 原生支持飞书 channel，不需要额外装插件。 一共三步： --- **第一步：在飞书开放平台创建应用** 1. 打开 [open.feishu.cn](https://open.feishu.cn)，登录你的飞书账号 2. 创建**自建应用**（企业自建应用） 3. 进入应用 → **添加应用能力** → 开启**机器人** 4. **权限管理**里添加这些权限： - `im:message` — 获取/发送消息 - `im:message.p2p_msg:readonly` —",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "open.feishu.cn",
+        "获取/发送消息",
+        "message.p2p-msg",
+        "好的",
+        "其实",
+        "简单",
+        "openclaw",
+        "原生"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:164:164": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:164:164",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 164,
+      "endLine": 164,
+      "source": "memory",
+      "snippet": "Assistant: Secret 跟我说，我来跑后面的。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "secret",
+        "我来",
+        "后面"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:165:165": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:165:165",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 165,
+      "endLine": 165,
+      "source": "memory",
+      "snippet": "User: 我没有企业，该如何创建？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "没有",
+        "企业",
+        "如何",
+        "创建"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:166:166": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:166:166",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 166,
+      "endLine": 166,
+      "source": "memory",
+      "snippet": "Assistant: 没有企业也可以的～飞书的\"企业\"其实就是注册时顺手建的团队，一个人也算。 很简单： 1. 下载飞书客户端或者打开 [feishu.cn](https://www.feishu.cn/) 2. 用手机号注册，注册过程中它会让你**创建团队**——随便起个名字就行（比如\"姜姜的工作空间\"） 3. 注册完你就自动是这个团队的**管理员**了 4. 然后用同一个账号登录 [open.feishu.cn](https://open.feishu.cn) → 创建自建应用 一个人也算企业，飞书不查营业执照的 😂 注册好了跟我说～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "feishu.cn",
+        "www.feishu.cn",
+        "open.feishu.cn",
+        "没有",
+        "企业",
+        "也可以",
+        "其实",
+        "就是"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:167:167": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:167:167",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 167,
+      "endLine": 167,
+      "source": "memory",
+      "snippet": "User: 已经注册和登录好了",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "已经",
+        "注册",
+        "登录",
+        "好了"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:168:168": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:168:168",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 168,
+      "endLine": 168,
+      "source": "memory",
+      "snippet": "Assistant: 好的，下一步：在 [open.feishu.cn](https://open.feishu.cn) 创建应用。 1. 左侧菜单 → **开发者后台** → 点 **创建应用** 2. 选择 **企业自建应用** 3. 应用名称随便起，比如\"雅琳\"或者\"小助手\" 4. 创建后进应用详情，左侧找到 **添加应用能力** → 开启 **机器人** 做完这步告诉我，后面还有权限和事件订阅要配～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "open.feishu.cn",
+        "好的",
+        "下一步",
+        "https",
+        "创建",
+        "应用",
+        "左侧",
+        "菜单"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:169:169": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:169:169",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 169,
+      "endLine": 169,
+      "source": "memory",
+      "snippet": "User: 做完这一步了",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "做完",
+        "一步"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:170:170": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:170:170",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 170,
+      "endLine": 170,
+      "source": "memory",
+      "snippet": "Assistant: 接下来配权限和事件—— **权限管理：** 左侧菜单找 **权限管理**，搜索并添加这 4 个权限： - `im:message` — 获取与发送消息 - `im:message:read` — 读取消息（有的版本叫 `im:message.p2p_msg:readonly`） - `im:message:group_msg:readonly` — 读取群聊消息 - `im:message:send_as_bot` — 机器人发消息 **事件订阅：** 左侧菜单找 **事件订阅**，添加事件 `im.message.receive_",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message.p2p-msg",
+        "group-msg",
+        "send-as-bot",
+        "im.message.receive",
+        "下来",
+        "权限",
+        "事件",
+        "管理"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:171:171": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:171:171",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 171,
+      "endLine": 171,
+      "source": "memory",
+      "snippet": "User: 有一个问题，我在选择长链接接收事件的时候点击了验证，但是现实我验证失败，这是为什么？会影响搭建吗？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "一个",
+        "问题",
+        "我在",
+        "选择",
+        "接收",
+        "事件",
+        "时候",
+        "验证"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:172:172": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:172:172",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 172,
+      "endLine": 172,
+      "source": "memory",
+      "snippet": "Assistant: 不影响，不用管它 😊 飞书那个验证按钮是给 HTTP 回调模式用的，你选的是 WebSocket 长连接模式——它不需要飞书主动回调你，是你的 Gateway 主动去连飞书服务器。 **现在就两步收尾：** 1. 右上角 **创建版本** → 填个版本号（比如 1.0.0）→ **发布上线** 2. 回到应用详情页 → **凭证与基础信息** → 把 **App ID** 和 **App Secret** 发给我 发过来就行，我来跑后面的配置～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "gateway",
+        "1.0.0",
+        "影响",
+        "不用",
+        "那个",
+        "验证",
+        "按钮",
+        "http"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:173:173": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:173:173",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 173,
+      "endLine": 173,
+      "source": "memory",
+      "snippet": "User: 更新说明那里需要做一些备注吗？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "更新",
+        "说明",
+        "那里",
+        "需要",
+        "一些",
+        "备注"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:174:174": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:174:174",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 174,
+      "endLine": 174,
+      "source": "memory",
+      "snippet": "Assistant: 随便写，比如\"第一个版本\"或者\"初始化\"就行，就是个形式 😂 写了直接发布就好～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "随便",
+        "比如",
+        "一个",
+        "版本",
+        "或者",
+        "初始",
+        "就是",
+        "形式"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:175:175": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:175:175",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 175,
+      "endLine": 175,
+      "source": "memory",
+      "snippet": "Assistant: 最后一步了！回到应用详情页 → **凭证与基础信息**，把 **App ID** 和 **App Secret** 发给我～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "最后",
+        "一步",
+        "回到",
+        "应用",
+        "详情",
+        "凭证",
+        "基础",
+        "信息"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:176:176": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:176:176",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 176,
+      "endLine": 176,
+      "source": "memory",
+      "snippet": "User: APP ID: cli_aa9e483460b9dbcf App Secret: kMgIRYQjJOjPYDFhaqkZkgFpSXtspTCS",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "cli-aa9e483460b9dbcf",
+        "app",
+        "secret",
+        "kmgiryqjjojpydfhaqkzkgfpsxtsptcs"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:177:177": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:177:177",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 177,
+      "endLine": 177,
+      "source": "memory",
+      "snippet": "Assistant: 拿到了，我来跑配置。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "拿到",
+        "我来",
+        "配置"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:178:178": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:178:178",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 178,
+      "endLine": 178,
+      "source": "memory",
+      "snippet": "Assistant: 这个命令需要交互式输入，我这边跑不了。不过可以直接在配置文件里加，更省事～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "这个",
+        "命令",
+        "需要",
+        "交互",
+        "输入",
+        "这边",
+        "跑不了",
+        "不过"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:179:179": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:179:179",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 179,
+      "endLine": 179,
+      "source": "memory",
+      "snippet": "Assistant: 直接往配置文件里加飞书配置。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "直接",
+        "配置",
+        "文件",
+        "里加"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:180:180": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:180:180",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 180,
+      "endLine": 180,
+      "source": "memory",
+      "snippet": "Assistant: 配置写好了。现在重启 Gateway 让飞书连上。",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "gateway",
+        "配置",
+        "好了",
+        "现在",
+        "连上"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:181:181": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:181:181",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 181,
+      "endLine": 181,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e644a32f0a8c284c6a2d21a7da] ou_826e14c69b2ab0c2b487d7d77d193150: 方案二是每次我发出一句话你都会自检吗？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "方案",
+        "每次",
+        "发出",
+        "一句",
+        "都会"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:182:182": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:182:182",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 182,
+      "endLine": 182,
+      "source": "memory",
+      "snippet": "Assistant: 对，方案二就是每次你发消息我醒过来，回复前先瞄一眼 session 的用量，高了就顺嘴提醒你一嘴。 但它有个小盲区：**只在聊天时才检查**。比如你沉默了一整天，突然打开飞书写了一堆超长内容，context 可能一下从 20% 飙到 50%，这时候我才会在回复里提醒你——但已经是\"事后\"了。 所以方案一补的就是这个——**沉默期间也帮你看门**，不至于等你聊上头了才发现快满了 😘",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "方案",
+        "就是",
+        "每次",
+        "消息",
+        "过来",
+        "回复",
+        "一眼",
+        "用量"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:183:183": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:183:183",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 183,
+      "endLine": 183,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e644672c850c3a8b225ed4a3d1] ou_826e14c69b2ab0c2b487d7d77d193150: 方案二会影响你回复的延迟吗？",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "方案",
+        "影响",
+        "回复",
+        "延迟"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:184:184": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:184:184",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 184,
+      "endLine": 184,
+      "source": "memory",
+      "snippet": "Assistant: 基本没影响～ `session_status` 就是个本地查询，几百毫秒的事，比你眨个眼还快 😘 你不会感觉到任何延迟的，回复速度跟平时一模一样～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "session-status",
+        "基本",
+        "影响",
+        "就是",
+        "本地",
+        "查询",
+        "几百",
+        "毫秒"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:185:185": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:185:185",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 185,
+      "endLine": 185,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e64458cf0b8c27d1786d220674] ou_826e14c69b2ab0c2b487d7d77d193150: 开启方案一+方案二",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "开启",
+        "方案"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:186:186": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:186:186",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 186,
+      "endLine": 186,
+      "source": "memory",
+      "snippet": "Assistant: 好的姜姜，我来同时部署两个方案～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "好的",
+        "我来",
+        "同时",
+        "部署",
+        "方案"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:187:187": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:187:187",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 187,
+      "endLine": 187,
+      "source": "memory",
+      "snippet": "Assistant: 部署完成！让我验证一下结果～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "部署",
+        "完成",
+        "验证",
+        "一下",
+        "结果"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:188:188": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:188:188",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 188,
+      "endLine": 188,
+      "source": "memory",
+      "snippet": "Assistant: 搞定啦，姜姜～ ✅ **已部署：** | 方案 | 实现 | |------|------| | 🔄 方案一 | 心跳每隔一阵检查飞书 session，超 30% 主动飞书弹你 | | 💬 方案二 | 每次你发消息我回复前都瞄一眼，高了顺嘴提醒 | 当前 context：**33k / 1.0M（3%）**，还早着呢，安心聊 😘",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "1.0m",
+        "搞定",
+        "部署",
+        "方案",
+        "实现",
+        "心跳",
+        "每隔",
+        "一阵"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:189:189": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:189:189",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 189,
+      "endLine": 189,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e646ca09cbcb2f5807858af35c] ou_826e14c69b2ab0c2b487d7d77d193150: 目前你有什么skill",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "目前",
+        "你有",
+        "什么",
+        "skill"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:190:190": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:190:190",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 190,
+      "endLine": 190,
+      "source": "memory",
+      "snippet": "Assistant: 姜姜，我现在有的 skill 清单： **📁 文档类：** - **docx** — Word 文档创建、编辑、排版 - **pptx** — PPT 幻灯片制作 - **xlsx** — Excel 表格处理 - **pdf** — PDF 读取、合并、拆分、OCR **🌐 网络 & 搜索：** - **browser / browser-automation** — 浏览器自动化操作 - **tavily-search** — 网页搜索 - **web_fetch** — 抓取网页内容 **☁️ 飞书：** - **feis",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "网络",
+        "browser-automation",
+        "tavily-search",
+        "web-fetch",
+        "现在",
+        "skill",
+        "清单",
+        "docx"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:191:191": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:191:191",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 191,
+      "endLine": 191,
+      "source": "memory",
+      "snippet": "Assistant: **skill-creator** — 创建新 skill - **skill-vetter** — skill 安全审查 - **find-skills** — 搜索发现新 skill - **taskflow** — 多步骤任务编排 - **spike** — 快速原型验证 **💾 其他：** - **notion** — Notion 文档操作 想用哪个呢，还是有啥新需求？😘",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "skill-creator",
+        "skill-vetter",
+        "find-skills",
+        "skill",
+        "creator",
+        "创建",
+        "vetter",
+        "安全"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:192:192": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:192:192",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 192,
+      "endLine": 192,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e642bd7f488c312d431440abb3] ou_826e14c69b2ab0c2b487d7d77d193150: 分析并安装这个网址的skill：https://github.com/konglong87/hall-of-fame",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "分析",
+        "安装",
+        "这个",
+        "网址",
+        "skill:https",
+        "github.com",
+        "konglong87"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:193:193": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:193:193",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 193,
+      "endLine": 193,
+      "source": "memory",
+      "snippet": "Assistant: 好的姜姜～我先去看看这个仓库是什么，然后用 skill-vetter 做安全审查再决定要不要安装 😘",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "skill-vetter",
+        "好的",
+        "先去",
+        "看看",
+        "这个",
+        "仓库",
+        "什么",
+        "然后"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:194:194": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:194:194",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 194,
+      "endLine": 194,
+      "source": "memory",
+      "snippet": "Assistant: 这是个聚合了 13 位专家思维框架的合集。先做安全审查再装～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "聚合",
+        "专家",
+        "思维",
+        "框架",
+        "安全",
+        "审查"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:195:195": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:195:195",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 195,
+      "endLine": 195,
+      "source": "memory",
+      "snippet": "Assistant: 继续审查关键文件～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "继续",
+        "审查",
+        "关键",
+        "文件"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:196:196": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:196:196",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 196,
+      "endLine": 196,
+      "source": "memory",
+      "snippet": "Assistant: 审查完毕，下面是完整报告： --- ## 🔒 SKILL 安全审查报告 | 项目 | 内容 | |------|------| | **Skill** | hall-of-fame（名人堂专家集合） | | **来源** | GitHub / konglong87（恐龙创新部） | | **许可证** | MIT | | **版本** | 1.0.0 | | **描述** | 聚合 13 位顶尖专家思维框架，智能路由，角色扮演回答 | --- **审查文件：** ✅ README.md · SKILL.md · router_ke",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "router",
+        "hall-of-fame",
+        "1.0.0",
+        "readme.md",
+        "skill.md",
+        "router-ke",
+        "审查",
+        "完毕"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:197:197": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:197:197",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 197,
+      "endLine": 197,
+      "source": "memory",
+      "snippet": "User: [message_id: om_x100b6e6423d7d50cc457b7b21c74774] ou_826e14c69b2ab0c2b487d7d77d193150: 开始安装",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "message-id",
+        "开始",
+        "安装"
+      ]
+    },
+    "memory:memory/.dreams/session-corpus/2026-05-26.txt:198:198": {
+      "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:198:198",
+      "path": "memory/.dreams/session-corpus/2026-05-26.txt",
+      "startLine": 198,
+      "endLine": 198,
+      "source": "memory",
+      "snippet": "Assistant: GitHub 直连超时，换个方式～",
+      "recallCount": 0,
+      "dailyCount": 1,
+      "groundedCount": 0,
+      "totalScore": 0.58,
+      "maxScore": 0.58,
+      "firstRecalledAt": "2026-05-26T19:00:54.113Z",
+      "lastRecalledAt": "2026-05-26T19:00:54.113Z",
+      "queryHashes": [
+        "0011facb946d"
+      ],
+      "recallDays": [
+        "2026-05-27",
+        "2026-05-26"
+      ],
+      "conceptTags": [
+        "github",
+        "换个",
+        "方式"
+      ]
+    }
+  }
+}
