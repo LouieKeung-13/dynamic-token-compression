@@ -1,0 +1,10 @@
+const fs = require('fs');
+
+const newPrompt = `A cozy hand-drawn illustration 3:4 vertical Christmas poster, soft and warm storybook style with a white furry frame border. CENTER: a half-body portrait of a cute chibi rabbit character, facing forward with a huge happy joyful smile (eyes curved in happiness, mouth wide open in delighted laugh, pink blush on cheeks). The rabbit has these EXACT features but with seasonal twists: wide oval head covered in fuzzy soft orange fleece-textured hood (NOT flat coloring, NOT construction hat - plush velvety feel), white lower face, short round ears white outside light pink inside, oversized thick round pure black glasses no temple arms, teal blue-green three-leaf crown ornament on top of head between ears, thick even black outlines. The rabbit wears a cozy puffy down jacket (warm Christmas red with white fur trim collar). BESIDE the rabbit: wrapped gift boxes with patterns of green magical stone symbols and rabbit head silhouettes. BEHIND the rabbit: a Christmas tree made entirely of piled snow, decorated with small ornaments and glowing lights. Surrounding decorations: a hanging Christmas bell tied with ribbon (hand-drawn style), a tiny decorated mini Christmas tree (hand-drawn style). Gently falling snowflakes and scattered golden sparkle dots throughout. TOP: small single-line title "Merry Christmas" in serif golden font, subtle size. COLOR PALETTE: warm pink-gold glow, soft cream, festive red, forest green accents, cozy candlelit warmth. OVERALL: soft, sweet, plush, heartwarming Christmas card aesthetic - like a premium holiday greeting card illustration. White fluffy frame border around the entire image.`;
+
+let c = fs.readFileSync('C:\\Users\\73991\\.openclaw\\workspace\\media\\gen_poster1_christmas_v5.js', 'utf8');
+c = c.replace(/const prompt = `[\s\S]*?`;/, 'const prompt = `' + newPrompt + '`;');
+c = c.replace(/poster2_newproduct\.png/g, 'poster1_christmas_v5.png');
+c = c.replace(/image_size: '[^']*'/, "image_size: '1024x1536'");
+fs.writeFileSync('C:\\Users\\73991\\.openclaw\\workspace\\media\\gen_poster1_christmas_v5.js', c);
+console.log('Done');
