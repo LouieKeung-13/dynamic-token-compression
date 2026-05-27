@@ -5,3 +5,4 @@
 - MD 凌晨3点跑了? 没跑 → 手动补: 读 memory/*.md → 提炼 → 更新 MEMORY.md
 - Cron 调度器 wake → 发 cron wake now 确保定时任务触发
 - Tavily API 可用? → 搜一下测试
+- 🔍 飞书 session context → session_status sessionKey=agent:main:feishu:direct:ou_826e14c69b2ab0c2b487d7d77d193150，超30%就 sessions_send 飞书提醒姜姜 "/reset 开新对话哦"

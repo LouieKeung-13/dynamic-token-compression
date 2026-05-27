@@ -1,0 +1,11 @@
+--- a/src/core/ai/recipes/litellm-proxy.ts
++++ b/src/core/ai/recipes/litellm-proxy.ts
+@@ -26,7 +26,7 @@ export const litellmProxy: Recipe = {
+       // Models depend on the proxy's config; declare empties so wizard prompts user.
+       models: [],
+       user_provided_models: true, // v0.32 D8=A wire-through for the litellm hardcode
+-      default_dims: 0, // user must declare --embedding-dimensions explicitly
++      default_dims: 4096,
+       cost_per_1m_tokens_usd: undefined,
+       price_last_verified: '2026-04-20',
+       // LiteLLM's batch capacity is determined by the backend it proxies;
