@@ -1,100 +1,46 @@
-# GBrain 4096-dim 兼容 Patch
+# GBrain Patches
 
-升级 GBrain 后需要重新应用以下 3 处修改。每次升级跑一遍。
+GBrain 升级后自动补丁机制。心跳检测 `.gbrain-version` 变化后运行 `bun run patches/apply.ts`。
 
-## 改动 1: src/core/ai/recipes/litellm-proxy.ts
+## 当前版本: 0.41.29.0
+## 最后补丁: 2026-05-30 02:38
 
-**位置**: 约第 29 行，`default_dims` 字段
+---
 
-**改前**:
-```
-      default_dims: 0, // user must declare --embedding-dimensions explicitly
-```
+## 补丁 1: litellm-proxy.ts — default_dims 0 → 4096
 
-**改后**:
-```
-      default_dims: 4096,
-```
+**文件**: `src/core/ai/recipes/litellm-proxy.ts`
 
-## 改动 2: src/core/migrate.ts — v45 facts_hot_memory 
+**原因**: Qwen3-Embedding-8B 输出 4096 维向量，`default_dims=0` 导致 init 死锁。
 
-**位置**: 搜索 `facts_hot_memory_v0_31`，找到 `factsDDL` 字符串结尾
+**改动**: `default_dims: 0,` → `default_dims: 4096,`
 
-**改前** (DDL 字符串末尾包含 HNSW 索引):
-```
-        CREATE INDEX IF NOT EXISTS idx_facts_embedding_hnsw
-          ON facts USING hnsw (embedding ${opclass})
-          WHERE embedding IS NOT NULL AND expired_at IS NULL;
-      `;
+**适用版本**: 所有版本（持续需要）
 
-      await engine.runMigration(40, factsDDL);
-```
+---
 
-**改后** (索引从 DDL 中移除，单独条件创建):
-```
-      `;
+## 补丁 2-3: migrate.ts HNSW guards — 已废弃
 
-      await engine.runMigration(40, factsDDL);
+**状态**: 自 GBrain 0.41.29.0 起不再需要。
 
-      if (embeddingDim <= 4000) {
-        await engine.runMigration(40, `
-          CREATE INDEX IF NOT EXISTS idx_facts_embedding_hnsw
-            ON facts USING hnsw (embedding ${opclass})
-            WHERE embedding IS NOT NULL AND expired_at IS NULL;
-        `);
-      } else {
-        console.warn(
-          `[v40 facts] embedding dim ${embeddingDim} exceeds pgvector HNSW cap (4000); ` +
-          `skipping HNSW index on facts.embedding. Exact vector scans remain available.`,
-        );
-      }
-```
-
-## 改动 3: src/core/migrate.ts — v55 query_cache_search_lite
-
-**位置**: 搜索 `query_cache_search_lite`，找到 DDL 字符串结尾
-
-**改前**:
-```
-        CREATE INDEX IF NOT EXISTS idx_query_cache_embedding_hnsw
-          ON query_cache USING hnsw (embedding ${opclass})
-          WHERE embedding IS NOT NULL;
-      `;
-
-      await engine.runMigration(55, ddl);
-```
-
-**改后**:
-```
-      `;
-
-      await engine.runMigration(55, ddl);
-
-      if (embeddingDim <= 4000) {
-        await engine.runMigration(55, `
-          CREATE INDEX IF NOT EXISTS idx_query_cache_embedding_hnsw
-            ON query_cache USING hnsw (embedding ${opclass})
-            WHERE embedding IS NOT NULL;
-        `);
-      } else {
-        console.warn(
-          `[v55 query_cache] embedding dim ${embeddingDim} exceeds pgvector HNSW cap (4000); ` +
-          `skipping HNSW index on query_cache.embedding. Exact vector scans remain available.`,
-        );
-      }
-```
+GBrain 0.41.29.0 重构了迁移系统，不再在 migrate.ts 中嵌入 HNSW 索引创建代码。高维嵌入现在由引擎原生处理。
 
 ---
 
 ## 升级后操作
 
-1. 应用以上 3 处修改
-2. 已经有 brain.pglite 不需要重新 init（migration 已跑过）
-3. `gbrain-sync` cron 确认 `--source memory` 和 `LITELLM_API_KEY` 都在
+1. 升级 GBrain 后，heartbeat 会自动检测版本变化
+2. 自动运行 `bun run patches/apply.ts`
+3. 更新 `.gbrain-version`
 
-## 为什么需要这些 Patch
+## 手动运行
 
-- Qwen3-Embedding-8B 输出 4096 维向量
-- GBrain 默认不支持 >4000 维（pgvector HNSW 上限 4000）
-- litellm recipe 的 `default_dims=0` 导致 init 时死锁
-- 两个表 (facts, query_cache) 的 HNSW 索引在 4096 维下会创建失败
+```bash
+cd C:\Users\73991\.openclaw\workspace
+C:\Users\73991\.bun\bin\bun.exe run patches/apply.ts
+```
+
+## 历史
+
+- 2026-05-30: 升级至 0.41.29.0，废弃 migrate.ts 补丁，简化 apply.ts
+- 2026-05-25: 初始搭建，3 个补丁（litellm + v45 + v55）

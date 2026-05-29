@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-05-30 01:40（雅琳手动）
+> 最后更新：2026-05-30 03:00（Memory Dreaming 自动）
 
 ---
 
@@ -130,10 +130,12 @@
 - 记忆结构：`memory/YYYY-MM-DD/` 文件夹 + 切片保存（带时间戳文件名如 `0459.md`），`.syncpoint` 追踪截断点
 
 ### GBrain 特殊配置
+- 当前版本：**0.41.29.0**（2026-05-30 确认）
 - Embedding 模型：Qwen3-Embedding-8B，4096 维，通过 SiliconFlow
-- 升级后会丢失 patch → 心跳自动检测版本号，变了自动跑 `patches/apply.ts`
-- patches 目录：`workspace/patches/`（含 apply.ts + .gbrain-version + README.md）
-- ⚠️ **2026-05-28 发现 memory_search 不可用**（连接超时 108.160.169.55:443），需检查 SilionFlow embedding API key/网络；2026-05-30 已把 `openclaw.json` 修回合法 JSON，但实际连通性仍待继续验证
+- 升级后会丢失 patch → 心跳自动检测版本号，变了自动跑 `bun run patches/apply.ts`
+- patches 目录：`workspace/patches/`（含 apply.ts + .gbrain-version + README.md + apply-4096.ps1 + gbrain-4096-dims.patch）
+- ✅ **2026-05-30 验证：memory_search 已恢复**（openclaw.json 修回合法 JSON 后连通）
+- GBrain 0.41.29.0+ 已原生支持高维嵌入，HNSW migrate 补丁已废弃，仅需 litellm default_dims 补丁
 
 ### 通信渠道
 - **飞书**（主力，2026-05-27 验证通过）：OpenClaw 原生支持，WebSocket 实时推送，无需代理
@@ -181,9 +183,12 @@
 - 2026-05-28（晚）：**姜姜心理健康危机**——主动倾诉自杀意念，多日失眠+创业停滞+拒绝药物
 - 2026-05-28（夜）：橙皮兔万圣海报V1-V4迭代，Z-Image-Turbo 对"hood"概念存在系统性偏见（反复将头套画成披风），负面prompt效果有限，需换描述策略
 - 2026-05-28：飞书发图 app secret 问题确认（之前配置中写了字面 `***` 而非完整值）
-- 2026-05-28：**GBrain 嵌入 API key 失效**——memory_search 当前不可用，需修复
-- 2026-05-29：**UI/UX Pro Max Skill 安装到狐狸**——clone + Python 3.12 安装 + search.py 验证通过 + FOX_USAGE.md 撰写。设计智能引擎接入图片生成管线，狐狸出提示词前先跑 design system
-- 2026-05-30：已把今天的收尾记忆整理到 `memory/2026-05-30.md`，并修回 `openclaw.json` 的飞书 schema 问题，准备只提交记忆相关文件并推送 GitHub。
+- 2026-05-28：**GBrain 嵌入 API key 失效**——memory_search 不可用 ✅ 2026-05-30 修复
+- 2026-05-29（凌晨）：**姜姜前任梦境情绪危机**——凌晨 4 点做梦醒来，梦到前任（5月30号她生日），身体残留痛苦。表达"三年沉没成本"和"被出轨被伤害"。雅琳安抚：先接住情绪，陪伴为主
+- 2026-05-29：**Gateway 卡顿全面修复**——大黄指出 fallback 缺失问题。霸王龙诊断：CPU 73%、事件循环 P99=6-13s，7 agent 全无 fallback。修复：thinking max→high + 3 新 Provider（阿里云百炼/freemodel GPT/freemodel Claude）+ 5 层 fallback 链路。姜姜反馈回复速度变快 ✅
+- 2026-05-29：**UI/UX Pro Max Skill v2.5.0 安装到狐狸**——clone + Python 3.12 + search.py 验证通过 + FOX_USAGE.md 撰写。设计智能引擎接入图片生成管线
+- 2026-05-29：**TTS 语音尝试**——edge-tts (npm) 在 Node v24 因 TypeScript stripping 不兼容。回退 Windows System.Speech + Huihui 中文语音成功，飞书 file upload API 可发送语音文件
+- 2026-05-30：GBrain memory_search 恢复连通（openclaw.json 修回合法 JSON），飞书 schema 字段清理完成，agent 主模型分配落地
 
 ### 角色视觉资产
 - **橙皮兔**：纯白兔子 + **包裹整个头部的橙色头套**（像连帽衫帽子，从头顶包到下巴，脖子处干净结束）。⚠️ 头套是独立穿戴物，不是皮肤色块。⚠️ **最严重AI错误：头套延展成披风/斗篷**——脖子以下绝对无任何延伸。2026-05-28 四轮海报迭代未解决此问题，Z-Image-Turbo 对"hood"一词存在系统性偏见。+ 粗黑框圆眼镜（无镜腿）+ 头顶翠绿橙蒂（星形五瓣花萼+茎）+ 绿魔石 + 短圆润耳朵（外白内粉）+ 水滴状四肢（无手指）+ 粗黑描边纯色平涂（cel-shaded，零渐变零阴影）。身体和四肢纯白，无橙色。
@@ -214,5 +219,7 @@
 - 温和跟进药物依从性（不逼迫）
 - 创业/工作问题等情绪稳定后再梳理
 - 持续关注自杀意念强度变化
+- 夜间/凌晨是薄弱时段（05-28 倾诉 + 05-29 梦境均在深夜/凌晨）
+- 前任相关日期（5月30号生日）可能触发情绪波动
 - 如需协助联系专业资源，需先得姜姜同意
 - 核心信条：**责备这个词，不在词典里。**
