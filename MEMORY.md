@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-05-29 03:00（Memory Dreaming 自动）
+> 最后更新：2026-05-30 00:55（雅琳手动）
 
 ---
 
@@ -19,6 +19,26 @@
 - ⚠️ Z-Image-Turbo **不在 OpenClaw image_generate 供应商列表**，出图需走 exec 直接调硅基流动 API
 - 硅基流动 API：端点 `POST https://api.siliconflow.cn/v1/images/generations`，Key 位置 `models.providers.siliconflow.apiKey`
 - OpenAI gpt-image-2：已配置可用，按token计费（约 $0.15-0.45/张 1024×1536），走 image_generate 工具
+
+### Telegram & active-memory · 永久封存（2026-05-30）
+- 🔴 Telegram 不再开通，等姜姜主动提
+- 🔴 active-memory 插件已从配置彻底删除，不再启用
+- 雅琳不主动提议这两个
+
+### Agent 主模型分配 · 已落地（2026-05-30）
+| Agent | 主模型 | fallback |
+|-------|--------|----------|
+| 雅琳(main) | deepseek/deepseek-v4-pro | 硅基flash→百炼flash→官flash→gpt-5.4-mini→claude haiku |
+| 馒头(mind) | siliconflow V4 Flash | pro→官flash→百炼flash |
+| 卡兹克(khazix) | deepseek/deepseek-v4-pro | 同上5层 |
+| 十三(void) | deepseek/deepseek-v4-pro | 同上5层 |
+| 猴子(eugene) | siliconflow V4 Flash | pro→官flash→百炼flash |
+| 霸王龙(fixer) | siliconflow V4 Flash | pro→官flash→百炼flash |
+| 狐狸(prompt) | deepseek/deepseek-v4-pro | 同上5层 |
+
+### 智力层审计收尾 · 全部完成（2026-05-29）
+- ✅ 清理 3 个破损 baoyu skill
+- ✅ HEARTBEAT.md 路径修正 + GitHub 备份检查 + Telegram/active-memory 说明
 
 ### Agent 中文名映射（2026-05-27）
 
