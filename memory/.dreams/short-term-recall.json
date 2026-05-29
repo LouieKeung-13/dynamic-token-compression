@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-05-28T19:03:59.062Z",
+  "updatedAt": "2026-05-29T15:29:00.014Z",
   "entries": {
     "memory:memory/.dreams/session-corpus/2026-05-26.txt:1:1": {
       "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:1:1",
@@ -19324,6 +19324,71 @@
         "dreaming",
         "complete",
         "here's"
+      ]
+    },
+    "memory:memory/2026-05-29.md:23:58": {
+      "key": "memory:memory/2026-05-29.md:23:58",
+      "path": "memory/2026-05-29.md",
+      "startLine": 23,
+      "endLine": 58,
+      "source": "memory",
+      "snippet": "2. **新增 3 个 Provider**： - `aliyun` — 阿里云百炼（dashscope.aliyuncs.com/compatible-mode/v1） - `freemodel` — OpenAI 中转站（api.freemodel.dev）→ 模型：gpt-5.5, gpt-5.4, gpt-5.4-mini, gpt-5.3-codex - `freemodel-claude` — Claude 中转站（cc.freemodel.dev）→ 模型：opus-4-8, sonnet-4-6, haiku-4-5 3. **五层 Fallback 链路**（配在 defaults.model.fallbacks）： ``` 官V4Pro → 硅基V4Flash → 百炼V4Flash → 官V4Flash → GPT-5.4-mini → Claude Haiku 4.5 ``` 4. 硅基流动加 `deepseek-ai/DeepSeek-V4-Flash` 模型 5. 狐狸(prompt) fallback 同步更新（从空数组 `[]` → 5 层完整链路） 6. 备份：`openclaw.backup.20260529.json` ### 验证结果 - Gateway 重启后 CPU 清零，运行 3 分钟正常 - think: high（已确认生效） - fallback 5 层已加载 - Cache hit: 86% - 姜姜反馈：回复速度变快了 ✅ ## Agent 主模型分配方案（已讨论，待实施） | Ag",
+      "recallCount": 3,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 1.6178381152325905,
+      "maxScore": 0.819335902469758,
+      "firstRecalledAt": "2026-05-29T15:12:59.227Z",
+      "lastRecalledAt": "2026-05-29T15:29:00.014Z",
+      "queryHashes": [
+        "58098bd70765",
+        "b3d0162c38fb",
+        "7e0cb79f0c52"
+      ],
+      "recallDays": [
+        "2026-05-29"
+      ],
+      "conceptTags": [
+        "backup",
+        "gateway",
+        "gpt",
+        "openai",
+        "备份",
+        "api.freemodel.dev",
+        "gpt-5.5",
+        "gpt-5.4"
+      ]
+    },
+    "memory:memory/2026-05-29.md:48:60": {
+      "key": "memory:memory/2026-05-29.md:48:60",
+      "path": "memory/2026-05-29.md",
+      "startLine": 48,
+      "endLine": 60,
+      "source": "memory",
+      "snippet": "| 十三(void) | pro | 5层链路 | | 猴子(eugene) | **flash** | pro | | 霸王龙(fixer) | **flash** | pro | | 狐狸(prompt) | pro | 5层链路 | ## UI/UX Pro Max Skill - 已安装到狐狸（prompt agent） - Python 3.12 + search.py 验证通过 - FOX_USAGE.md 撰写完成 ## 待清理 - tts_test.mjs, gen_tts.ps1, send_audio.js, test_proxy.js, update_config.js, voice_output.wav",
+      "recallCount": 2,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.8533384978771209,
+      "maxScore": 0.4428719103336334,
+      "firstRecalledAt": "2026-05-29T15:12:59.227Z",
+      "lastRecalledAt": "2026-05-29T15:22:00.894Z",
+      "queryHashes": [
+        "58098bd70765",
+        "b3d0162c38fb"
+      ],
+      "recallDays": [
+        "2026-05-29"
+      ],
+      "conceptTags": [
+        "ui/ux",
+        "3.12",
+        "search.py",
+        "fox-usage.md",
+        "tts-test.mjs",
+        "gen-tts.ps1",
+        "send-audio.js",
+        "test-proxy.js"
       ]
     }
   }
