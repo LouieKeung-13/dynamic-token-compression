@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-05-30 00:55（雅琳手动）
+> 最后更新：2026-05-30 01:40（雅琳手动）
 
 ---
 
@@ -133,7 +133,7 @@
 - Embedding 模型：Qwen3-Embedding-8B，4096 维，通过 SiliconFlow
 - 升级后会丢失 patch → 心跳自动检测版本号，变了自动跑 `patches/apply.ts`
 - patches 目录：`workspace/patches/`（含 apply.ts + .gbrain-version + README.md）
-- ⚠️ **2026-05-28 发现 memory_search 不可用**（连接超时 108.160.169.55:443），需检查 SilionFlow embedding API key/网络
+- ⚠️ **2026-05-28 发现 memory_search 不可用**（连接超时 108.160.169.55:443），需检查 SilionFlow embedding API key/网络；2026-05-30 已把 `openclaw.json` 修回合法 JSON，但实际连通性仍待继续验证
 
 ### 通信渠道
 - **飞书**（主力，2026-05-27 验证通过）：OpenClaw 原生支持，WebSocket 实时推送，无需代理
@@ -183,6 +183,7 @@
 - 2026-05-28：飞书发图 app secret 问题确认（之前配置中写了字面 `***` 而非完整值）
 - 2026-05-28：**GBrain 嵌入 API key 失效**——memory_search 当前不可用，需修复
 - 2026-05-29：**UI/UX Pro Max Skill 安装到狐狸**——clone + Python 3.12 安装 + search.py 验证通过 + FOX_USAGE.md 撰写。设计智能引擎接入图片生成管线，狐狸出提示词前先跑 design system
+- 2026-05-30：已把今天的收尾记忆整理到 `memory/2026-05-30.md`，并修回 `openclaw.json` 的飞书 schema 问题，准备只提交记忆相关文件并推送 GitHub。
 
 ### 角色视觉资产
 - **橙皮兔**：纯白兔子 + **包裹整个头部的橙色头套**（像连帽衫帽子，从头顶包到下巴，脖子处干净结束）。⚠️ 头套是独立穿戴物，不是皮肤色块。⚠️ **最严重AI错误：头套延展成披风/斗篷**——脖子以下绝对无任何延伸。2026-05-28 四轮海报迭代未解决此问题，Z-Image-Turbo 对"hood"一词存在系统性偏见。+ 粗黑框圆眼镜（无镜腿）+ 头顶翠绿橙蒂（星形五瓣花萼+茎）+ 绿魔石 + 短圆润耳朵（外白内粉）+ 水滴状四肢（无手指）+ 粗黑描边纯色平涂（cel-shaded，零渐变零阴影）。身体和四肢纯白，无橙色。
