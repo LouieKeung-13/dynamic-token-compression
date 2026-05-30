@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-05-29T19:00:28.295Z",
+  "updatedAt": "2026-05-30T01:00:55.930Z",
   "entries": {
     "memory:memory/.dreams/session-corpus/2026-05-26.txt:1:1": {
       "key": "memory:memory/.dreams/session-corpus/2026-05-26.txt:1:1",
@@ -19366,17 +19366,18 @@
       "endLine": 60,
       "source": "memory",
       "snippet": "| 十三(void) | pro | 5层链路 | | 猴子(eugene) | **flash** | pro | | 霸王龙(fixer) | **flash** | pro | | 狐狸(prompt) | pro | 5层链路 | ## UI/UX Pro Max Skill - 已安装到狐狸（prompt agent） - Python 3.12 + search.py 验证通过 - FOX_USAGE.md 撰写完成 ## 待清理 - tts_test.mjs, gen_tts.ps1, send_audio.js, test_proxy.js, update_config.js, voice_output.wav",
-      "recallCount": 3,
+      "recallCount": 4,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 1.345112645626068,
+      "totalScore": 1.7435686111450195,
       "maxScore": 0.4917741477489471,
       "firstRecalledAt": "2026-05-29T15:12:59.227Z",
-      "lastRecalledAt": "2026-05-29T16:25:08.668Z",
+      "lastRecalledAt": "2026-05-30T01:00:55.930Z",
       "queryHashes": [
         "58098bd70765",
         "b3d0162c38fb",
-        "4e3313c7c0f5"
+        "4e3313c7c0f5",
+        "e38c3c453d73"
       ],
       "recallDays": [
         "2026-05-29",
