@@ -1,0 +1,7 @@
+[main/sessions/main/61f7652c-4e18-494f-8142-368378d9acfc.jsonl#L10] Assistant: 同步完成。继续执行 embed：
+[main/sessions/main/61f7652c-4e18-494f-8142-368378d9acfc.jsonl#L12] Assistant: **GBrain 同步完成 ✅** | 阶段 | 结果 | |------|------| | **sync** | 11 页同步，35 chunks 创建，+8 新增 / ~3 修改 / 0 删除 | | **embed** | 0 stale，无需嵌入 | 凌晨两点，一切安静运行完成。
+[main/sessions/main/cb14c896-1935-4536-a385-6954415c99d2.jsonl#L14] Assistant: 备份完成 ✅ - **Commit:** `2c7b695` — `auto: daily backup 2026-06-01` - **文件:** 19 files changed，新增 11096 行，删除 23210 行 - **主要变更:** - 新增 2026-05-31 的 daily note + dreaming 三层 (deep/light/rem) - 新增 session-corpus 2026-05-31 - 新增 ontology graph.jsonl - 新增 weekly W22 报告 - D
+[main/sessions/main/cf3d60e7-5990-4536-b5b7-cf3179fd602b.jsonl#L5] User: 为什么你刚才的token消耗这么快？我的余额从46元变成了17元
+[main/sessions/main/cf3d60e7-5990-4536-b5b7-cf3179fd602b.jsonl#L11] Assistant: 姜姜，我帮你查了一下。来看最近的 session 消耗： --- **最近几小时的 session 消耗一览：** | 会话 | Token | 费用 | |------|-------|------| | Karpathy-skill 分析（dashboard） | 154K | $0.37 | | 每周深度回顾（cron） | 90K | $0.37 | | 飞书对话 | 109K | $0.10 | | GitHub 备份（cron） | 27K | $0.05 | | GBrain 同步（cron） | 26K | 
+[main/sessions/main/cf3d60e7-5990-4536-b5b7-cf3179fd602b.jsonl#L11] Assistant: 的算力，换成 Flash 能省不少～
+[main/sessions/main/768880d3-0453-4645-a32e-365e6d0614c8.jsonl#L1430] Assistant: 记忆体系全线正常 ✅ - GB 2AM: +10页, 38 chunks, 100%嵌入 - MD 3AM: 提炼+周回顾完成 - 飞书: 11% context, OK HEARTBEAT_OK

@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-05-31 02:00（每周深度回顾）
+> 最后更新：2026-05-28 07:37（早间补刀）
 
 ---
 
@@ -12,7 +12,7 @@
 - Telegram 对话整理保存到 `memory/` 目录，文件名格式：`YYYY-MM-DD_telegram-chat-log.md`
 
 ### 模型与配置
-- 主 agent 默认使用 deepseek/deepseek-v4-pro（2026-05-25 由姜姜手动切换）
+- 主 agent 默认使用 deepseek/deepseek-v4-flash（2026-06-01 姜姜从 pro 切回 flash）
 - Thinking 模式由姜姜在 WebChat 端自行管理，不在 Telegram 端干预
 - 硅基流动生图默认模型：Z-Image-Turbo（2026-05-26 姜姜选择，理由：中英文文本渲染能力强，指令遵循好）
 - Z-Image-Turbo API 模型名：`Tongyi-MAI/Z-Image-Turbo`
