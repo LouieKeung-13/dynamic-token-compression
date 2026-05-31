@@ -28,7 +28,7 @@
 ### Agent 主模型分配 · 已落地（2026-05-30）
 | Agent | 主模型 | fallback |
 |-------|--------|----------|
-| 雅琳(main) | deepseek/deepseek-v4-pro | 硅基flash→百炼flash→官flash→gpt-5.4-mini→claude haiku |
+| 雅琳(main) | deepseek/deepseek-v4-flash | 硅基flash→百炼flash→官flash→gpt-5.4-mini→claude haiku（多agent任务前询问是否切Pro）|
 | 馒头(mind) | siliconflow V4 Flash | pro→官flash→百炼flash |
 | 卡兹克(khazix) | deepseek/deepseek-v4-pro | 同上5层 |
 | 十三(void) | deepseek/deepseek-v4-pro | 同上5层 |
