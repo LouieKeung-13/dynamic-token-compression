@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-05-28 07:37（早间补刀）
+> 最后更新：2026-06-01 05:56（会话归档）
 
 ---
 
@@ -19,6 +19,13 @@
 - ⚠️ Z-Image-Turbo **不在 OpenClaw image_generate 供应商列表**，出图需走 exec 直接调硅基流动 API
 - 硅基流动 API：端点 `POST https://api.siliconflow.cn/v1/images/generations`，Key 位置 `models.providers.siliconflow.apiKey`
 - OpenAI gpt-image-2：已配置可用，按token计费（约 $0.15-0.45/张 1024×1536），走 image_generate 工具
+- ❌ **OpenAI gpt-image-2 中国大陆网络不可达**（2026-06-01 验证：两次ETIMEDOUT，需代理/中转才能使用）
+- **Laozhang（老张）API**：2026-06-01 绑定并验证可用，国内直连通畅
+  - 端点：`https://api.laozhang.ai/v1`，API类型：`openai-completions`
+  - 可用模型：`gpt-image-1`, `gpt-image-2`, `gpt-image-2-vip`（支持size）, `flux-kontext-pro`, `flux-kontext-max`
+  - 图片生成：`POST /v1/images/generations`，返回 `data[0].b64_json` 或 `data[0].url`
+  - ⚠️ 不在 image_generate 内置供应商列表，需走 exec/urllib 直调
+  - 生成1024×1536约80秒，2.19MB
 
 ### Telegram & active-memory · 永久封存（2026-05-30）
 - 🔴 Telegram 不再开通，等姜姜主动提
@@ -34,7 +41,14 @@
 | 十三(void) | deepseek/deepseek-v4-pro | 同上5层 |
 | 猴子(eugene) | siliconflow V4 Flash | pro→官flash→百炼flash |
 | 霸王龙(fixer) | siliconflow V4 Flash | pro→官flash→百炼flash |
-| 狐狸(prompt) | deepseek/deepseek-v4-pro | 同上5层 |
+| 狐狸(prompt) | deepseek/deepseek-v4-pro | 硅基flash→百炼flash→官flash→freemodel→freemodel-claude |
+
+### Image Generation API 对照（2026-06-01 更新）
+| API | 直连 | 速度 | 质量 | 方式 |
+|-----|------|------|------|------|
+| SiliconFlow Z-Image-Turbo | ✅ 国内直连 | ~142秒 | 好 | exec直调 |
+| Laozhang gpt-image-2-vip | ✅ 国内直连 | ~80秒 | 好 | exec直调 |
+| OpenAI gpt-image-2 | ❌ TIMEDOUT | — | — | 需代理 |
 
 ### 智力层审计收尾 · 全部完成（2026-05-29）
 - ✅ 清理 3 个破损 baoyu skill
@@ -215,6 +229,10 @@
 - 关键资产文件：`media/橙皮兔_视觉特征文档.md`，`reports/PlanetJ_品牌知识库.md`
 - 圣诞三方案成品：media/christmas_a_crystal_tree.png, christmas_b_classroom.png, christmas_c_cauldron.png
 - 橙皮兔三方向海报：media/halloween_v3.png, newproduct_v3.png, breakfast_v3.png + V4 万圣版 media/halloween_v3.png (05-30)
+- **橙皮兔万圣节V5/V6**（2026-06-01）
+  - V5: Z-Image-Turbo 生成（halloween_v5_zimg.png，1.8MB）
+  - V6: Laozhang gpt-image-2-vip 生成（halloween_v6_laozhang.png，2.19MB）
+  - 两版均使用 orange peel HELMET 术语，无 "hood" 关键词
 - 港澳吸烟区App分析报告：reports/（PDF已发飞书）
 - 图片生成管线中 fpdf2 已替代 reportlab 作为 PDF 生成方案
 
