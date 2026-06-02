@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-06-01 05:58（冒险王国资产重组）
+> 最后更新：2026-06-02 03:00（Memory Dreaming）
 
 ---
 
@@ -12,7 +12,7 @@
 - Telegram 对话整理保存到 `memory/` 目录，文件名格式：`YYYY-MM-DD_telegram-chat-log.md`
 
 ### 模型与配置
-- 主 agent 默认使用 deepseek/deepseek-v4-flash（2026-06-01 姜姜从 pro 切回 flash）
+- 主 agent 默认使用 deepseek/deepseek-v4-flash（2026-06-02 姜姜从官flash切到硅基flash，又改回官flash——心跳和主agent共用一个session，无法单独设心跳模型）
 - Thinking 模式由姜姜在 WebChat 端自行管理，不在 Telegram 端干预
 - 硅基流动生图默认模型：Z-Image-Turbo（2026-05-26 姜姜选择，理由：中英文文本渲染能力强，指令遵循好）
 - Z-Image-Turbo API 模型名：`Tongyi-MAI/Z-Image-Turbo`
@@ -41,7 +41,7 @@
 | 十三(void) | deepseek/deepseek-v4-pro | 同上5层 |
 | 猴子(eugene) | siliconflow V4 Flash | pro→官flash→百炼flash |
 | 霸王龙(fixer) | siliconflow V4 Flash | pro→官flash→百炼flash |
-| 狐狸(prompt) | deepseek/deepseek-v4-pro | 硅基flash→百炼flash→官flash→freemodel→freemodel-claude |
+| 狐狸(prompt) | deepseek-v4-pro | 硅基flash→百炼flash→官flash→freemodel→freemodel-claude |
 
 ### Image Generation API 对照（2026-06-01 更新）
 | API | 直连 | 速度 | 质量 | 方式 |
@@ -220,6 +220,8 @@
 - 2026-05-30：**港澳吸烟区App商业模式分析**——姜姜发起，卡兹克+十三联合输出。法律风险极高、收入天花板¥80-150万/年。综合评分 1.8-2/5，强烈不建议商业启动。替代方案："港澳禁烟法规速查"微信小程序
 - 2026-05-30：**fpdf2 替代 reportlab**——解决中文引号编码问题，飞书 PDF 报告能力建立（10页商业分析报告成功发送）
 - 2026-05-30：**橙皮兔海报终稿**——术语从 hood→balaclava→orange peel HELMET 演进成功，万圣+新品+早餐三方向 V3/V4 海报全部完成，Z-Image-Turbo hood→cape 偏见通过改词策略规避
+- 2026-06-01：**老张 API 绑定并验证可用**，端点 `https://api.laozhang.ai/v1`，`gpt-image-2-vip` 国内直连可用，约 80 秒/张；OpenAI gpt-image-2 仍 ETIMEDOUT，需代理/中转。
+- 2026-06-01：**橙皮兔万圣海报 V5/V6 完成**，V5 由 Z-Image-Turbo 生成，V6 由老张 `gpt-image-2-vip` 生成，均使用 `orange peel HELMET` 术语并避开 `hood`。
 
 ### 角色视觉资产
 - **橙皮兔**：纯白兔子 + **包裹整个头部的橙色头套**（像连帽衫帽子，从头顶包到下巴，脖子处干净结束）。⚠️ 头套是独立穿戴物，不是皮肤色块。⚠️ **最严重AI错误：头套延展成披风/斗篷**——脖子以下绝对无任何延伸。2026-05-28 四轮海报迭代未解决此问题，Z-Image-Turbo 对"hood"一词存在系统性偏见。+ 粗黑框圆眼镜（无镜腿）+ 头顶翠绿橙蒂（星形五瓣花萼+茎）+ 绿魔石 + 短圆润耳朵（外白内粉）+ 水滴状四肢（无手指）+ 粗黑描边纯色平涂（cel-shaded，零渐变零阴影）。身体和四肢纯白，无橙色。
@@ -233,8 +235,6 @@
   - V5: Z-Image-Turbo 生成（halloween_v5_zimg.png，1.8MB）
   - V6: Laozhang gpt-image-2-vip 生成（halloween_v6_laozhang.png，2.19MB）
   - 两版均使用 orange peel HELMET 术语，无 "hood" 关键词
-- 港澳吸烟区App分析报告：reports/（PDF已发飞书）
-- 图片生成管线中 fpdf2 已替代 reportlab 作为 PDF 生成方案
 
 ## 资产目录 · 冒险王国（2026-06-01 重组）
 
@@ -272,3 +272,8 @@
 - 前任相关日期（5月30号生日）可能触发情绪波动
 - 如需协助联系专业资源，需先得姜姜同意
 - 核心信条：**责备这个词，不在词典里。**
+
+## Promoted From Short-Term Memory (2026-06-02)
+
+<!-- openclaw-memory-promotion:memory:memory/2026-05-29.md:29:29 -->
+- 官V4Pro → 硅基V4Flash → 百炼V4Flash → 官V4Flash → GPT-5.4-mini → Claude Haiku 4.5 [score=0.818 recalls=0 avg=0.620 source=memory/2026-05-29.md:29-29]
