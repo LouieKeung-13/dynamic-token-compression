@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-06-01T19:00:01.731Z",
+  "updatedAt": "2026-06-02T23:24:42.401Z",
   "entries": {
     "memory:memory/.dreams/session-corpus/2026-05-28.txt:217:217": {
       "key": "memory:memory/.dreams/session-corpus/2026-05-28.txt:217:217",
@@ -14765,18 +14765,20 @@
       "endLine": 79,
       "source": "memory",
       "snippet": "- fixer → Fixer（技术维护） - **部门分组**（`identity.team`）： - CEO：雅琳 - Creative Department：Mind、Eugene、Prompt - Commerce Department：Khazix、Void - Department of Technology：Fixer - Ministry of Law：(空) ### Control Center 源码改动 **文件变更清单：** | 文件 | 改动 | |------|------| | `src/ui/server.ts` — `TeamMemberSnapshot` | + `team: string` | | `src/ui/server.ts` — `StaffOverviewCard` | + `team: string` | | `src/ui/server.ts` — `loadTeamSnapshot()` | 解析 `identity.team`，3 条路径全覆盖 | | `src/ui/server.ts` — `buildStaffOverviewCards()` | 传递 `team` 字段 | | `src/ui/server.ts` — `renderStaffOverviewCards()` | 分组渲染：`Map<team, cards[]>` → `.staff-team-group`，带折叠 CSS | | `src/ui/server.ts` — `renderSingleStaffCard()`",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.4887720555067062,
+      "totalScore": 0.8840246558189392,
       "maxScore": 0.4887720555067062,
       "firstRecalledAt": "2026-05-31T10:38:03.455Z",
-      "lastRecalledAt": "2026-05-31T10:38:03.455Z",
+      "lastRecalledAt": "2026-06-02T23:24:42.401Z",
       "queryHashes": [
-        "2b3829625c9a"
+        "2b3829625c9a",
+        "6d1869816f16"
       ],
       "recallDays": [
-        "2026-05-31"
+        "2026-05-31",
+        "2026-06-03"
       ],
       "conceptTags": [
         "identity.team",
