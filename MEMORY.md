@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-06-02 03:00（Memory Dreaming）
+> 最后更新：2026-06-03 07:25（Memory Dreaming）
 
 ---
 
@@ -35,13 +35,13 @@
 ### Agent 主模型分配 · 已落地（2026-05-30）
 | Agent | 主模型 | fallback |
 |-------|--------|----------|
-| 雅琳(main) | deepseek/deepseek-v4-flash | 硅基flash→百炼flash→官flash→gpt-5.4-mini→claude haiku（多agent任务前询问是否切Pro）|
-| 馒头(mind) | siliconflow V4 Flash | pro→官flash→百炼flash |
-| 卡兹克(khazix) | deepseek/deepseek-v4-pro | 同上5层 |
-| 十三(void) | deepseek/deepseek-v4-pro | 同上5层 |
-| 猴子(eugene) | siliconflow V4 Flash | pro→官flash→百炼flash |
-| 霸王龙(fixer) | siliconflow V4 Flash | pro→官flash→百炼flash |
-| 狐狸(prompt) | deepseek-v4-pro | 硅基flash→百炼flash→官flash→freemodel→freemodel-claude |
+| main(雅琳) | deepseek/deepseek-v4-flash | 硅基flash→百炼flash→官flash→gpt-5.4-mini→claude haiku（多agent任务前询问是否切Pro）|
+| mind | siliconflow V4 Flash | pro→官flash→百炼flash |
+| khazix | deepseek/deepseek-v4-pro | 同上5层 |
+| void | deepseek/deepseek-v4-pro | 同上5层 |
+| eugene | siliconflow V4 Flash | pro→官flash→百炼flash |
+| fixer | siliconflow V4 Flash | pro→官flash→百炼flash |
+| prompt | deepseek-v4-pro | 硅基flash→百炼flash→官flash→freemodel→freemodel-claude |
 
 ### Image Generation API 对照（2026-06-01 更新）
 | API | 直连 | 速度 | 质量 | 方式 |
@@ -173,7 +173,7 @@
 - 极简设计=高适配性（粗描边、平涂、无复杂细节）
 - 角色即叙事中心（永远是前景C位）+ 单一情绪品牌（永远笑脸）
 - 家族角色做配角不抢戏
-对橙皮兔启示：严格执行双色分区，警惕细节过多，万圣节等暗黑主题要守住可爱底线
+- 对橙皮兔启示：严格执行双色分区，警惕细节过多，万圣节等暗黑主题要守住可爱底线
 
 ### 其他工具
 - **MinerU**：文档提取工具（flash-extract v0.5.9），支持 PDF/Word/PPT/Excel/图片/URL
@@ -273,7 +273,7 @@
 - 如需协助联系专业资源，需先得姜姜同意
 - 核心信条：**责备这个词，不在词典里。**
 
-## Promoted From Short-Term Memory (2026-06-02)
+## Promoted From Short-Term Memory (2026-06-03)
 
 <!-- openclaw-memory-promotion:memory:memory/2026-05-29.md:29:29 -->
 - 官V4Pro → 硅基V4Flash → 百炼V4Flash → 官V4Flash → GPT-5.4-mini → Claude Haiku 4.5 [score=0.818 recalls=0 avg=0.620 source=memory/2026-05-29.md:29-29]
