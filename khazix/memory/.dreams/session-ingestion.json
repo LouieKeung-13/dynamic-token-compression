@@ -1,0 +1,30 @@
+{
+  "version": 3,
+  "files": {
+    "khazix:sessions/khazix/4038bd83-f70f-4c6c-bcca-744b3492d7ef.jsonl": {
+      "mtimeMs": 1780101826438,
+      "size": 113537,
+      "contentHash": "c8d3821d55931cd09690bfdff0dadd05a38336d54dc83198fff7ad6057fdc9d1",
+      "lineCount": 14,
+      "lastContentLine": 14
+    }
+  },
+  "seenMessages": {
+    "khazix:4038bd83-f70f-4c6c-bcca-744b3492d7ef": [
+      "f7e5ee5edd00c92b93fc7e7ab9e75fb871188b1e",
+      "dbae05ee50691d7420323813314889cea9f048b0",
+      "49df6d986662c82095381fdd6df07ef30c639d52",
+      "be2f49b25600f72108bf466c2e4eade8ffcd4db9",
+      "459dec217cb6fddd2e18514974546114944a1300",
+      "b52602143f6d06f96a8fa6c944c0496afd5eee54",
+      "5582ccf912e077d24b99e7cccda10f77dcc67aa1",
+      "f15f078910b592a0a5a646f057322ffc15923ead",
+      "038dcbd24d69cb515cf8655a323bbbf82e1a2558",
+      "3d2148bcec455f3ae666bec6005bbb17a7354a76",
+      "b3fdfbbe1e279b09695887bf181ce71d824fd1e3",
+      "ca50bb9a2a38c4965d32f72ecae9ef7bf5287d76",
+      "afd4b380f33af2315413aaf8fff8855ed321635b",
+      "939dfb75506fc604bb726de38cb48ca0164e8073"
+    ]
+  }
+}
