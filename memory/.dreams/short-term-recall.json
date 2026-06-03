@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-06-02T23:25:29.643Z",
+  "updatedAt": "2026-06-02T23:49:56.926Z",
   "entries": {
     "memory:memory/.dreams/session-corpus/2026-05-29.txt:204:204": {
       "key": "memory:memory/.dreams/session-corpus/2026-05-29.txt:204:204",
@@ -653,35 +653,6 @@
         "用户",
         "大部分",
         "一个"
-      ]
-    },
-    "memory:memory/.dreams/session-corpus/2026-05-29.txt:225:225": {
-      "key": "memory:memory/.dreams/session-corpus/2026-05-29.txt:225:225",
-      "path": "memory/.dreams/session-corpus/2026-05-29.txt",
-      "startLine": 225,
-      "endLine": 225,
-      "source": "memory",
-      "snippet": "User: 你把那条记忆规则写进去吧，然后告诉我",
-      "recallCount": 0,
-      "dailyCount": 1,
-      "groundedCount": 0,
-      "totalScore": 0.58,
-      "maxScore": 0.58,
-      "firstRecalledAt": "2026-05-31T19:00:01.181Z",
-      "lastRecalledAt": "2026-05-31T19:00:01.181Z",
-      "queryHashes": [
-        "0e934d1f0d1c"
-      ],
-      "recallDays": [
-        "2026-06-01",
-        "2026-05-31"
-      ],
-      "conceptTags": [
-        "记忆",
-        "规则",
-        "进去",
-        "然后",
-        "告诉"
       ]
     },
     "memory:memory/.dreams/session-corpus/2026-05-30.txt:216:216": {
@@ -15872,6 +15843,37 @@
         "模型",
         "fallback",
         "deepseek"
+      ]
+    },
+    "memory:memory/2026-06-01.md:58:67": {
+      "key": "memory:memory/2026-06-01.md:58:67",
+      "path": "memory/2026-06-01.md",
+      "startLine": 58,
+      "endLine": 67,
+      "source": "memory",
+      "snippet": "| main(雅琳) | deepseek-v4-pro | 硅基flash→百炼flash→官flash→freemodel→freemodel-claude | | mind | 硅基flash | pro→官flash→百炼flash | | khazix | deepseek-v4-pro | 硅基flash→百炼flash→官flash→freemodel→freemodel-claude | | void | deepseek-v4-pro | 同khazix | | eugene | 硅基flash | pro→官flash→百炼flash | | fixer | 硅基flash | pro→官flash→百炼flash | | prompt | deepseek-v4-pro | 硅基flash→百炼flash→官flash→freemodel→freemodel-claude | <!-- synced: 2026-06-01 -->",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.44454219639301296,
+      "maxScore": 0.44454219639301296,
+      "firstRecalledAt": "2026-06-02T23:49:56.926Z",
+      "lastRecalledAt": "2026-06-02T23:49:56.926Z",
+      "queryHashes": [
+        "e4a46402f4b1"
+      ],
+      "recallDays": [
+        "2026-06-03"
+      ],
+      "conceptTags": [
+        "deepseek-v4-pro",
+        "freemodel-claude",
+        "deepseek",
+        "pro",
+        "flash",
+        "freemodel",
+        "claude",
+        "mind"
       ]
     },
     "memory:memory/2026-06-01.md:60:63": {

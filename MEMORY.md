@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-06-03 07:25（Memory Dreaming）
+> 最后更新：2026-06-03 17:33（MBB四部曲落成 · accenture-pmo v1.3）
 
 ---
 
@@ -35,7 +35,7 @@
 ### Agent 主模型分配 · 已落地（2026-05-30）
 | Agent | 主模型 | fallback |
 |-------|--------|----------|
-| main(雅琳) | deepseek/deepseek-v4-flash | 硅基flash→百炼flash→官flash→gpt-5.4-mini→claude haiku（多agent任务前询问是否切Pro）|
+| main(雅琳) | siliconflow/deepseek-ai/DeepSeek-V4-Pro | 硅基V4Flash→官V4Pro→百炼V4Flash→GPT-5.4-mini→Claude Haiku |
 | mind | siliconflow V4 Flash | pro→官flash→百炼flash |
 | khazix | deepseek/deepseek-v4-pro | 同上5层 |
 | void | deepseek/deepseek-v4-pro | 同上5层 |
@@ -79,6 +79,27 @@
 - contextInjection: always，bootstrapMaxChars: 12000，bootstrapTotalMaxChars: 60000
 - workspace: workspace-prompt/
 - **职责限定：** 狐狸只写提示词，不出图。猴子（Eugene）只管视觉产出。
+
+### 商业分析 Skill（2026-06-03 落地 · 四部曲完整）
+
+姜姜设计并迭代了四把商业分析 skill（MBB四部曲 + Accenture PMO 终环），均落地到 workspace：
+
+| Skill | 版本 | 路径 | 场景 |
+|-------|------|------|------|
+| `mckinsey-mece` | v3.1 | `.agents/skills/mckinsey-mece/SKILL.md` | 模糊商业问题诊断找根因（Why） |
+| `bcg-matrix` | v3.2 | `.agents/skills/bcg-matrix/SKILL.md` | 多业务线关停并转资源配置（What） |
+| `bain-profit-pool` | v3.6 | `.agents/skills/bain-profit-pool/SKILL.md` | 利润池PE视角退出/内部核算（Where to go） |
+| `accenture-pmo` | v1.3 | `.agents/skills/accenture-pmo/SKILL.md` | 战略落地工程化翻译与PMO排期（How to build） |
+
+**mckinsey-mece**：边界定义 → 动态框架路由(利润树/安索夫/价值链/混合/兜底) → 概率加权假说(🟢🟡🔴来源追溯+互斥自检) → 时间分层验证(24h/1周/长期)
+
+**bcg-matrix**：盘点约束 → 四象限归类(数据校准+缺失预警) → 冷酷调配(90天Go/No-go退出) → 双向Pre-mortem(瘦狗断臂+明星熔断) → 零和可视化(100%自检)
+
+**bain-profit-pool**：利润池可视化(🟢🔵🟡置信度标签) → PE三杠杆拆解(利润率×营收质量×估值倍数) → 全量反噬施压 → 概率加权退出倒推(Base/Bull/Bear) → 资本效率剥离(区别于BCG市场份额瘦狗) → 双向逻辑锁执行
+
+**accenture-pmo**：四部曲承接检验 → 跨部门SLA握手与防扯皮 → 康威定律架构图(Mermaid定责) → 三级灾备(L1局部/L2链路/L3灾难·双段输出) → PMO里程碑+回滚&熔断双机制 → 执行逻辑锁删废话
+
+完整串联：**MECE 诊断根因 (Why) → BCG 关停并转 (What) → Bain 利润穿透 (Where to go) → Accenture 落地执行 (How to build)**。PMO 不做战略判断，承接前置结论做工程化翻译；战略模糊时拒绝强行落地，回推前置 skill 补齐。设计迭代通过 GitHub Gist → 雅琳逐版分析反馈 → 姜姜快速迭代 → 雅琳落地。
 
 ### 操作规则
 - 🚨 所有操作必须先确认再执行（记忆更新、文件写入、配置修改、命令运行）
@@ -222,6 +243,7 @@
 - 2026-05-30：**橙皮兔海报终稿**——术语从 hood→balaclava→orange peel HELMET 演进成功，万圣+新品+早餐三方向 V3/V4 海报全部完成，Z-Image-Turbo hood→cape 偏见通过改词策略规避
 - 2026-06-01：**老张 API 绑定并验证可用**，端点 `https://api.laozhang.ai/v1`，`gpt-image-2-vip` 国内直连可用，约 80 秒/张；OpenAI gpt-image-2 仍 ETIMEDOUT，需代理/中转。
 - 2026-06-01：**橙皮兔万圣海报 V5/V6 完成**，V5 由 Z-Image-Turbo 生成，V6 由老张 `gpt-image-2-vip` 生成，均使用 `orange peel HELMET` 术语并避开 `hood`。
+- 2026-06-03 17:33：**Accenture PMO v1.3 落地**——商业分析四部曲终环完成。从 v1.2 的 `accenture-sop` 改名升级为 v1.3 `accenture-pmo`：新增前置承接检验（缺失则高亮预警）、`current_tech_stack` 升为必填、`strategic_decision` 要求包含前置推演结论。完整链路：MECE→BCG→Bain→Accenture（Why→What→Where→How）。
 
 ### 角色视觉资产
 - **橙皮兔**：纯白兔子 + **包裹整个头部的橙色头套**（像连帽衫帽子，从头顶包到下巴，脖子处干净结束）。⚠️ 头套是独立穿戴物，不是皮肤色块。⚠️ **最严重AI错误：头套延展成披风/斗篷**——脖子以下绝对无任何延伸。2026-05-28 四轮海报迭代未解决此问题，Z-Image-Turbo 对"hood"一词存在系统性偏见。+ 粗黑框圆眼镜（无镜腿）+ 头顶翠绿橙蒂（星形五瓣花萼+茎）+ 绿魔石 + 短圆润耳朵（外白内粉）+ 水滴状四肢（无手指）+ 粗黑描边纯色平涂（cel-shaded，零渐变零阴影）。身体和四肢纯白，无橙色。
