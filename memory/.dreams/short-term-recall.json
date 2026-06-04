@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-06-04T01:26:31.010Z",
+  "updatedAt": "2026-06-04T01:35:34.685Z",
   "entries": {
     "memory:memory/.dreams/session-corpus/2026-05-31.txt:132:132": {
       "key": "memory:memory/.dreams/session-corpus/2026-05-31.txt:132:132",
@@ -6605,33 +6605,6 @@
         "然后",
         "push",
         "github"
-      ]
-    },
-    "memory:memory/.dreams/session-corpus/2026-06-02.txt:17:17": {
-      "key": "memory:memory/.dreams/session-corpus/2026-06-02.txt:17:17",
-      "path": "memory/.dreams/session-corpus/2026-06-02.txt",
-      "startLine": 17,
-      "endLine": 17,
-      "source": "memory",
-      "snippet": "User: 把心跳 session改成硅基 flash",
-      "recallCount": 0,
-      "dailyCount": 1,
-      "groundedCount": 0,
-      "totalScore": 0.58,
-      "maxScore": 0.58,
-      "firstRecalledAt": "2026-06-02T23:25:28.275Z",
-      "lastRecalledAt": "2026-06-02T23:25:28.275Z",
-      "queryHashes": [
-        "e10dbdebc851"
-      ],
-      "recallDays": [
-        "2026-06-03",
-        "2026-06-02"
-      ],
-      "conceptTags": [
-        "心跳",
-        "改成",
-        "flash"
       ]
     },
     "memory:memory/.dreams/session-corpus/2026-06-02.txt:170:170": {
@@ -15757,15 +15730,16 @@
       "endLine": 42,
       "source": "memory",
       "snippet": "- JSON 直接编辑 openclaw.json + restart 生效 ## MEMORY.md 更新 - 四部曲完整串联记录 + Accenture PMO v1.3 落地时间线 ## 英国宠物用品跨境盘子 · 完整作战方案 - 19:00-19:31，姜姜发起，十三 + 卡兹克 + 雅琳三 agent 联合协作 - 十三（Void）：名人堂三巨头推演（Thiel/Knight/Munger），阶段一顶层战略 + 阶段二 Q1-Q6 落地路径 - 卡兹克（Khazix）：hv-analysis 横纵分析深度报告，14页PDF，英国宠物用品市场地面情报 - 雅琳：整合两方 → 综合报告 → session + 飞书文档 ### 核心产出 - 战略内核：不跟经销商抢同一个货架，而是把经销商脚下的地板变成天花板 - Thiel 五柱模型：法律护城河/数据威尼斯/DTC三件事/经销商升级/跨品类暗度陈仓 - Knight 三层漏斗：顶层品牌圣殿/中层授权竞技场/底层基础设施 - Munger 三禁忌：DTC不打价格战/爆款下放给缓冲/绝不偷经销商客户 - 修正品类优先级：宠物保健品🥇 + 环保玩具🥈（取代原齿科/化毛） - 73%品牌Amazon两年内失败（Emplicit 2025） - 完整合规成本估算（非食品£2K-6K，食品/保健品£8K-25K） ### 产出物 - 综合报告 Markdown: `reports/uk_pet_crossborder_integrated_report.md` - 综合报告飞书: https://feishu.cn/doc",
-      "recallCount": 1,
+      "recallCount": 2,
       "dailyCount": 0,
       "groundedCount": 0,
-      "totalScore": 0.395015612244606,
-      "maxScore": 0.395015612244606,
+      "totalScore": 0.8450448125600815,
+      "maxScore": 0.45002920031547544,
       "firstRecalledAt": "2026-06-03T23:47:11.140Z",
-      "lastRecalledAt": "2026-06-03T23:47:11.140Z",
+      "lastRecalledAt": "2026-06-04T01:35:34.685Z",
       "queryHashes": [
-        "6e4fb73c33e2"
+        "6e4fb73c33e2",
+        "1a3cb030d060"
       ],
       "recallDays": [
         "2026-06-04"
@@ -15907,6 +15881,37 @@
         "修正",
         "优先",
         "宠物"
+      ]
+    },
+    "memory:memory/2026-06-03.md:36:45": {
+      "key": "memory:memory/2026-06-03.md:36:45",
+      "path": "memory/2026-06-03.md",
+      "startLine": 36,
+      "endLine": 45,
+      "source": "memory",
+      "snippet": "- 修正品类优先级：宠物保健品🥇 + 环保玩具🥈（取代原齿科/化毛） - 73%品牌Amazon两年内失败（Emplicit 2025） - 完整合规成本估算（非食品£2K-6K，食品/保健品£8K-25K） ### 产出物 - 综合报告 Markdown: `reports/uk_pet_crossborder_integrated_report.md` - 综合报告飞书: https://feishu.cn/docx/XVOnddhRaosm2XxYVu3chrcUntb - 横纵分析PDF: `khazix/reports/uk_pet_supplies_hv_analysis.pdf` - 横纵分析源文件: `khazix/reports/uk_pet_supplies_report.md`",
+      "recallCount": 1,
+      "dailyCount": 0,
+      "groundedCount": 0,
+      "totalScore": 0.4147007882595062,
+      "maxScore": 0.4147007882595062,
+      "firstRecalledAt": "2026-06-04T01:35:34.685Z",
+      "lastRecalledAt": "2026-06-04T01:35:34.685Z",
+      "queryHashes": [
+        "1a3cb030d060"
+      ],
+      "recallDays": [
+        "2026-06-04"
+      ],
+      "conceptTags": [
+        "取代原齿科/化毛",
+        "2k-6k",
+        "食品/保健品",
+        "8k-25k",
+        "修正",
+        "优先",
+        "宠物",
+        "保健"
       ]
     },
     "memory:memory/2026-06-03.md:4:7": {
