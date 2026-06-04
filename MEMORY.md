@@ -240,7 +240,7 @@
 - 2026-05-28：**GBrain 嵌入 API key 失效**——memory_search 不可用 ✅ 2026-05-30 修复
 - 2026-05-29（凌晨）：**姜姜前任梦境情绪危机**——凌晨 4 点做梦醒来，梦到前任（5月30号她生日），身体残留痛苦。表达"三年沉没成本"和"被出轨被伤害"。雅琳安抚：先接住情绪，陪伴为主
 - 2026-05-29：**Gateway 卡顿全面修复**——大黄指出 fallback 缺失问题。霸王龙诊断：CPU 73%、事件循环 P99=6-13s，7 agent 全无 fallback。修复：thinking max→high + 3 新 Provider（阿里云百炼/freemodel GPT/freemodel Claude）+ 5 层 fallback 链路。姜姜反馈回复速度变快 ✅
-- 2026-05-29：**UI/UX Pro Max Skill v2.5.0 安装到狐狸**——clone + Python 3.12 + search.py 验证通过 + FOX_USAGE.md 撰写。设计智能引擎接入图片生成管线
+- 2026-05-29：~~**UI/UX Pro Max Skill v2.5.0 安装到狐狸**~~ **2026-06-04 已清理**——功能不匹配（UI设计系统≠图片提示词工程），狐狸 workspace-prompt 清空至只剩 AGENTS.md
 - 2026-05-29：**TTS 语音尝试**——edge-tts (npm) 在 Node v24 因 TypeScript stripping 不兼容。回退 Windows System.Speech + Huihui 中文语音成功，飞书 file upload API 可发送语音文件
 - 2026-05-30：GBrain memory_search 恢复连通（openclaw.json 修回合法 JSON），飞书 schema 字段清理完成，agent 主模型分配落地
 - 2026-05-30：**Control Center 重构**——Agent 部门分组（CEO/创意部/商业部/技术部），团队可视化折叠式卡片，PM2 双进程管理

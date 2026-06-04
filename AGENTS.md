@@ -119,6 +119,18 @@ Reactions are lightweight social signals. Humans use them constantly — they sa
 
 **Don't overdo it:** One reaction per message max. Pick the one that fits best.
 
+## Dispatch 反截断规则（强制）
+
+子 agent（void/khazix/prompt 等）的大段产出**必须写文件，不能塞消息**。
+
+原因：模型单次输出有 token 上限 + sessions_history 回捞有字节截断，长报告在消息里会被掐断。
+
+规则：
+1. **spawn 任务指令末尾自动追加**：
+   > 完整产出写入 `workspace/reports/` 下的 .md 文件，最后一条消息只写一句摘要 + 文件路径。父 agent 会 read 文件取完整内容。
+2. 子 agent workspace 的 AGENTS.md 已含对应规则（void/khazix 共用主 workspace AGENTS.md，prompt 见 workspace-prompt/AGENTS.md）
+3. 狐狸（prompt）同样适用——多版提示词写入文件而非消息
+
 ## Tools
 
 Skills provide your tools. When you need one, check its `SKILL.md`. Keep local notes (camera names, SSH details, voice preferences) in `TOOLS.md`.
