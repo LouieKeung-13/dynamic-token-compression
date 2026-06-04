@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-06-03 17:33（MBB四部曲落成 · accenture-pmo v1.3）
+> 最后更新：2026-06-04 08:12（data-dossier v1.0 反幻觉数据采集层 · 六步链闭环）
 
 ---
 
@@ -80,16 +80,22 @@
 - workspace: workspace-prompt/
 - **职责限定：** 狐狸只写提示词，不出图。猴子（Eugene）只管视觉产出。
 
-### 商业分析 Skill（2026-06-03 落地 · 四部曲完整）
+### 商业分析 Skill（2026-06-04 更新 · 六步链闭环）
 
-姜姜设计并迭代了四把商业分析 skill（MBB四部曲 + Accenture PMO 终环），均落地到 workspace：
+姜姜设计并迭代了六把商业分析 skill（反幻觉数据采集层 + hall-of-fame + MBB四部曲 + PMO 终环），均落地到 workspace。**全部挂在十三（Void）身上**：
 
 | Skill | 版本 | 路径 | 场景 |
 |-------|------|------|------|
+| `data-dossier` | v1.0 | `.agents/skills/data-dossier/SKILL.md` | 🔍 **反幻觉数据采集**——web_search→web_fetch逐条验证→结构化卷宗（每条带URL+时间戳+🟢🟡🔴标签），严禁编造 |
+| `hall-of-fame` | — | `skills/hall-of-fame/SKILL.md` | 💡 名人堂战略推演（创意发散·人格模拟） |
 | `mckinsey-mece` | v3.1 | `.agents/skills/mckinsey-mece/SKILL.md` | 模糊商业问题诊断找根因（Why） |
 | `bcg-matrix` | v3.2 | `.agents/skills/bcg-matrix/SKILL.md` | 多业务线关停并转资源配置（What） |
 | `bain-profit-pool` | v3.6 | `.agents/skills/bain-profit-pool/SKILL.md` | 利润池PE视角退出/内部核算（Where to go） |
 | `accenture-pmo` | v1.3 | `.agents/skills/accenture-pmo/SKILL.md` | 战略落地工程化翻译与PMO排期（How to build） |
+
+**完整链路**：`data-dossier（数据采集·反幻觉）→ hall-of-fame（战略假说）→ MECE（根因诊断）→ BCG（资源配置）→ Bain（利润穿透）→ PMO（落地执行）`
+
+**data-dossier v1.0**（2026-06-04 雅琳创建）：通用参数化设计——接收任意研究主题+数据维度列表，执行 web_search/web_fetch 逐条验证，输出标准化数据卷宗（每条数据强制带 URL + 抓取时间戳 + 🟢🟡🔴🚫⚠️ 置信度标签）。铁律：严禁从训练数据凭空生成数字并伪装为搜索结果；搜索无果标注 🚫 [数据不可得] 不编造。下游 MBB skill 收到 🔴 数据自动降级或回推要求补充。
 
 **mckinsey-mece**：边界定义 → 动态框架路由(利润树/安索夫/价值链/混合/兜底) → 概率加权假说(🟢🟡🔴来源追溯+互斥自检) → 时间分层验证(24h/1周/长期)
 
