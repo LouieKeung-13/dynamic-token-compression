@@ -32,23 +32,13 @@
 - 🔴 active-memory 插件已从配置彻底删除，不再启用
 - 雅琳不主动提议这两个
 
-### Agent 主模型分配（2026-06-04 更新 · 商业团队全硅基 V4 Pro）
+### Agent 主模型分配（2026-06-04 20:30 更新 · 省钱优化：全员 Flash，仅 main 保留 Pro）
 | Agent | 主模型 | fallback（统一 5 层） |
 |-------|--------|----------|
-| main(雅琳) | 硅基 V4 Pro | Flash→官Pro→百炼Flash→GPT5.4m→Haiku 4.5 |
-| Peeler(洋葱) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
-| Void(十三) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
-| Khazix(卡兹克) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
-| Mckinsey(麦肯锡) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
-| BSG(波士顿) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
-| Bain(贝恩) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
-| Accenture(埃森哲) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
-| prompt(狐狸) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
-| mind | 硅基 V4 Flash | Pro→官Flash→百炼Flash |
-| eugene | 硅基 V4 Flash | Pro→官Flash→百炼Flash |
-| fixer | 硅基 V4 Flash | Pro→官Flash→百炼Flash |
+| main(雅琳) | 硅基 V4 Pro | Flash→百炼Flash→DS官Flash→GPT5.4m→Haiku 4.5 |
+| 其余 11 个子 agent | **硅基 V4 Flash** | 硅基Flash→百炼Flash→DS官Flash→GPT5.4m→Haiku 4.5 |
 
-注：商业团队 7 agent 全部去 DeepSeek 官方，fallback 链路不经过官 V4 Pro/Flash。
+说明：2026-06-04 汐月省钱优化执行——子 agent 从 Pro 全切 Flash（3-5x 便宜），fallback 标准化去除官 Pro。SOUL.md 瘦身约 1KB（记忆同步规则拆至 sop/SOUL-memory-sync.md）。
 
 ### Image Generation API 对照（2026-06-01 更新）
 | API | 直连 | 速度 | 质量 | 方式 |
