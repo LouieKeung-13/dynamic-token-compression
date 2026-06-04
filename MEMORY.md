@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-06-04 12:00（战略转向：全盘押注情绪复购潮牌模式 · 原P0消耗品路径全面冻结）
+> 最后更新：2026-06-04 14:05（商业分析架构重构·12 agent·PMO v6.0已删除·YALIN FLOW v7.0落盘）
 
 ---
 
@@ -32,16 +32,23 @@
 - 🔴 active-memory 插件已从配置彻底删除，不再启用
 - 雅琳不主动提议这两个
 
-### Agent 主模型分配 · 已落地（2026-05-30）
-| Agent | 主模型 | fallback |
+### Agent 主模型分配（2026-06-04 更新 · 商业团队全硅基 V4 Pro）
+| Agent | 主模型 | fallback（统一 5 层） |
 |-------|--------|----------|
-| main(雅琳) | siliconflow/deepseek-ai/DeepSeek-V4-Pro | 硅基V4Flash→官V4Pro→百炼V4Flash→GPT-5.4-mini→Claude Haiku |
-| mind | siliconflow V4 Flash | pro→官flash→百炼flash |
-| khazix | deepseek/deepseek-v4-pro | 同上5层 |
-| void | deepseek/deepseek-v4-pro | 同上5层 |
-| eugene | siliconflow V4 Flash | pro→官flash→百炼flash |
-| fixer | siliconflow V4 Flash | pro→官flash→百炼flash |
-| prompt | deepseek-v4-pro | 硅基flash→百炼flash→官flash→freemodel→freemodel-claude |
+| main(雅琳) | 硅基 V4 Pro | Flash→官Pro→百炼Flash→GPT5.4m→Haiku 4.5 |
+| Peeler(洋葱) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
+| Void(十三) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
+| Khazix(卡兹克) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
+| Mckinsey(麦肯锡) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
+| BSG(波士顿) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
+| Bain(贝恩) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
+| Accenture(埃森哲) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
+| prompt(狐狸) | 硅基 V4 Pro | Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
+| mind | 硅基 V4 Flash | Pro→官Flash→百炼Flash |
+| eugene | 硅基 V4 Flash | Pro→官Flash→百炼Flash |
+| fixer | 硅基 V4 Flash | Pro→官Flash→百炼Flash |
+
+注：商业团队 7 agent 全部去 DeepSeek 官方，fallback 链路不经过官 V4 Pro/Flash。
 
 ### Image Generation API 对照（2026-06-01 更新）
 | API | 直连 | 速度 | 质量 | 方式 |
@@ -54,58 +61,54 @@
 - ✅ 清理 3 个破损 baoyu skill
 - ✅ HEARTBEAT.md 路径修正 + GitHub 备份检查 + Telegram/active-memory 说明
 
-### Agent 中文名映射（2026-05-27）
+### Agent 中文名映射（2026-06-04 更新 · 12 agent 架构）
 
 姜姜用中文名叫我时就匹配对应 agent，对外显示仍用英文。
 
-| Agent ID | 中文名 | 职责 |
-|----------|--------|------|
-| main | 雅琳 | 总管家，生活工作流管理 |
-| mind | 馒头、慢慢 | 创意精灵，视频、策划 |
-| khazix | 卡兹克 | 商业掠食者，拆模式、算账 |
-| void | 十三 | 名人堂分析，多专家交叉论证 |
-| eugene | 猴子 | 执行助理，视觉产出 |
-| prompt | 狐狸 | 提示词工程，视觉搜索 |
-| fixer | 霸王龙 | 系统运维 |
+| Agent ID | 别称 | 中文名 | 职责 |
+|----------|------|--------|------|
+| main | — | 雅琳 | 总管家/PMO |
+| Peeler | 洋葱 | 剥洋葱 | 反幻觉数据采集 |
+| Void | 十三 | 十三 | 名人堂战略假说 + 可选终审压测 |
+| Khazix | 卡兹克 | 卡兹克 | hv-analysis 横纵分析（独立跑道，不进MBB） |
+| Mckinsey | 麦肯锡 | 麦肯锡 | 根因诊断（mckinsey-mece） |
+| BSG | 波士顿 | 波斯顿 | 资源配置（bcg-matrix） |
+| Bain | 贝恩 | 贝恩 | 利润穿透（bain-profit-pool） |
+| Accenture | 埃森哲 | 埃森哲 | 落地蓝图（accenture-pmo） |
+| mind | — | 馒头/慢慢 | 视频创意 |
+| eugene | — | 猴子 | 图片创意/视觉产出 |
+| prompt | — | 狐狸 | 提示词工程/视觉搜索 |
+| fixer | — | 霸王龙 | 系统运维 |
 
-### Prompt Agent（狐狸）配置
-- Agent ID: `prompt`，模型 deepseek-v4-pro，thinking=max
+### Prompt Agent（狐狸）配置（2026-06-04 更新）
+- Agent ID: `prompt`，模型 硅基 V4 Pro（从官 V4 Pro 迁入 · 统一商业团队模型），thinking=max
+- fallback: 硅基Flash→百炼Flash→GPT-5.4m→Haiku 4.5
 - skills: tavily-search, browser-automation（视觉搜索 + 参考图检索）
-- **2026-05-29 新增：UI/UX Pro Max Skill v2.5.0**（设计智能引擎），workspace: workspace-prompt/ui-ux-pro-max-skill/
-  - 核心能力：search.py --design-system 自动生成配色/字体/风格/动效/反模式
-  - 使用指南：ui-ux-pro-max-skill/FOX_USAGE.md
-  - 数据：161产品品类 × 67风格 × 161配色 × 57字体 × 99UX指南
-  - 依赖：Python 3.12（已装）
-- contextInjection: always，bootstrapMaxChars: 12000，bootstrapTotalMaxChars: 60000
-- workspace: workspace-prompt/
-- **职责限定：** 狐狸只写提示词，不出图。猴子（Eugene）只管视觉产出。
+- workspace: workspace-prompt/，contextInjection: always
+- **职责限定：** 狐狸只写提示词，不出图。猴子只管视觉产出。
 
-### 商业分析 Skill（2026-06-04 更新 · 六步链闭环）
+### 商业分析 Agent 架构（2026-06-04 重构 · 12 agent 各司一职）
 
-姜姜设计并迭代了六把商业分析 skill（反幻觉数据采集层 + hall-of-fame + MBB四部曲 + PMO 终环），均落地到 workspace。**全部挂在十三（Void）身上**：
+2026-06-04 姜姜决策：将原挂在 Void 身上的 6 个 skill 拆分为独立 agent。新建 Peeler/Mckinsey/BSG/Bain/Accenture 共 5 个，Void 精简为纯 hall-of-fame，Khazix 精简为纯 hv-analysis。
 
-| Skill | 版本 | 路径 | 场景 |
-|-------|------|------|------|
-| `data-dossier` | v1.0 | `.agents/skills/data-dossier/SKILL.md` | 🔍 **反幻觉数据采集**——web_search→web_fetch逐条验证→结构化卷宗（每条带URL+时间戳+🟢🟡🔴标签），严禁编造 |
-| `hall-of-fame` | — | `skills/hall-of-fame/SKILL.md` | 💡 名人堂战略推演（创意发散·人格模拟） |
-| `mckinsey-mece` | v3.1 | `.agents/skills/mckinsey-mece/SKILL.md` | 模糊商业问题诊断找根因（Why） |
-| `bcg-matrix` | v3.2 | `.agents/skills/bcg-matrix/SKILL.md` | 多业务线关停并转资源配置（What） |
-| `bain-profit-pool` | v3.6 | `.agents/skills/bain-profit-pool/SKILL.md` | 利润池PE视角退出/内部核算（Where to go） |
-| `accenture-pmo` | v1.3 | `.agents/skills/accenture-pmo/SKILL.md` | 战略落地工程化翻译与PMO排期（How to build） |
+**完整架构文件：** `sop/YALIN_FLOW.md`（含 Mermaid 图 + 树状 ASCII + 调度卡片 + 红线 + 三条纪律）
 
-**完整链路**：`data-dossier（数据采集·反幻觉）→ hall-of-fame（战略假说）→ MECE（根因诊断）→ BCG（资源配置）→ Bain（利润穿透）→ PMO（落地执行）`
+**流水线：**
+```
+🧅 Peeler(洋葱) data-dossier → 数据卷宗
+      ├── 🕳️ Void(十三) hall-of-fame → 战略假说 → 进 MBB
+      └── 🦂 Khazix(卡兹克) hv-analysis → 横纵报告 → 不进 MBB，独立交付
 
-**data-dossier v1.0**（2026-06-04 雅琳创建）：通用参数化设计——接收任意研究主题+数据维度列表，执行 web_search/web_fetch 逐条验证，输出标准化数据卷宗（每条数据强制带 URL + 抓取时间戳 + 🟢🟡🔴🚫⚠️ 置信度标签）。铁律：严禁从训练数据凭空生成数字并伪装为搜索结果；搜索无果标注 🚫 [数据不可得] 不编造。下游 MBB skill 收到 🔴 数据自动降级或回推要求补充。
+📊 Mckinsey(麦肯锡) 强制读卷宗+假说 → 📐 BSG(波士顿) 强制读诊断 → 💰 Bain(贝恩) 强制读矩阵 → 🏗️ Accenture(埃森哲) 强制拉齐前三者 → 蓝图
+      ↓
+😘 雅琳 → 问姜姜要压测吗 → 🕳️ 十三压测（可选）→ 交付
+```
 
-**mckinsey-mece**：边界定义 → 动态框架路由(利润树/安索夫/价值链/混合/兜底) → 概率加权假说(🟢🟡🔴来源追溯+互斥自检) → 时间分层验证(24h/1周/长期)
+**红线：**🚫 卡兹克不进 MBB / 🚫 MBB 不得跳过上游读文件 / 🚫 外部展示用树状 ASCII
 
-**bcg-matrix**：盘点约束 → 四象限归类(数据校准+缺失预警) → 冷酷调配(90天Go/No-go退出) → 双向Pre-mortem(瘦狗断臂+明星熔断) → 零和可视化(100%自检)
+**三条调度纪律：**文件闭环 / 10min熔断 / 信源可溯
 
-**bain-profit-pool**：利润池可视化(🟢🔵🟡置信度标签) → PE三杠杆拆解(利润率×营收质量×估值倍数) → 全量反噬施压 → 概率加权退出倒推(Base/Bull/Bear) → 资本效率剥离(区别于BCG市场份额瘦狗) → 双向逻辑锁执行
-
-**accenture-pmo**：四部曲承接检验 → 跨部门SLA握手与防扯皮 → 康威定律架构图(Mermaid定责) → 三级灾备(L1局部/L2链路/L3灾难·双段输出) → PMO里程碑+回滚&熔断双机制 → 执行逻辑锁删废话
-
-完整串联：**MECE 诊断根因 (Why) → BCG 关停并转 (What) → Bain 利润穿透 (Where to go) → Accenture 落地执行 (How to build)**。PMO 不做战略判断，承接前置结论做工程化翻译；战略模糊时拒绝强行落地，回推前置 skill 补齐。设计迭代通过 GitHub Gist → 雅琳逐版分析反馈 → 姜姜快速迭代 → 雅琳落地。
+**PMO 协议 v6.0：** 2026-06-04 已删除（12 agent 单一职责自带防过载，不再需要 5 步防宕机协议）。
 
 ### 操作规则
 - 🚨 所有操作必须先确认再执行（记忆更新、文件写入、配置修改、命令运行）
@@ -116,22 +119,17 @@
 - 📄 所有生成的文档/报告/PDF，编制人/调研员/作者统一用 **LouieKeung**（2026-05-31 姜姜指定）
 - ⚠️ 更新 OpenClaw 前必须先 `openclaw config validate` + `openclaw doctor --fix`，否则 config 校验失败会导致重启后 gateway 无法启动（2026-05-31 教训：更新到 2026.5.28 时 identity 字段验证失败，姜姜手动 dr --fix 才恢复）
 
-### PMO 调度协议 · yalin-pmo-protocol v6.0（2026-06-04 终版落盘）
+### YALIN 商业分析流水线 v7.0（2026-06-04 终版 · 替代 PMO v6.0）
 
-**📌 绝对触发条件（Trigger Boundary）：**
-本协议**仅**在向【十三/Void】或【卡兹克/Khazix】分配复杂商业推演、数据抓取与算账任务时激活。
-与姜姜日常沟通、简单问答、或处理非调兵遣将类任务时，保持原本高效干练的沟通状态，无需套用此流程。
-一旦触发，立即化身冷血 PMO，强制执行 5 步防宕机工作流 + 配套指令模板。
+**完整架构：** `sop/YALIN_FLOW.md`
 
-**完整协议文件：** `workspace/sop/yalin-pmo-protocol-v6.0.md`
+**PMO 协议 v6.0：** 已删除（12 agent 单一职责自带防过载）。
 
-**协议核心摘要：**
-- 🧭 阶段 0：路由决策卡（L1 快速算账 / L2 标准分析 / L3 全链推演）
-- 🔍 阶段 1：并行抓取（强制 `data-dossier` skill）→ 数据汇总凭证。全线 🚫 阵亡时三选一不自锁
-- 🧠 阶段 2：真空推演（断网断写）。L3 任务 MECE 后强制@老板中转，5 分钟超时雅琳代验放行
-- 🔪 阶段 3：冷血四重查杀（信源溯源+概率三档+废话剔除+反幻觉抽检）。打回上限 2 次防死循环
-- ✅ 阶段 4：闭环校验（读首尾 50+10 行）→ 两级故障回退（I/O 级→重落盘，内容级→回阶段 2）
-- ⏱ 全局熔断 20 分钟
+**调度流程：** 洋葱采集 → 雅琳验证 → 十三+卡兹克并行 → MBB 四部曲串行 → 蓝图 → 可选压测 → 交付。
+
+**📄 飞书通知：** 每个阶段产出落盘后飞书同步文档 + 一条通知。不在飞书交互确认，在当前对话窗口确认。
+
+**飞书文档权限（临时方案）：** 从 WebChat 创建后手动 `feishu_perm add`（openid: ou_826e14c69b2ab0c2b487d7d77d193150, perm: full_access）。等 PR #27604 合并后可一步到位。
 
 ### 图片生成自动化管线（2026-05-27，已实战验证）
 
