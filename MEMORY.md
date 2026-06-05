@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-06-04 14:05（商业分析架构重构·12 agent·PMO v6.0已删除·YALIN FLOW v7.0落盘）
+> 最后更新：2026-06-05 13:05（猴子出图切 Agnes 2.1 + Z-Image-Turbo fallback + baoyu-image-gen 禁用）
 
 ---
 
@@ -138,10 +138,12 @@
     ↓
 😘 雅琳：确认开始生成吗？  ✅ 人工卡点 2
     ↓
-🐒 猴子 执行生成
+🐒 猴子 执行生成（Agnes 2.1 主 + Z-Image-Turbo fallback）
     ↓
 😘 雅琳把关 → MEDIA 发给姜姜
 ```
+
+- 2026-06-05：猴子出图管线全面升级——主模型从硅基 V4 Flash 切到 **Agnes Image 2.1 Flash**（免费），fallback 为硅基 **Z-Image-Turbo**。不再经过 baoyu-image-gen skill（已禁用），改为 exec 直调 API。
 
 - 🦊 狐狸：只写提示词，不生成图
 - 🐒 猴子：只管视觉产出，不动脑想提示词
