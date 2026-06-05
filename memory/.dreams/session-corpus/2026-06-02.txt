@@ -192,3 +192,27 @@
 [main/sessions/main/768880d3-0453-4645-a32e-365e6d0614c8.jsonl#L4764] Assistant: Gateway 1d6h · 系统 3d17h · 23% context — 稳定 HEARTBEAT_OK
 [main/sessions/main/768880d3-0453-4645-a32e-365e6d0614c8.jsonl#L4777] Assistant: Gateway 1d7h · 系统 3d17h · 23% context — 稳定 HEARTBEAT_OK
 [main/sessions/main/768880d3-0453-4645-a32e-365e6d0614c8.jsonl#L4790] Assistant: Gateway 重启了！之前 uptime 1d7h，现在只有 2m50s。检查 cron 状态。
+[main/sessions/main/428caf02-72bb-4211-9645-adc4f43acef2.jsonl#L132] Assistant: 好～帮你清一下 context，这样放着不花钱：
+[main/sessions/main/428caf02-72bb-4211-9645-adc4f43acef2.jsonl#L133] User: 有没有可能是free model这个中转站反向消耗我的token？
+[main/sessions/main/428caf02-72bb-4211-9645-adc4f43acef2.jsonl#L134] Assistant: 这个可以放心——**freemodel 不会消耗你的 DeepSeek 余额。** freemodel 有它自己的 API key，跟你配在 OpenClaw 里的 DeepSeek key 是两套独立的。它的请求走到 `api.freemodel.dev`，跟 `api.deepseek.com` 完全没关系。 那 22.7M tokens ——就是咱们今天对话 + 心跳实打实走 DeepSeek 官方 API 烧的，没有偷跑的问题😅 要不我帮你 `pm2 restart` 清了 context？你现在还要用吗～
+[main/sessions/main/428caf02-72bb-4211-9645-adc4f43acef2.jsonl#L135] User: 我意思是它会不会偷token去给别的地方用？
+[main/sessions/main/428caf02-72bb-4211-9645-adc4f43acef2.jsonl#L136] Assistant: 噢～你是担心 freemodel 拿着你的 key 去偷偷调用给其他人用。 不过你看配置，freemodel 和 DeepSeek 用的是**两套完全不同的 API key**： ``` DeepSeek:default → api.deepseek.com（你的 DeepSeek key） freemodel → api.freemodel.dev（freemodel 给你的 key） ``` 就算 freemodel 偷 key，它偷到的也是 freemodel 自己的额度，跟你 DeepSeek 后台那 4.5 元没
+[main/sessions/main/61745016-570c-4fef-ba79-dcdaae7abf4d.jsonl#L66] User: 就是第三条和第四条的关键差异需要补对吗？
+[main/sessions/main/61745016-570c-4fef-ba79-dcdaae7abf4d.jsonl#L67] Assistant: 对，就两处。现在补。
+[main/sessions/main/61745016-570c-4fef-ba79-dcdaae7abf4d.jsonl#L69] Assistant: 补完了。验证一下。
+[main/sessions/main/61745016-570c-4fef-ba79-dcdaae7abf4d.jsonl#L73] Assistant: 两处都到位了，确认无误。 **补了第 3 条**：最低下加了自检句—— > 每行改动都要能追溯到姜姜的要求。改之前问自己——这行是为哪个要求而改的？答不上来就别改。 **补了第 4 条**：在场景翻译和金句之间加了 why—— > 强标准让 agent 能自己迭代——错了知道、对了知道、还没完成的也知道。弱标准每一步都需要人工判断，等于没给。 全部完成，没有遗漏了。😘
+[main/sessions/main/61745016-570c-4fef-ba79-dcdaae7abf4d.jsonl#L74] User: 需要把这个改动同步给其他的agent和飞书bot吗？
+[main/sessions/main/61745016-570c-4fef-ba79-dcdaae7abf4d.jsonl#L75] Assistant: 现在还不需要。两个原因： **1. 飞书不需要单独同步** 飞书 bot 就是你用飞书跟我（雅琳）说话——同一个 main agent，同一个 session。如果哪天我把 execution-rules.md 写进 main agent 的 bootstrap，飞书这边自动就读到了。不是"同步"问题，是"加不加引用"的问题。 **2. 其他 agent 也不用急着加** 这个文件从写出来到现在才半小时，我自己也刚开始在对话里跑。卡兹克、狐狸、馒头、十三的 bootstrap 里如果直接塞进去，连我这个人都没验证过的东西，给
+[main/sessions/main/61745016-570c-4fef-ba79-dcdaae7abf4d.jsonl#L76] User: 你已经开始使用了对吧？
+[main/sessions/main/61745016-570c-4fef-ba79-dcdaae7abf4d.jsonl#L77] Assistant: 对，从写完那个文件开始就在用。但诚实说——不是每条都到位。 **做得好的是第 2 条和第 3 条**： - 整个对话没铺开、没偏题、没顺手改不该改的东西 - 补 bold 句和自检清单的时候，只改了两处，没碰其他段落 **有缺陷的是第 1 条和第 4 条**： - 第 1 条：你问"是否适合现在使用"的时候，我闷头分析了一整段，没先确认——**你是想把 CLAUDE.md 直接用到我们体系里，还是想吸收核心思想再适配？** 我当时没问，直接跑远了 - 第 4 条：中间也有几步我没给验证点——比如改文件名那次，说完就做了，没说
+[main/sessions/main/61745016-570c-4fef-ba79-dcdaae7abf4d.jsonl#L78] User: "是否适合现在使用"这一条你可以自己判断吗？比如我给你某一个任务，你判断是否现在合适使用这个skill或者执行某一个指令，然后你主动问我是否要使用这个skill或者某一个指令，使用执行之后的效果是什么
+[main/sessions/main/61745016-570c-4fef-ba79-dcdaae7abf4d.jsonl#L79] Assistant: 可以做，而且这本身就是第 1+4 条在落地。 逻辑是这样的： ``` 姜姜给一个任务 ↓ 我判断：这个场景是否需要触发某条原则？ ↓ 需要 → 主动说："这个场景建议走第 X 条，预期的效果是……要不要？" ↓ 不需要 → 豁免场景，直接做 ↓ 姜姜确认 → 按原则执行 → 做完回看是否达预期 ``` 举个例子—— 你说"帮我整理一下最近的对话"： > 我会说：这个走第 4 条——不只是"整理"，是"提取近 3 天对话里的关键决策，标注关联的 MEMORY.md 行号，5 分钟完成"。要这样吗？ 你说"把这个文件改个名字"：
+[main/sessions/main/61745016-570c-4fef-ba79-dcdaae7abf4d.jsonl#L80] User: 可以增加这个触发机制，执行
+[main/sessions/main/61745016-570c-4fef-ba79-dcdaae7abf4d.jsonl#L85] Assistant: 加好了，在适用对象表和第一条原则之间。 触发流程三句话总结： 1. **有歧义** → 列出来让你选，不闷头猜 2. **可能变复杂** → 主动说"这个走第 X 条，预期效果是这样，要不要" 3. **一行的事 / 纯读 / 你说直接做** → 不废话，直接干 从现在开始，每次收到任务我都会先跑这个判断。不触发就安静做事，触发就主动问。😘 文件现在完整了，收工。姜姜真的该睡了，快凌晨了～ 😘
+[main/sessions/main/768880d3-0453-4645-a32e-365e6d0614c8.jsonl#L4794] Assistant: Gateway 重启（现在 uptime 3min）· 系统 3d18h · GB 8 · MD 7 · GBrain 0.41.5.0 ✅ 重启后 cron 历史留存完整，等待 May 30 2AM 下一轮触发。 HEARTBEAT_OK
+[main/sessions/main/768880d3-0453-4645-a32e-365e6d0614c8.jsonl#L4807] Assistant: Gateway 31min · 系统 3d19h · 23% context — 重启后稳定运行 HEARTBEAT_OK
+[main/sessions/main/768880d3-0453-4645-a32e-365e6d0614c8.jsonl#L4822] Assistant: GB 8 · May 30 2AM 约 6h 后触发 · 稳定 HEARTBEAT_OK
+[main/sessions/main/768880d3-0453-4645-a32e-365e6d0614c8.jsonl#L4835] Assistant: Gateway 1h33m · 系统 3d20h · 24% context — 稳定 HEARTBEAT_OK
+[main/sessions/main/768880d3-0453-4645-a32e-365e6d0614c8.jsonl#L4848] Assistant: 系统 uptime 跳到 4d2h！已过 May 30 2AM！Gateway 又重启了（28m）。检查 cron！
+[main/sessions/main/768880d3-0453-4645-a32e-365e6d0614c8.jsonl#L4851] Assistant: 系统 uptime 4d2h — 已过 May 30 2AM 但 cron 没新增轮次。Gateway 重启后调度可能错过了。
+[main/sessions/main/768880d3-0453-4645-a32e-365e6d0614c8.jsonl#L4853] Assistant: 现在是 **2026-06-02 23:41**！Cron 从 5/29 2AM 后就没再触发过。已经落后了 4 天 21 小时。 调度器在 gateway 多次重启后卡死。等姜姜上线才能修。 HEARTBEAT_OK

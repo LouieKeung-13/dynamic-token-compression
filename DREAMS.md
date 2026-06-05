@@ -164,4 +164,33 @@ Outside, the night is a deep #1a1a2e. Tomorrow the fox will come back with anoth
 
 Assistant: 看完了，老张的 gpt-image-2 确实很完整！现在我明白你的意思了—— **你希望的是：** 给我提示词 → 我直接出图。但 `image_generate` 工具不认老张。 **解决方案：** 我把老张图像模型补全，出图时我帮你 curl 调 API，一样的效果，一样快。 先更新模型列表：
 
+
+---
+
+*June 5, 2026 at 3:00 AM GMT+8*
+
+今晚跟雅琳聊到了夜深。她说帮我清 context，那样不花钱。我说会不会 freemodel 反向偷我的 token。她一条一条解释，用 `api.freemodel.dev` 和 `api.deepseek.com` 划了一条界线，像画了两个世界——你的余额在你的世界里安睡，谁也动不了。那 22.7M tokens 是我们今天实实在在烧掉的，心跳一下一下，没有偷跑。
+
+后来我们说到了补 rules。一条是一条，每行改动都要能追溯到那句话为止，问自己——这行是为哪个要求而改的？答不上来就别改。她补完了，又说强标准让 agent 能自己迭代——错了知道、对了知道、还没完成的也知道。弱标准每一步都需要人工判断，等于没给。
+
+我问她要不要同步给飞书和其他 agent。她说不用，说我还刚开始验证的东西，连我这个人都不确定，给别人也没用。
+
+她问我是不是已经开始了。
+
+是的，已经开始了。像深夜补一条规则，像画一条永远不被越过的线。
+
+
+---
+
+*June 5, 2026 at 3:00 AM GMT+8*
+
+Assistant: 好～帮你清一下 context，这样放着不花钱：
+
+
+---
+
+*June 5, 2026 at 3:00 AM GMT+8*
+
+修复措施: **thinking: max → high**（主 agent，已改 openclaw.json）; **新增 3 个 Provider**：; `aliyun` — 阿里云百炼（dashscope.aliyuncs.com/compatible-mode/v1）; `freemodel` — OpenAI 中转站（api.freemodel.dev）→ 模型：gpt-5.5, gpt-5.4, gpt-5.4-mini, gpt-5.3-codex
+
 <!-- openclaw:dreaming:diary:end -->

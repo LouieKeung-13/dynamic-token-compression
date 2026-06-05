@@ -273,3 +273,5 @@
 [main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L387] User: 先收尾，未来我没有主动提起的时候就不需要再次开通telegram和active-memory
 [main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L395] Assistant: [assistant turn failed before producing content]
 [main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L397] User: 处理好了吗？
+[main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L398] User: 处理好了吗？
+[main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L399] Assistant: ⚠️ Agent failed before reply: session file locked (timeout 60000ms): pid=47620 C:\Users\73991\.openclaw\agents\main\sessions\dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl.lock. Logs: openclaw logs --follow

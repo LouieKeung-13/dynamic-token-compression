@@ -275,3 +275,11 @@
 [main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L266] User: 可以没有问题，现在开始配置吗？
 [main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L269] Assistant: 开始配置。分三步走：加 Provider → 改 Fallback → 配 Agent。
 [main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L271] Assistant: Provider 加好了。加模型别名：
+[main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L273] Assistant: 别名不重要，跳过。直接改 fallback 链和 agent 配置：
+[main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L281] Assistant: 默认链路改好了。现在配 agent。先改 main 和三个上 pro 的：
+[main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L287] Assistant: Gateway 可能在重启。继续：
+[main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L289] Assistant: 狐狸已经是 pro 了。现在给馒头、猴子、霸王龙挂 pro 兜底：
+[main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L295] Assistant: 全部配完。重启 gateway 生效：
+[main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L297] Assistant: 等一小会儿，然后验证：
+[main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L301] Assistant: 有几个没生效——Gateway 重启时吞了。补上：
+[main/sessions/main/dc6ae463-273a-471e-85cc-62acdc8baf03.jsonl#L311] Assistant: 全部到位 ✅ --- ## 🎉 终版配置 ### Provider 层（5 个） | Provider | URL | 兜底模型 | |----------|-----|---------| | DeepSeek 官方 | api.deepseek.com | V4Pro, V4Flash | | 硅基流动 | api.siliconflow.cn | V4Flash | | 百炼 | dashscope.aliyuncs.com | V4Flash | | freemodel | api.freemodel.dev |
