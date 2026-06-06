@@ -1,0 +1,18 @@
+# memory/ 文件夹 Git 忽略规则
+# 系统文件不需要备份到 GitHub
+
+# 梦境系统
+.dreams/
+*.jsonl
+phase-signals.json
+session-ingestion.json
+short-term-recall.json
+daily-ingestion.json
+session-corpus/
+
+# 同步点
+.syncpoint
+
+# 临时文件
+*.tmp
+*.bak
