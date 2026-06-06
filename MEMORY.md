@@ -74,7 +74,7 @@
 - Agent ID: `prompt`，模型 硅基 V4 Pro（从官 V4 Pro 迁入 · 统一商业团队模型），thinking=max
 - fallback: 硅基Flash→百炼Flash→GPT-5.4m→Haiku 4.5
 - skills: tavily-search, browser-automation（视觉搜索 + 参考图检索）
-- workspace: workspace-prompt/，contextInjection: always
+- workspace: workspace/prompt/，contextInjection: always
 - **职责限定：** 狐狸只写提示词，不出图。猴子只管视觉产出。
 
 ### 商业分析 Agent 架构（2026-06-04 重构 · 12 agent 各司一职）
