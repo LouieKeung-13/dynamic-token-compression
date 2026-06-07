@@ -107,7 +107,7 @@
 | 05-27 | **狐狸创建** + 图片管线实战验证（海报 V1-V4）+ 飞书主力化 |
 | 05-28 | 🚨 **姜姜心理健康危机**（自杀意念）。万圣海报 V1-V4。Z-Image-Turbo hood→cape 偏见 |
 | 05-29 | 前任梦境情绪危机。Gateway 卡顿修复（CPU 73% → 加 fallback）。TTS 尝试 |
-| 05-30 | GBrain memory_search 恢复。Control Center 部门分组（改源码 `src/ui/server.ts`）。fpdf2 替代 reportlab。港澳吸烟区分析（强烈不推荐 1.8-2/5） |
+| 05-30 | GBrain memory_search 恢复。**Control Center 分组**（更正：前端读 `identity.team` 原生分组，非改源码）。fpdf2 替代 reportlab。港澳吸烟区分析（强烈不推荐 1.8-2/5） |
 | 06-01 | 老张 API 绑定。橙皮兔万圣 V5/V6 完成 |
 | 06-03 | Accenture PMO v1.3 落地 |
 | 06-04 | **商业分析 12 agent 拆分**（单一职责）。UK 宠物 O2O PMO 蓝图。**180° 战略转向**：从 P0 小件消耗品 → 情绪复购潮牌（胸背带/牵引绳），对标 Wild One + Supreme |
@@ -152,7 +152,29 @@
 
 ## 遗留问题
 
-1. **Control Center 分组**：靠改源码 `src/ui/server.ts` 实现，升级/doctor --fix 会被覆盖，非持久化
-2. **记忆文件缺失**：05-29、05-30 两天的 memory 目录文件丢失（但 MEMORY.md 有记录）
-3. **Dreaming session-corpus 中文编码乱码**：写入时编码处理问题
-4. **飞书通知 cron 投递失败**：缺少 chatId 目标
+1. **记忆文件缺失**：05-29、05-30 两天的 memory 目录文件丢失（但 MEMORY.md 有记录）
+2. **Dreaming session-corpus 中文编码乱码**：写入时编码处理问题
+3. **飞书通知 cron 投递失败**：每日 00:15 推送缺少 chatId 目标
+
+## Control Center 分组机制（2026-06-08 更正）
+
+⚠️ **我之前一直记错了！** 分组不是改源码 MAP，是 OpenClaw **原生功能**：
+
+- 前端代码 `agents-DrN0jYn2.js:952` 读 `agent.identity?.team` 字段做分组
+- 如果 `identity` 里没有 `team` → 全部归到 **"Other"** 组
+- 这是 **前端自动分组**，不需要改 TypeScript 源码
+- 只需要在 `openclaw.json` 的每个 agent 的 `identity` 里加 `"team": "分组名"` 即可
+
+### 当前状态
+- `openclaw.json` 里所有 agent 的 `identity` 都**没有 `team` 字段** → 所以显示都是 "Other"
+- 需要补上 `team` 字段才能让分组生效
+
+### 分组方案（待姜姜确认）
+```
+CEO: main（雅琳）
+创意部: mind, eugene, prompt
+商业部: Khazix, Void, Mckinsey, BCG, Bain, Accenture, decomposer, compiler, auditor
+技术部: fixer, louie, eagle, quant, jupyter, fiduciary, Peeler
+```
+
+> **注意：** 需要确认 `identity.team` 在 schema 中是否允许（2026-05-30 曾报 `identity` 只允许 `name/theme/emoji/avatar` 四个字段），如果 schema 不认，可能需要用 `additionalProperties` 绕过。
