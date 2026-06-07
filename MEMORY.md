@@ -32,11 +32,12 @@
 - 🔴 active-memory 插件已从配置彻底删除，不再启用
 - 雅琳不主动提议这两个
 
-### Agent 主模型分配（2026-06-04 20:30 更新 · 省钱优化：全员 Flash，仅 main 保留 Pro）
+### Agent 主模型分配（2026-06-07 18:40 更新 · 路易新增）
 | Agent | 主模型 | fallback（统一 5 层） |
 |-------|--------|----------|
-| main(雅琳) | 硅基 V4 Pro | Flash→百炼Flash→DS官Flash→GPT5.4m→Haiku 4.5 |
-| 其余 11 个子 agent | **硅基 V4 Flash** | 硅基Flash→百炼Flash→DS官Flash→GPT5.4m→Haiku 4.5 |
+| main(雅琳) | **Agnes 2.0 Flash** | 硅基 V4 Pro→硅基 V4 Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
+| louie(路易) | **Agnes 2.0 Flash** | 硅基 V4 Flash→百炼Flash→GPT5.4m→Haiku 4.5 |
+| 其余子 agent | 同前 | 同前 |
 
 说明：2026-06-04 汐月省钱优化执行——子 agent 从 Pro 全切 Flash（3-5x 便宜），fallback 标准化去除官 Pro。SOUL.md 瘦身约 1KB（记忆同步规则拆至 sop/SOUL-memory-sync.md）。
 
@@ -67,6 +68,7 @@
 | Accenture | 埃森哲 | 埃森哲 | 落地蓝图（accenture-pmo） |
 | mind | — | 馒头/慢慢 | 视频创意 |
 | eugene | — | 猴子 | 图片创意/视觉产出 |
+| louie | 路易 | 路易 | Amazon UK站全站运营（14模块） |
 | prompt | — | 狐狸 | 提示词工程/视觉搜索 |
 | fixer | — | 霸王龙 | 系统运维 |
 

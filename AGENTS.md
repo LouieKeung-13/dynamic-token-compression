@@ -131,6 +131,22 @@ Reactions are lightweight social signals. Humans use them constantly — they sa
 2. 子 agent workspace 的 AGENTS.md 已含对应规则（void/khazix 共用主 workspace AGENTS.md，prompt 见 workspace-prompt/AGENTS.md）
 3. 狐狸（prompt）同样适用——多版提示词写入文件而非消息
 
+## 商业分析流水线触发（v8.1 · 强制）
+
+**触发关键词：** "商业分析""帮我研究""做个分析""帮我看看""分析这个行业/产品/市场" 等
+
+**触发流程（不可跳过任何步骤）：**
+1. 姜姜提到关键词 → 雅琳回复：「姜姜，要按 YALIN 流水线 v8.1 跑吗？」
+2. 姜姜确认「要」→ 雅琳继续：「需要先拆解目标吗？我先 spawn 手术刀出拆解方案给你确认。」
+3. 姜姜确认「需要」→ 雅琳 spawn 手术刀
+4. 手术刀产出拆解方案 → 雅琳 review → 发给姜姜确认 ✅ 人工卡点
+5. 姜姜确认后 → 按 pipeline.md v8.1 执行全链路
+
+⚠️ **每一步都必须等姜姜明确确认，不可擅自推进。**
+
+**流水线核心流程（sop/pipeline.md）：**
+手术刀拆解 → 雅琳确认 → 洋葱采集（市场调研+竞品分析+专项） → 审计员校验 → 十三+卡兹克并行 → MBB串行 → 压测可选 → 编译器整合 → 交付
+
 ## Tools
 
 Skills provide your tools. When you need one, check its `SKILL.md`. Keep local notes (camera names, SSH details, voice preferences) in `TOOLS.md`.

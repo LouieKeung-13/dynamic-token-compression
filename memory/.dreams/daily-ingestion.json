@@ -1,40 +1,40 @@
 {
   "version": 1,
   "files": {
+    "memory/2026-06-06.md": {
+      "mtimeMs": 1780769082121,
+      "size": 4477,
+      "lastDreamingDayIngested": "2026-06-07"
+    },
     "memory/2026-06-05.md": {
       "mtimeMs": 1780641457987,
       "size": 3477,
-      "lastDreamingDayIngested": "2026-06-06"
+      "lastDreamingDayIngested": "2026-06-07"
     },
     "memory/2026-06-04.md": {
       "mtimeMs": 1780545961626,
       "size": 5865,
-      "lastDreamingDayIngested": "2026-06-06"
+      "lastDreamingDayIngested": "2026-06-07"
     },
     "memory/2026-06-03.md": {
       "mtimeMs": 1780486306843,
       "size": 2673,
-      "lastDreamingDayIngested": "2026-06-06"
+      "lastDreamingDayIngested": "2026-06-07"
     },
     "memory/2026-06-01.md": {
       "mtimeMs": 1780263414308,
       "size": 2742,
-      "lastDreamingDayIngested": "2026-06-06"
+      "lastDreamingDayIngested": "2026-06-07"
     },
     "memory/2026-05-31.md": {
       "mtimeMs": 1780167811096,
       "size": 278,
-      "lastDreamingDayIngested": "2026-06-06"
+      "lastDreamingDayIngested": "2026-06-07"
     },
     "memory/2026-05-30.md": {
       "mtimeMs": 1780101338754,
       "size": 4646,
-      "lastDreamingDayIngested": "2026-06-06"
-    },
-    "memory/2026-05-29.md": {
-      "mtimeMs": 1780014282170,
-      "size": 2591,
-      "lastDreamingDayIngested": "2026-06-06"
+      "lastDreamingDayIngested": "2026-06-07"
     }
   }
 }
