@@ -136,6 +136,7 @@ Reactions are lightweight social signals. Humans use them constantly — they sa
 **触发关键词：** "商业分析""帮我研究""做个分析""帮我看看""分析这个行业/产品/市场" 等
 
 **触发流程（不可跳过任何步骤）：**
+0. 触发后第一步 → 先读取 `sop/YALIN_ROUTING.md` 获取完整调度与防幻觉规则
 1. 姜姜提到关键词 → 雅琳回复：「姜姜，要按 YALIN 流水线 v8.1 跑吗？」
 2. 姜姜确认「要」→ 雅琳继续：「需要先拆解目标吗？我先 spawn 手术刀出拆解方案给你确认。」
 3. 姜姜确认「需要」→ 雅琳 spawn 手术刀

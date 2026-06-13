@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-06-11 08:00（Dreaming 0609-0610 提炼）
+> 最后更新：2026-06-12 14:19（架构重构 + 23 agent）
 
 ---
 
@@ -21,6 +21,7 @@
 | 06-04 | **180° 战略转向**：宠物潮牌 + 18 agent 拆分 + UK 宠物 O2O PMO |
 | 06-05 | 猴子出图管线切 Agnes 2.1 Flash（免费） |
 | 06-07 | 路易新增（Amazon UK 全站运营） |
+| 06-12 | **经管科研定制数据流水线**：一人工作室定量研究外包，7工位流水线，3新agent（需求工程师/文献工程师/学术合规），5道质量防线 | 代码：`research_data_customization` |
 
 ---
 
@@ -57,7 +58,7 @@
 
 ---
 
-## Agent 架构（20 agent / 2026-06-08）
+## Agent 架构（23 agent / 2026-06-12）
 
 | Agent ID | 中文名 | 职责 |
 |----------|--------|------|
@@ -69,6 +70,9 @@
 | BCG | 波士顿 | 资源配置 (bcg-matrix) |
 | Bain | 贝恩 | 利润穿透 (bain-profit-pool) |
 | Accenture | 埃森哲 | 落地蓝图 (accenture-pmo) |
+| research_intake | 需求工程师 | 需求澄清+报价+可行性评估 |
+| lit_eng | 文献工程师 | 学术文献检索+综述辅助 |
+| academic_compliance | 学术合规 | IRB检查+匿名化+APA格式 |
 | decomposer | 手术刀 | 目标拆解 |
 | compiler | 小编 | 报告整合 |
 | eagle | 鹰眼 | 视觉感知 (Qwen3-VL) |
@@ -82,7 +86,10 @@
 | prompt | 狐狸 | 提示词工程（只写提示词，不出图） |
 | fixer | 霸王龙 | 系统运维 |
 
-**YALIN 流水线：** Peeler(数据卷宗) → Void(假说)+Khazix(横纵并行) → MBB串行(麦肯锡→波士顿→贝恩→埃森哲) → 雅琳 → 压测可选 → 交付
+
+**双流水线：**
+- 商业分析流水线 `commercial_analysis`：Peeler → Void+Khazix → MBB串行 → 雅琳 → 压测可选 → 交付
+- 经管科研定制数据流水线 `research_data_customization`：接单 → 采集(可选) → 合规 → 清洗 → 分析 → 报告 → 交付
 - 红线：🚫 卡兹克不进 MBB / 🚫 MBB 不得跳过上游 / 🚫 外部展示用树状 ASCII
 - 完整架构：`sop/YALIN_FLOW.md`
 
@@ -146,6 +153,7 @@
 | 06-04 | **商业分析 12 agent 拆分**（单一职责）。UK 宠物 O2O PMO 蓝图。**180° 战略转向**：从 P0 小件消耗品 → 情绪复购潮牌（胸背带/牵引绳），对标 Wild One + Supreme |
 | 06-05 | 猴子出图管线切 Agnes 2.1 Flash（免费）+ Z-Image-Turbo fallback。baoyu-image-gen 禁用 |
 | 06-07 | 路易新增（Amazon UK 全站运营） |
+| 06-12 | **经管科研定制数据流水线**落地：23 agent 体系 + YALIN_FLOW.md 架构文档 + pipeline_protocol 交接协议 |
 
 ---
 
