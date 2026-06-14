@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-06-12 14:19（架构重构 + 23 agent）
+> 最后更新：2026-06-14 02:00（W24 每周回顾）
 
 ---
 
@@ -21,7 +21,8 @@
 | 06-04 | **180° 战略转向**：宠物潮牌 + 18 agent 拆分 + UK 宠物 O2O PMO |
 | 06-05 | 猴子出图管线切 Agnes 2.1 Flash（免费） |
 | 06-07 | 路易新增（Amazon UK 全站运营） |
-| 06-12 | **经管科研定制数据流水线**：一人工作室定量研究外包，7工位流水线，3新agent（需求工程师/文献工程师/学术合规），5道质量防线 | 代码：`research_data_customization` |
+| 06-13 | **贝小星合伙人选品组盘 V3 最终交付**：53张产品图全量分析、75 ASIN验证、4轮审计→92/100通过、整合报告v3交付（11个文件）。姜姜决策：B1观鸟器暂缓/DTC先行、首发2 SKU MVP、12个月£15万月营收。同日**鹰眼新品识别**：7张新品图→4大品类7款产品（V6/V7猫砂盆、X9饮水机、AH-03机器人、Q10/Q20/Q22玩具） |
+| 06-12 | **经管科研定制数据流水线**：一人工作室定量研究外包，7工位流水线，3新agent（需求工程师/文献工程师/学术合规），5道质量防线 | 代码：`research_data_customization` | **Embedding修复**：硅基旧key失效→Qwen3-Embedding-8B，106/111文件索引。MiMo TTS测试：中文最快2.1s，英文延迟高 | **模型弃用**：DeepSeek直连+老张API均401，确认弃用 |
 
 ---
 
@@ -206,8 +207,9 @@
 ## 遗留问题
 
 1. **记忆文件缺失**：05-29、05-30 两天的 memory 目录文件丢失（但 MEMORY.md 有记录）
-2. **Dreaming session-corpus 中文编码乱码**：写入时编码处理问题
+2. **Dreaming session-corpus 中文编码乱码** — 上次提及 06-12，本周未复现，保留标记观察 [已过期]
 3. **飞书通知 cron 投递失败**：每日 00:15 推送缺少 chatId 目标
+4. **Index 106/111**：5个文件无法索引（.wav/.syncpoint），不影响使用
 
 ## Control Center 分组机制（2026-06-08 更正）
 
@@ -222,12 +224,11 @@
 - `openclaw.json` 里所有 agent 的 `identity` 都**没有 `team` 字段** → 所以显示都是 "Other"
 - 需要补上 `team` 字段才能让分组生效
 
-### 分组方案（待姜姜确认）
-```
-CEO: main（雅琳）
+### 分组方案 [已过期] (2026-06-08)
+```nCEO: main（雅琳）
 创意部: mind, eugene, prompt
 商业部: Khazix, Void, Mckinsey, BCG, Bain, Accenture, decomposer, compiler, auditor
 技术部: fixer, louie, eagle, quant, jupyter, fiduciary, Peeler
 ```
 
-> **注意：** 需要确认 `identity.team` 在 schema 中是否允许（2026-05-30 曾报 `identity` 只允许 `name/theme/emoji/avatar` 四个字段），如果 schema 不认，可能需要用 `additionalProperties` 绕过。
+> **注意：** 06-08 讨论后未继续推进，已近三周未提及，标记 [已过期]。如姜姜需要可重新讨论。
