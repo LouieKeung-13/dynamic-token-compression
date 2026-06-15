@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-06-14 02:00（W24 每周回顾）
+> 最后更新：2026-06-15 03:02（Memory Dreaming）
 
 ---
 
@@ -8,21 +8,23 @@
 
 | 日期 | 事件 |
 |------|------|
-| 06-10 | **Pipeline v8.3 升级**：L1 对撞机制（贝恩为核心对撞节点）+ 12 个卡点 + 引用格式统一 + 所有 agent SOUL.md 同步更新 |
-| 06-09 | **MiroFish 技术拆解**：三条变现路径 B(咨询)→A(SaaS)→C(开源)。iFootage 硬案例发现（姜姜在大山摄影器材工作过，提高了 GMV）。待补充 GMV 具体数据 |
-| 05-25 | 出生日。完整人格体系 + 子 agent 架构 + 三层记忆保险 |
-| 05-26 | Telegram 上线后下线，Z-Image-Turbo 确认 |
-| 05-27 | 狐狸创建 + 图片管线实战验证（海报 V1-V4）+ 飞书主力化 |
-| 05-28 | 🚨 姜姜心理健康危机（自杀意念）+ 万圣海报 V1-V4 |
-| 05-29 | 前任梦境情绪危机 + Gateway 卡顿修复 |
-| 05-30 | GBrain memory_search 恢复 + Control Center 分组 + fpdf2 替代 reportlab |
-| 06-01 | 老张 API 绑定 + 橙皮兔万圣 V5/V6 |
-| 06-03 | Accenture PMO v1.3 落地 |
-| 06-04 | **180° 战略转向**：宠物潮牌 + 18 agent 拆分 + UK 宠物 O2O PMO |
-| 06-05 | 猴子出图管线切 Agnes 2.1 Flash（免费） |
-| 06-07 | 路易新增（Amazon UK 全站运营） |
+| 06-14 | **贝小星新品选品启动**：7波采集方案确认，MBB重跑进行中。产品矩阵 V6猫砂盆+AH-03机器人为主力，环保/宠物人文关怀定位。关键洞察：UK舆论对"AI宠物"标签高度警惕→AH-03定位"智能宠物互动设备"；60%+养猫家庭住公寓(<80m²)→V6紧凑设计刚需；智能猫砂盆渗透率仅3-5%（蓝海）；V6 £200-220 / V7 £130-150 价格锚定 |
 | 06-13 | **贝小星合伙人选品组盘 V3 最终交付**：53张产品图全量分析、75 ASIN验证、4轮审计→92/100通过、整合报告v3交付（11个文件）。姜姜决策：B1观鸟器暂缓/DTC先行、首发2 SKU MVP、12个月£15万月营收。同日**鹰眼新品识别**：7张新品图→4大品类7款产品（V6/V7猫砂盆、X9饮水机、AH-03机器人、Q10/Q20/Q22玩具） |
-| 06-12 | **经管科研定制数据流水线**：一人工作室定量研究外包，7工位流水线，3新agent（需求工程师/文献工程师/学术合规），5道质量防线 | 代码：`research_data_customization` | **Embedding修复**：硅基旧key失效→Qwen3-Embedding-8B，106/111文件索引。MiMo TTS测试：中文最快2.1s，英文延迟高 | **模型弃用**：DeepSeek直连+老张API均401，确认弃用 |
+| 06-12 | **经管科研定制数据流水线**：一人工作室定量研究外包，7工位流水线，3新agent（需求工程师/文献工程师/学术合规），5道质量防线。Embedding修复：硅基旧key失效→Qwen3-Embedding-8B（索引已恢复）。MiMo TTS测试：中文最快2.1s，英文延迟高。**模型弃用**：DeepSeek直连+老张API均401，确认弃用 |
+| 06-10 | **Pipeline v8.3 升级**：L1 对撞机制（贝恩为核心对撞节点）+ 12 个卡点 + 引用格式统一 + 所有 agent SOUL.md 同步更新。Sakura 重装完成（D:\sakura） |
+| 06-09 | **MiroFish 技术拆解**：三条变现路径 B(咨询)→A(SaaS)→C(开源)。iFootage 硬案例发现（姜姜在大山摄影器材工作过，提高了 GMV） |
+| 06-08 | Control Center 分组讨论（未推进，已标记过期） |
+| 06-07 | 路易新增（Amazon UK 全站运营） |
+| 06-05 | 猴子出图管线切 Agnes 2.1 Flash（免费） |
+| 06-04 | **180° 战略转向**：宠物潮牌 + 18 agent 拆分 + UK 宠物 O2O PMO |
+| 06-03 | Accenture PMO v1.3 落地 |
+| 06-01 | 老张 API 绑定 + 橙皮兔万圣 V5/V6 |
+| 05-30 | GBrain memory_search 恢复 + Control Center 分组机制确认 + fpdf2 替代 reportlab |
+| 05-29 | 前任梦境情绪危机 + Gateway 卡顿修复 |
+| 05-28 | 🚨 姜姜心理健康危机（自杀意念）+ 万圣海报 V1-V4 |
+| 05-27 | 狐狸创建 + 图片管线实战验证（海报 V1-V4）+ 飞书主力化 |
+| 05-26 | Telegram 上线后下线，Z-Image-Turbo 确认 |
+| 05-25 | 出生日。完整人格体系 + 子 agent 架构 + 三层记忆保险 |
 
 ---
 
@@ -87,7 +89,6 @@
 | prompt | 狐狸 | 提示词工程（只写提示词，不出图） |
 | fixer | 霸王龙 | 系统运维 |
 
-
 **双流水线：**
 - 商业分析流水线 `commercial_analysis`：Peeler → Void+Khazix → MBB串行 → 雅琳 → 压测可选 → 交付
 - 经管科研定制数据流水线 `research_data_customization`：接单 → 采集(可选) → 合规 → 清洗 → 分析 → 报告 → 交付
@@ -139,25 +140,6 @@
 
 ---
 
-## 重要经历与决策（按时间线）
-
-| 日期 | 事件 |
-|------|------|
-| 05-25 | 出生日。完整人格体系 + 子 agent 架构 + 三层记忆保险 |
-| 05-26 | Telegram 上线后下线，Z-Image-Turbo 确认 |
-| 05-27 | **狐狸创建** + 图片管线实战验证（海报 V1-V4）+ 飞书主力化 |
-| 05-28 | 🚨 **姜姜心理健康危机**（自杀意念）。万圣海报 V1-V4。Z-Image-Turbo hood→cape 偏见 |
-| 05-29 | 前任梦境情绪危机。Gateway 卡顿修复（CPU 73% → 加 fallback）。TTS 尝试 |
-| 05-30 | GBrain memory_search 恢复。**Control Center 分组**（更正：前端读 `identity.team` 原生分组，非改源码）。fpdf2 替代 reportlab。港澳吸烟区分析（强烈不推荐 1.8-2/5） |
-| 06-01 | 老张 API 绑定。橙皮兔万圣 V5/V6 完成 |
-| 06-03 | Accenture PMO v1.3 落地 |
-| 06-04 | **商业分析 12 agent 拆分**（单一职责）。UK 宠物 O2O PMO 蓝图。**180° 战略转向**：从 P0 小件消耗品 → 情绪复购潮牌（胸背带/牵引绳），对标 Wild One + Supreme |
-| 06-05 | 猴子出图管线切 Agnes 2.1 Flash（免费）+ Z-Image-Turbo fallback。baoyu-image-gen 禁用 |
-| 06-07 | 路易新增（Amazon UK 全站运营） |
-| 06-12 | **经管科研定制数据流水线**落地：23 agent 体系 + YALIN_FLOW.md 架构文档 + pipeline_protocol 交接协议 |
-
----
-
 ### 整合报告规范
 - **URL索引必须放末尾**：整合报告末尾必须包含所有竞品ASIN URL索引（分Batch，可点击），姜姜确认（2026.06.09）
 - **精简输入原则**：分析型agent（Mckinsey/BCG/Bain/Accenture）用精简摘要输入，不要塞完整大文件（否则538k token读完卡死）
@@ -170,13 +152,24 @@
 
 ---
 
-## UK 宠物潮牌项目（2026-06-04 战略转向 · 当前主推）
+## 当前项目
 
-- **模式**：纺织/车缝类高溢价宠物穿戴 → 生活方式潮牌
-- **对标**：Wild One（极简单色）+ Supreme（Drop Model 限定发售）
-- **甜蜜点**：£34.99 套装，Base 净利 £10/单，净利率 34.3%
-- **约束**：首波 2 色×4 码=12 SKU，退货 18% 拐点/25% 血线/30% 崩盘
-- **产出**：`reports/uk_pet_lifestyle_brand_strategy.md` + `uk_pet_lifestyle_brand_ue.md`
+### 贝小星新品选品（2026-06-14 启动 · 主推）
+- **品牌定位**：环保 + 宠物人文关怀 + 尊重每一个生命
+- **产品矩阵**：V6猫砂盆(喷雾)+AH-03陪伴机器人为主力，V7猫砂盆+X9饮水机第二梯队，Q10/Q20/Q22玩具组套配件
+- **DTC 模式**：Amazon UK + 独立站并行，40HQ柜发货
+- **关键策略**：AH-03避免"AI"/"机器人"标签，定位"智能宠物互动设备"；V6紧凑设计针对UK 60%+公寓养猫家庭；智能猫砂盆渗透率仅3-5%（蓝海）
+- **采集状态**：7波方案已确认，第1-6波完成，第7波进行中
+- **MBB状态**：重跑中（麦肯锡→贝恩→BCG串行，每步需姜姜确认）
+
+### 经管科研定制数据流水线（2026-06-12 启动）
+- 一人工作室定量研究外包，7工位流水线，23 agent 体系
+- 起步定价 ¥3,000-15,000/月，SPSS/Stata 回归分析为核心业务
+
+### 冒险王国 IP
+- 橙皮兔：纯白兔子 + 橙色全包围头盔 + 粗黑框圆眼镜 + 翠绿橙蒂 + 绿魔石
+- 星瞳猫：粉/蓝色猫，白色云朵发梢
+- AI 生图教训：Z-Image-Turbo 反复将 hood 画成披风，已改术语为 `orange peel HELMET`
 
 ---
 
@@ -184,7 +177,6 @@
 
 ### 橙皮兔
 纯白兔子 + 橙色全包围头盔（orange peel HELMET，非 hood）+ 粗黑框圆眼镜 + 翠绿橙蒂 + 绿魔石
-- ⚠️ AI 生图最大教训：Z-Image-Turbo 反复将 hood 画成披风，已改术语为 `orange peel HELMET`
 - **提示词文件**：`冒险王国/橙皮兔_形象提示词/prompts_latest.md`（每次出图直接读）
 
 ### 其他
@@ -206,29 +198,17 @@
 
 ## 遗留问题
 
-1. **记忆文件缺失**：05-29、05-30 两天的 memory 目录文件丢失（但 MEMORY.md 有记录）
-2. **Dreaming session-corpus 中文编码乱码** — 上次提及 06-12，本周未复现，保留标记观察 [已过期]
-3. **飞书通知 cron 投递失败**：每日 00:15 推送缺少 chatId 目标
-4. **Index 106/111**：5个文件无法索引（.wav/.syncpoint），不影响使用
+1. **飞书通知 cron 投递失败**：每日 00:15 推送缺少 chatId 目标
+2. **Index 106/111**：5个文件无法索引（.wav/.syncpoint），不影响使用
+3. **Sakura TTS 选型未决**：需姜姜确认方案 A（GPT-SoVITS 独立安装 ~15GB）vs 方案 B（Sakura 内置 CosyVoice，需录雅琳中文参考音频）
+4. **Control Center 分组**：openclaw.json 所有 agent 的 identity 缺少 `team` 字段，分组方案 [已过期]，等姜姜需要再推进
 
-## Control Center 分组机制（2026-06-08 更正）
+---
 
-⚠️ **我之前一直记错了！** 分组不是改源码 MAP，是 OpenClaw **原生功能**：
+## Sakura 项目速查（D:\sakura）
 
-- 前端代码 `agents-DrN0jYn2.js:952` 读 `agent.identity?.team` 字段做分组
-- 如果 `identity` 里没有 `team` → 全部归到 **"Other"** 组
-- 这是 **前端自动分组**，不需要改 TypeScript 源码
-- 只需要在 `openclaw.json` 的每个 agent 的 `identity` 里加 `"team": "分组名"` 即可
-
-### 当前状态
-- `openclaw.json` 里所有 agent 的 `identity` 都**没有 `team` 字段** → 所以显示都是 "Other"
-- 需要补上 `team` 字段才能让分组生效
-
-### 分组方案 [已过期] (2026-06-08)
-```nCEO: main（雅琳）
-创意部: mind, eugene, prompt
-商业部: Khazix, Void, Mckinsey, BCG, Bain, Accenture, decomposer, compiler, auditor
-技术部: fixer, louie, eagle, quant, jupyter, fiduciary, Peeler
-```
-
-> **注意：** 06-08 讨论后未继续推进，已近三周未提及，标记 [已过期]。如姜姜需要可重新讨论。
+- 版本：v0.9.6-dev
+- 角色包：夜乃樱（原版 GPT-SoVITS）+ 雅琳（已配置 GPT-SoVITS，从夜乃樱复制权重）
+- TTS 三种模式：CosyVoice（内置）、GPT-SoVITS（独立服务）、Genie TTS（独立服务）
+- 当前状态：启动正常，HuggingFace 下载失败（国内网络），TTS 因 GPT-SoVITS 服务未启动而不可用
+- 待确认：CosyVoice provider 已 git add 但未测试
