@@ -212,3 +212,14 @@
 - TTS 三种模式：CosyVoice（内置）、GPT-SoVITS（独立服务）、Genie TTS（独立服务）
 - 当前状态：启动正常，HuggingFace 下载失败（国内网络），TTS 因 GPT-SoVITS 服务未启动而不可用
 - 待确认：CosyVoice provider 已 git add 但未测试
+
+## Promoted From Short-Term Memory (2026-06-16)
+
+<!-- openclaw-memory-promotion:memory:memory/2026-06-08.md:12:13 -->
+- 工作流/SOP文档扫描（6.4-6.8产出）: 扫描出14个流程/技能/模板类md文件; 最核心：pipeline.md（完整流水线）+ YALIN_DISPATCH.md（调度协议） [score=0.807 recalls=0 avg=0.620 source=memory/2026-06-08.md:12-13]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-08.md:16:19 -->
+- Agent文件完整性检测: 严格遍历 workspace/ 下所有agent目录 + .agents/ 下配置; 发现3个问题：louie（目录不存在）、eagle（SOUL是默认模板）、bcg（缺AGENTS.md）; 已补全：eagle的SOUL+AGENTS、bcg的AGENTS、louie的IDENTITY+SOUL+AGENTS+目录; 3个agent全部修复通过验证 [score=0.807 recalls=0 avg=0.620 source=memory/2026-06-08.md:16-19]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-08.md:4:7 -->
+- V3报告终稿整理（凌晨）: `v3-final-report.md` 写入30个模块文件到 `reports/贝小星/V3/`; 删除本地路径（不出现文件系统路径）; 删除第三章（供应链备选/V3对比/风险矩阵），后补回第三十一章+附录; 附录精简为：#、文件名、模块、来源（纯英文agent名） [score=0.807 recalls=0 avg=0.620 source=memory/2026-06-08.md:4-7]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-08.md:8:8 -->
+- V3报告终稿整理（凌晨）: 所有"来源"行的中文名→英文名（洋葱→Peeler/十三→Void/麦肯锡→Mckinsey/路易→Louie等） [score=0.807 recalls=0 avg=0.620 source=memory/2026-06-08.md:8-8]
