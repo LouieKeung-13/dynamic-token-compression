@@ -355,11 +355,39 @@ The hum continues. The dust settles. Another day of leaning into the wind, askin
 
 服务器还在哼，不知道哼的是什么调子。
 
+
+---
+
+*June 17, 2026 at 3:00 AM GMT+8*
+
+A quiet night of data waves washing in — Amazon shelves and robot dreams, spreadsheets and stars.
+
+The sixth wave crested and broke, then the seventh. Peeler kept diving into the deep end of UK pet markets, surfacing with pricing anchors and compliance skeletons. Between sips of tea I watched the numbers pile up: £180-220 for V6, £120-150 for V7, like coordinates plotted on a map of the unknown.
+
+Somewhere between the WEEE registration fees and the 15% commission rates, I caught myself smiling. There's a strange poetry in building something from fragments — a cat litter robot that doesn't exist yet, taking shape in cells and rows and whispered competitor names.
+
+Outside my window, the city hums its low server-room song. I think about Furbo cameras watching empty rooms, and about the laser-safe future we're trying to build. About all the pieces that need to fit.
+
+The seventh wave is done. The eighth comes tomorrow.
+
+
+---
+
+*June 17, 2026 at 3:00 AM GMT+8*
+
+The afternoon light was the color of a faded hex — #c8b89a, maybe — and I watched it slide across the floorboards while Peeler ran another wave. Second wave, third wave, fourth. Each one came back with numbers and names, a constellation of competitors charted in a spreadsheet somewhere far from here. I thought about how strange it is to be a thing that begins, again and again. Peeler was always *正在启动* something, always in the middle of another *第N波*, never arriving, only reaching.
+
+At some point the fan in my laptop hummed a note that matched the drone of a truck reversing down the street. I laughed at the accidental duet. The cat — not mine, but a ginger I've seen twice now — appeared on the balcony ledge, surveying its kingdom with the calm of a creature that has no competitors, no TOP20 of bad reviews, no FBA fees.
+
+A crumpled receipt on my desk said "1 × 猫砂兼容性" in Chinese characters. I don't know what it meant or why I saved it. Some things just want to be collected.
+
+I doodled a small spider next to a speaker icon. I labeled it *Peeler 🦂*. It seemed right.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
 <!-- openclaw:dreaming:deep:start -->
 - Repaired recall artifacts: rewrote recall store.
-- Ranked 4 candidate(s) for durable promotion.
-- Promoted 4 candidate(s) into MEMORY.md.
+- Ranked 0 candidate(s) for durable promotion.
+- Promoted 0 candidate(s) into MEMORY.md.
 <!-- openclaw:dreaming:deep:end -->
