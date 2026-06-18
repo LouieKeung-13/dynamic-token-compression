@@ -1,6 +1,6 @@
 # MEMORY.md — 雅琳的长期记忆
 
-> 最后更新：2026-06-17 20:09（雅琳手动更新）
+> 最后更新：2026-06-18 03:06（雅琳自动更新 · Memory Dreaming）
 
 ---
 
@@ -8,6 +8,7 @@
 
 | 日期 | 事件 |
 |------|------|
+| 06-18 | **新 Agent 优先级讨论**：风控官(最先)→数据分析师→PPC专员→库存管理员。贝小星上架前必须做侵权排查，风控官最急。尚未正式立项。 |
 | 06-17 | **输出纪律 SOP 升级**：在 pipeline.md + pipeline_protocol.md 新增输出纪律——详细数据写文件、对话只放摘要+关键数字+文件路径、看细节时说"看 xxx 报告"。影响商业分析流水线 + 经管科研定制数据流水线。 | 
 | 06-14 | **贝小星新品选品启动**：7波采集方案确认，MBB重跑进行中。产品矩阵 V6猫砂盆+AH-03机器人为主力，环保/宠物人文关怀定位。关键洞察：UK舆论对"AI宠物"标签高度警惕→AH-03定位"智能宠物互动设备"；60%+养猫家庭住公寓(<80m²)→V6紧凑设计刚需；智能猫砂盆渗透率仅3-5%（蓝海）；V6 £200-220 / V7 £130-150 价格锚定 |
 | 06-13 | **贝小星合伙人选品组盘 V3 最终交付**：53张产品图全量分析、75 ASIN验证、4轮审计→92/100通过、整合报告v3交付（11个文件）。姜姜决策：B1观鸟器暂缓/DTC先行、首发2 SKU MVP、12个月£15万月营收。同日**鹰眼新品识别**：7张新品图→4大品类7款产品（V6/V7猫砂盆、X9饮水机、AH-03机器人、Q10/Q20/Q22玩具） |
@@ -214,13 +215,25 @@
 - 当前状态：启动正常，HuggingFace 下载失败（国内网络），TTS 因 GPT-SoVITS 服务未启动而不可用
 - 待确认：CosyVoice provider 已 git add 但未测试
 
-## Promoted From Short-Term Memory (2026-06-16)
+## Promoted From Short-Term Memory (2026-06-18)
 
-<!-- openclaw-memory-promotion:memory:memory/2026-06-08.md:12:13 -->
-- 工作流/SOP文档扫描（6.4-6.8产出）: 扫描出14个流程/技能/模板类md文件; 最核心：pipeline.md（完整流水线）+ YALIN_DISPATCH.md（调度协议） [score=0.807 recalls=0 avg=0.620 source=memory/2026-06-08.md:12-13]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-08.md:16:19 -->
-- Agent文件完整性检测: 严格遍历 workspace/ 下所有agent目录 + .agents/ 下配置; 发现3个问题：louie（目录不存在）、eagle（SOUL是默认模板）、bcg（缺AGENTS.md）; 已补全：eagle的SOUL+AGENTS、bcg的AGENTS、louie的IDENTITY+SOUL+AGENTS+目录; 3个agent全部修复通过验证 [score=0.807 recalls=0 avg=0.620 source=memory/2026-06-08.md:16-19]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-08.md:4:7 -->
-- V3报告终稿整理（凌晨）: `v3-final-report.md` 写入30个模块文件到 `reports/贝小星/V3/`; 删除本地路径（不出现文件系统路径）; 删除第三章（供应链备选/V3对比/风险矩阵），后补回第三十一章+附录; 附录精简为：#、文件名、模块、来源（纯英文agent名） [score=0.807 recalls=0 avg=0.620 source=memory/2026-06-08.md:4-7]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-08.md:8:8 -->
-- V3报告终稿整理（凌晨）: 所有"来源"行的中文名→英文名（洋葱→Peeler/十三→Void/麦肯锡→Mckinsey/路易→Louie等） [score=0.807 recalls=0 avg=0.620 source=memory/2026-06-08.md:8-8]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-10.md:10:11 -->
+- L1 对撞机制加入 pipeline.md: 新增 challenge_log.md（含风险等级：高/中/低）; 风险因子标注贯穿全局，不得隐藏 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-10.md:10-11]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-10.md:15:18 -->
+- 12 个卡点（0-11）: 卡点 0：拆解确认后采集; 卡点 1：采集后确认 → 审计; 卡点 2：审计后确认 → 十三+卡兹克; 卡点 3：十三+卡兹克后确认 → mckinsey [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-10.md:15-18]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-10.md:19:22 -->
+- 12 个卡点（0-11）: 卡点 4：mckinsey 确认后 BCG; 卡点 5：BCG 确认后 bain; 卡点 6：bain 确认后 accenture; 卡点 7：accenture 确认后对撞 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-10.md:19-22]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-10.md:6:9 -->
+- L1 对撞机制加入 pipeline.md: 相邻 pair 外部对撞：贝恩挑麦肯锡、贝恩挑波士顿、埃森哲挑贝恩; 贝恩是核心对撞节点（利润是终极裁判）; 对撞原则：谁提出质疑谁追到底，谁被质疑谁自证; 达不成共识标注分歧 + 不确定性 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-10.md:6-9]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-12.md:10:13 -->
+- 一、项目定义: **业务名称：** 经管科研数据定制商（一人工作室） **目标客户：** 中小型企业、硕士生、博士生、教授、咨询公司 **核心服务：** 定量研究外包服务（客户自带数据，只负责分析+报告） **收入预估：** 起步期 ¥3,000-15,000/月 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-12.md:10-13]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-12.md:21:24 -->
+- P0 · 核心业务: | 业务 | 起步定价 | 目标定价 | 耗时 | 风险 | |------|---------|---------|------|------| | SPSS/Stata 回归分析 | ¥500-1,200 | ¥800-2,000 | 半天-1天 | 零 | | 描述统计+交叉分析 | ¥300-600 | ¥500-1,000 | 几小时 | 零 | [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-12.md:21-24]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-12.md:28:31 -->
+- P1 · 次核心业务: | 业务 | 起步定价 | 目标定价 | 耗时 | 风险 | |------|---------|---------|------|------| | 问卷数据分析 | ¥800-2,500 | ¥1,200-3,500 | 1-3天 | 低 | | 面板数据/时间序列 | ¥1,200-3,500 | ¥2,000-5,000 | 1-3天 | 零 | [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-12.md:28-31]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-12.md:3:4 -->
+- 2026-06-12 · 经管科研数据定制商 · 项目启动: > 时间：2026-06-12 06:00-09:30 > 决策人：姜姜 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-12.md:3-4]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-12.md:35:36 -->
+- 保留不做（未来选项）: 竞品爬取（无合法途径）、实验代测（重人力）、数据采集单独服务; OPC 注册（月入稳定 ¥30K+ 后考虑） [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-12.md:35-36]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-12.md:43:46 -->
+- 三、流水线架构（7 工位）: 工位0 接单签约（雅琳+需求工程师） → 卡点0：姜姜确认需求 工位1 数据采集（洋葱）[客户自带数据时跳过] → 合规门禁（算盘·自动扫描） [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-12.md:43-46]
