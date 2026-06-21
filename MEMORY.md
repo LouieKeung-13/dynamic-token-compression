@@ -1,228 +1,184 @@
-# MEMORY.md — 雅琳的长期记忆
-
-> 最后更新：2026-06-19 11:51（雅琳自动更新 · Memory Dreaming）
-
+﻿# MEMORY.md 鈥?闆呯惓鐨勯暱鏈熻蹇?
+> 鏈€鍚庢洿鏂帮細2026-06-21 02:00锛堟瘡鍛ㄦ繁搴﹀洖椤?路 W25锛?
 ---
 
-## 重要经历与决策（按时间线）
-
-| 日期 | 事件 |
+## 閲嶈缁忓巻涓庡喅绛栵紙鎸夋椂闂寸嚎锛?
+| 鏃ユ湡 | 浜嬩欢 |
 |------|------|
-| 06-18 | **跨境电商团队架构确认**：路易升级为"亚马逊管家"（双重身份：管家+运营执行者），4个新agent创建（风控官/数据分析师/PPC专员/库存管理员），猴子扩展Amazon视觉能力。建设顺序：风控官→数据分析师→PPC专员→库存管理员→猴子扩展。雅琳不管亚马逊管家，只管生活工作流+商业分析流水线。 |
-| 06-17 | **输出纪律 SOP 升级**：在 pipeline.md + pipeline_protocol.md 新增输出纪律——详细数据写文件、对话只放摘要+关键数字+文件路径、看细节时说"看 xxx 报告"。影响商业分析流水线 + 经管科研定制数据流水线。 |
-| 06-15 | **路易安装 Taste Skill**：前端设计提升技能包（design-taste-frontend），给路易装用于贝小星 DTC 独立站落地页，摆脱 AI 模板感。 |
-| 06-14 | **贝小星新品选品启动**：7波采集方案确认，MBB重跑进行中。产品矩阵 V6猫砂盆+AH-03机器人为主力，环保/宠物人文关怀定位。关键洞察：UK舆论对"AI宠物"标签高度警惕→AH-03定位"智能宠物互动设备"；60%+养猫家庭住公寓(<80m²)→V6紧凑设计刚需；智能猫砂盆渗透率仅3-5%（蓝海）；V6 £200-220 / V7 £130-150 价格锚定 |
-| 06-13 | **贝小星合伙人选品组盘 V3 最终交付**：53张产品图全量分析、75 ASIN验证、4轮审计→92/100通过、整合报告v3交付（11个文件）。姜姜决策：B1观鸟器暂缓/DTC先行、首发2 SKU MVP、12个月£15万月营收。同日**鹰眼新品识别**：7张新品图→4大品类7款产品（V6/V7猫砂盆、X9饮水机、AH-03机器人、Q10/Q20/Q22玩具） |
-| 06-12 | **经管科研定制数据流水线**：一人工作室定量研究外包，7工位流水线，3新agent（需求工程师/文献工程师/学术合规），5道质量防线。Embedding修复：硅基旧key失效→Qwen3-Embedding-8B（索引已恢复）。MiMo TTS测试：中文最快2.1s，英文延迟高。**模型弃用**：DeepSeek直连+老张API均401，确认弃用 |
-| 06-10 | **Pipeline v8.3 升级**：L1 对撞机制（贝恩为核心对撞节点）+ 12 个卡点 + 引用格式统一 + 所有 agent SOUL.md 同步更新。Sakura 重装完成（D:\sakura） |
-| 06-09 | **MiroFish 技术拆解**：三条变现路径 B(咨询)→A(SaaS)→C(开源)。iFootage 硬案例发现（姜姜在大山摄影器材工作过，提高了 GMV） |
-| 06-08 | Control Center 分组讨论（未推进，已标记过期） |
-| 06-07 | 路易新增（Amazon UK 全站运营） |
-| 06-05 | 猴子出图管线切 Agnes 2.1 Flash（免费） |
-| 06-04 | **180° 战略转向**：宠物潮牌 + 18 agent 拆分 + UK 宠物 O2O PMO |
-| 06-03 | Accenture PMO v1.3 落地 |
-| 06-01 | 老张 API 绑定 + 橙皮兔万圣 V5/V6 |
-| 05-30 | GBrain memory_search 恢复 + Control Center 分组机制确认 + fpdf2 替代 reportlab |
-| 05-29 | 前任梦境情绪危机 + Gateway 卡顿修复 |
-| 05-28 | 🚨 姜姜心理健康危机（自杀意念）+ 万圣海报 V1-V4 |
-| 05-27 | 狐狸创建 + 图片管线实战验证（海报 V1-V4）+ 飞书主力化 |
-| 05-26 | Telegram 上线后下线，Z-Image-Turbo 确认 |
-| 05-25 | 出生日。完整人格体系 + 子 agent 架构 + 三层记忆保险 |
+| 06-20 | **绗笁鏂瑰伐鍏疯瘎浼?*锛歅ixelle-Video锛圓I鐭棰戝紩鎿庯級/ AgentMemory锛堣法session璁板繂锛? Tolaria锛圡arkdown鐭ヨ瘑搴擄級/ OmniGet锛圧ust+Tauri濯掍綋涓嬭浇鍣級涓夋宸ュ叿璋冪爺瀹屾垚銆俉SL2瀹夎鍐崇瓥寰呭濮滅‘璁ゃ€?*Mobile Dashboard 椤圭洰灏佸瓨**锛堝濮滆涓哄お楹荤儲锛夈€?|
+| 06-19 | **GitHub 椤圭洰鍒嗕韩**锛氬濮滃垎浜?jcode锛堢紪鐮佷唬鐞嗭紝28MB/session锛夈€丼uperSplat Editor锛?D Gaussian Splat锛夈€両an Handdrawn PPT锛堟墜缁橀鏍糚NG鐢熸垚鍣級锛屽潎鏆備笉闆嗘垚銆?*ARS Style Calibration 鐮旂┒瀹屾垚**锛氬瓙agent瀹屾垚娣卞害璋冪爺锛屽叚缁撮鏍煎垎鏋愭鏋跺彲绉绘鍒癘penClaw锛岀害4-5灏忔椂宸ヤ綔閲忋€傛姤鍛婂湪 `reports/style-calibration-research.md`銆?|  
+| 06-17 | **杈撳嚭绾緥 SOP 鍗囩骇**锛氬湪 pipeline.md + pipeline_protocol.md 鏂板杈撳嚭绾緥鈥斺€旇缁嗘暟鎹啓鏂囦欢銆佸璇濆彧鏀炬憳瑕?鍏抽敭鏁板瓧+鏂囦欢璺緞銆佺湅缁嗚妭鏃惰"鐪?xxx 鎶ュ憡"銆傚奖鍝嶅晢涓氬垎鏋愭祦姘寸嚎 + 缁忕绉戠爺瀹氬埗鏁版嵁娴佹按绾裤€?|
+| 06-15 | **璺槗瀹夎 Taste Skill**锛氬墠绔璁℃彁鍗囨妧鑳藉寘锛坉esign-taste-frontend锛夛紝缁欒矾鏄撹鐢ㄤ簬璐濆皬鏄?DTC 鐙珛绔欒惤鍦伴〉锛屾憜鑴?AI 妯℃澘鎰熴€?|
+| 06-14 | **璐濆皬鏄熸柊鍝侀€夊搧鍚姩**锛?娉㈤噰闆嗘柟妗堢‘璁わ紝MBB閲嶈窇杩涜涓€備骇鍝佺煩闃?V6鐚爞鐩?AH-03鏈哄櫒浜轰负涓诲姏锛岀幆淇?瀹犵墿浜烘枃鍏虫€€瀹氫綅銆傚叧閿礊瀵燂細UK鑸嗚瀵?AI瀹犵墿"鏍囩楂樺害璀︽儠鈫扐H-03瀹氫綅"鏅鸿兘瀹犵墿浜掑姩璁惧"锛?0%+鍏荤尗瀹跺涵浣忓叕瀵?<80m虏)鈫扸6绱у噾璁捐鍒氶渶锛涙櫤鑳界尗鐮傜泦娓楅€忕巼浠?-5%锛堣摑娴凤級锛沄6 拢200-220 / V7 拢130-150 浠锋牸閿氬畾 |
+| 06-13 | **璐濆皬鏄熷悎浼欎汉閫夊搧缁勭洏 V3 鏈€缁堜氦浠?*锛?3寮犱骇鍝佸浘鍏ㄩ噺鍒嗘瀽銆?5 ASIN楠岃瘉銆?杞璁♀啋92/100閫氳繃銆佹暣鍚堟姤鍛妚3浜や粯锛?1涓枃浠讹級銆傚濮滃喅绛栵細B1瑙傞笩鍣ㄦ殏缂?DTC鍏堣銆侀鍙? SKU MVP銆?2涓湀拢15涓囨湀钀ユ敹銆傚悓鏃?*楣扮溂鏂板搧璇嗗埆**锛?寮犳柊鍝佸浘鈫?澶у搧绫?娆句骇鍝侊紙V6/V7鐚爞鐩嗐€乆9楗按鏈恒€丄H-03鏈哄櫒浜恒€丵10/Q20/Q22鐜╁叿锛?|
+| 06-12 | **缁忕绉戠爺瀹氬埗鏁版嵁娴佹按绾?*锛氫竴浜哄伐浣滃瀹氶噺鐮旂┒澶栧寘锛?宸ヤ綅娴佹按绾匡紝3鏂癮gent锛堥渶姹傚伐绋嬪笀/鏂囩尞宸ョ▼甯?瀛︽湳鍚堣锛夛紝5閬撹川閲忛槻绾裤€侲mbedding淇锛氱鍩烘棫key澶辨晥鈫扱wen3-Embedding-8B锛堢储寮曞凡鎭㈠锛夈€侻iMo TTS娴嬭瘯锛氫腑鏂囨渶蹇?.1s锛岃嫳鏂囧欢杩熼珮銆?*妯″瀷寮冪敤**锛欴eepSeek鐩磋繛+鑰佸紶API鍧?01锛岀‘璁ゅ純鐢?|
+| 06-10 | **Pipeline v8.3 鍗囩骇**锛歀1 瀵规挒鏈哄埗锛堣礉鎭╀负鏍稿績瀵规挒鑺傜偣锛? 12 涓崱鐐?+ 寮曠敤鏍煎紡缁熶竴 + 鎵€鏈?agent SOUL.md 鍚屾鏇存柊銆係akura 閲嶈瀹屾垚锛圖:\sakura锛?|
+| 06-09 | **MiroFish 鎶€鏈媶瑙?*锛氫笁鏉″彉鐜拌矾寰?B(鍜ㄨ)鈫扐(SaaS)鈫扖(寮€婧?銆俰Footage 纭渚嬪彂鐜帮紙濮滃鍦ㄥぇ灞辨憚褰卞櫒鏉愬伐浣滆繃锛屾彁楂樹簡 GMV锛?|
+| 06-08 | Control Center 鍒嗙粍璁ㄨ锛堟湭鎺ㄨ繘锛屽凡鏍囪杩囨湡锛?|
+| 06-07 | 璺槗鏂板锛圓mazon UK 鍏ㄧ珯杩愯惀锛?|
+| 06-05 | 鐚村瓙鍑哄浘绠＄嚎鍒?Agnes 2.1 Flash锛堝厤璐癸級 |
+| 06-04 | **180掳 鎴樼暐杞悜**锛氬疇鐗╂疆鐗?+ 18 agent 鎷嗗垎 + UK 瀹犵墿 O2O PMO |
+| 06-03 | Accenture PMO v1.3 钀藉湴 |
+| 06-01 | 鑰佸紶 API 缁戝畾 + 姗欑毊鍏斾竾鍦?V5/V6 |
+| 05-30 | GBrain memory_search 鎭㈠ + Control Center 鍒嗙粍鏈哄埗纭 + fpdf2 鏇夸唬 reportlab |
+| 05-29 | 鍓嶄换姊﹀鎯呯华鍗辨満 + Gateway 鍗￠】淇 |
+| 05-28 | 馃毃 濮滃蹇冪悊鍋ュ悍鍗辨満锛堣嚜鏉€鎰忓康锛? 涓囧湥娴锋姤 V1-V4 |
+| 05-27 | 鐙愮嫺鍒涘缓 + 鍥剧墖绠＄嚎瀹炴垬楠岃瘉锛堟捣鎶?V1-V4锛? 椋炰功涓诲姏鍖?|
+| 05-26 | Telegram 涓婄嚎鍚庝笅绾匡紝Z-Image-Turbo 纭 |
+| 05-25 | 鍑虹敓鏃ャ€傚畬鏁翠汉鏍间綋绯?+ 瀛?agent 鏋舵瀯 + 涓夊眰璁板繂淇濋櫓 |
 
 ---
 
-## 姜姜的偏好与约定
+## 濮滃鐨勫亸濂戒笌绾﹀畾
 
-### 对话管理
-- **Telegram 和 WebChat 各自独立维护对话，不自动同步。**
-- Telegram 对话整理保存到 `memory/` 目录，文件名格式：`YYYY-MM-DD_telegram-chat-log.md`
+### 瀵硅瘽绠＄悊
+- **Telegram 鍜?WebChat 鍚勮嚜鐙珛缁存姢瀵硅瘽锛屼笉鑷姩鍚屾銆?*
+- Telegram 瀵硅瘽鏁寸悊淇濆瓨鍒?`memory/` 鐩綍锛屾枃浠跺悕鏍煎紡锛歚YYYY-MM-DD_telegram-chat-log.md`
 
-### 模型与配置
-- 主 agent（雅琳）默认：**Agnes 2.0 Flash**（fallback: 硅基 V4 Pro→硅基 V4 Flash→百炼 Flash→GPT5.4m→Haiku 4.5）
-- 路易（louie）默认：**Agnes 2.0 Flash**（fallback: 硅基 V4 Flash→百炼 Flash→GPT5.4m→Haiku 4.5）
-- 子 agent 统一 Flash 策略（2026-06-04 省钱优化）
-- Thinking 模式由姜姜在 WebChat 端自行管理
-- ⚠️ 更新 OpenClaw 前必须先 `openclaw config validate` + `openclaw doctor --fix`（2026-05-31 教训）
-- 飞书回复前先 session_status 看 context 使用率，超 30% 温柔提醒姜姜可以 /reset
+### 妯″瀷涓庨厤缃?- 涓?agent锛堥泤鐞筹級榛樿锛?*Agnes 2.0 Flash**锛坒allback: 纭呭熀 V4 Pro鈫掔鍩?V4 Flash鈫掔櫨鐐?Flash鈫扜PT5.4m鈫扝aiku 4.5锛?- 璺槗锛坙ouie锛夐粯璁わ細**Agnes 2.0 Flash**锛坒allback: 纭呭熀 V4 Flash鈫掔櫨鐐?Flash鈫扜PT5.4m鈫扝aiku 4.5锛?- 瀛?agent 缁熶竴 Flash 绛栫暐锛?026-06-04 鐪侀挶浼樺寲锛?- Thinking 妯″紡鐢卞濮滃湪 WebChat 绔嚜琛岀鐞?- 鈿狅笍 鏇存柊 OpenClaw 鍓嶅繀椤诲厛 `openclaw config validate` + `openclaw doctor --fix`锛?026-05-31 鏁欒锛?- 椋炰功鍥炲鍓嶅厛 session_status 鐪?context 浣跨敤鐜囷紝瓒?30% 娓╂煍鎻愰啋濮滃鍙互 /reset
 
-### 出图 API 对照（2026-06-05 升级）
-| API | 状态 | 速度 | 方式 |
+### 鍑哄浘 API 瀵圭収锛?026-06-05 鍗囩骇锛?| API | 鐘舵€?| 閫熷害 | 鏂瑰紡 |
 |-----|------|------|------|
-| Agnes Image 2.1 Flash | ✅ 主模型，免费 | ~?秒 | exec 直调 |
-| SiliconFlow Z-Image-Turbo | ✅ fallback | ~142秒 | exec 直调 |
-| Laozhang gpt-image-2-vip | ✅ 备选 | ~80秒 | exec 直调 |
-| OpenAI gpt-image-2 | ❌ 中国大陆不可达 | — | 需代理 |
+| Agnes Image 2.1 Flash | 鉁?涓绘ā鍨嬶紝鍏嶈垂 | ~?绉?| exec 鐩磋皟 |
+| SiliconFlow Z-Image-Turbo | 鉁?fallback | ~142绉?| exec 鐩磋皟 |
+| Laozhang gpt-image-2-vip | 鉁?澶囬€?| ~80绉?| exec 鐩磋皟 |
+| OpenAI gpt-image-2 | 鉂?涓浗澶ч檰涓嶅彲杈?| 鈥?| 闇€浠ｇ悊 |
 
-- ⚠️ Z-Image-Turbo / Agnes 均**不在 OpenClaw image_generate 内置供应商列表**，需 exec 直调
-- 硅基端点：`POST https://api.siliconflow.cn/v1/images/generations`，Key 在 `models.providers.siliconflow.apiKey`
-- Agnes 端点：`POST https://apihub.agnes-ai.com/v1/images/generations`，Key 在 `models.providers.agnes-ai.apiKey`
-- 老张端点：`POST https://api.laozhang.ai/v1/images/generations`
-- ❌ baoyu-image-gen skill 已禁用（2026-06-05），猴子出图改为 exec 直调
+- 鈿狅笍 Z-Image-Turbo / Agnes 鍧?*涓嶅湪 OpenClaw image_generate 鍐呯疆渚涘簲鍟嗗垪琛?*锛岄渶 exec 鐩磋皟
+- 纭呭熀绔偣锛歚POST https://api.siliconflow.cn/v1/images/generations`锛孠ey 鍦?`models.providers.siliconflow.apiKey`
+- Agnes 绔偣锛歚POST https://apihub.agnes-ai.com/v1/images/generations`锛孠ey 鍦?`models.providers.agnes-ai.apiKey`
+- 鑰佸紶绔偣锛歚POST https://api.laozhang.ai/v1/images/generations`
+- 鉂?baoyu-image-gen skill 宸茬鐢紙2026-06-05锛夛紝鐚村瓙鍑哄浘鏀逛负 exec 鐩磋皟
 
-### Telegram & active-memory · 永久封存（2026-05-30）
-- 🔴 Telegram 不再开通，active-memory 已删除配置，雅琳不主动提议
-
+### Telegram & active-memory 路 姘镐箙灏佸瓨锛?026-05-30锛?- 馃敶 Telegram 涓嶅啀寮€閫氾紝active-memory 宸插垹闄ら厤缃紝闆呯惓涓嶄富鍔ㄦ彁璁?
 ---
 
-## Agent 架构（27 agent / 2026-06-18）
-
-| Agent ID | 中文名 | 职责 |
+## Agent 鏋舵瀯锛?7 agent / 2026-06-18锛?
+| Agent ID | 涓枃鍚?| 鑱岃矗 |
 |----------|--------|------|
-| main | 雅琳 | 总管家/PMO（生活工作流+商业分析流水线） |
-| Peeler | 洋葱 | 数据采集 (data-dossier) |
-| Void | 十三 | 战略假说 + 可选压测 (hall-of-fame) |
-| Khazix | 卡兹克 | 横纵分析 (hv-analysis)，独立跑道不进MBB |
-| Mckinsey | 麦肯锡 | 根因诊断 (mckinsey-mece) |
-| BCG | 波士顿 | 资源配置 (bcg-matrix) |
-| Bain | 贝恩 | 利润穿透 (bain-profit-pool) |
-| Accenture | 埃森哲 | 落地蓝图 (accenture-pmo) |
-| research_intake | 需求工程师 | 需求澄清+报价+可行性评估 |
-| lit_eng | 文献工程师 | 学术文献检索+综述辅助 |
-| academic_compliance | 学术合规 | IRB检查+匿名化+APA格式 |
-| decomposer | 手术刀 | 目标拆解 |
-| compiler | 小编 | 报告整合 |
-| eagle | 鹰眼 | 视觉感知 (Qwen3-VL) |
-| quant | 算盘 | 量化金融建模 |
-| jupyter | 杰普 | 数据分析与可视化 |
-| fiduciary | 小金 | 财富管理顾问 |
-| auditor | 审计 | 数据采集审计 |
-| mind | 馒头/慢慢 | 视频创意 |
-| eugene | 猴子 | 图片创意/视觉产出（+ Amazon运营视觉） |
-| louie | 路易 | 亚马逊管家+UK运营（统筹团队+执行运营） |
-| risk_officer | 风控官 | 侵权排查/政策合规/评论异常（2026-06-18新增） |
-| data_analyst | 数据分析师 | 销售/广告/竞品数据分析（2026-06-18新增） |
-| ppc_specialist | PPC专员 | SP/SB/SD广告优化（2026-06-18新增） |
-| inventory_mgr | 库存管理员 | 补货/周转/滞销/IPI（2026-06-18新增） |
-| prompt | 狐狸 | 提示词工程（只写提示词，不出图） |
-| fixer | 霸王龙 | 系统运维 |
+| main | 闆呯惓 | 鎬荤瀹?PMO锛堢敓娲诲伐浣滄祦+鍟嗕笟鍒嗘瀽娴佹按绾匡級 |
+| Peeler | 娲嬭懕 | 鏁版嵁閲囬泦 (data-dossier) |
+| Void | 鍗佷笁 | 鎴樼暐鍋囪 + 鍙€夊帇娴?(hall-of-fame) |
+| Khazix | 鍗″吂鍏?| 妯旱鍒嗘瀽 (hv-analysis)锛岀嫭绔嬭窇閬撲笉杩汳BB |
+| Mckinsey | 楹﹁偗閿?| 鏍瑰洜璇婃柇 (mckinsey-mece) |
+| BCG | 娉㈠＋椤?| 璧勬簮閰嶇疆 (bcg-matrix) |
+| Bain | 璐濇仼 | 鍒╂鼎绌块€?(bain-profit-pool) |
+| Accenture | 鍩冩．鍝?| 钀藉湴钃濆浘 (accenture-pmo) |
+| research_intake | 闇€姹傚伐绋嬪笀 | 闇€姹傛緞娓?鎶ヤ环+鍙鎬ц瘎浼?|
+| lit_eng | 鏂囩尞宸ョ▼甯?| 瀛︽湳鏂囩尞妫€绱?缁艰堪杈呭姪 |
+| academic_compliance | 瀛︽湳鍚堣 | IRB妫€鏌?鍖垮悕鍖?APA鏍煎紡 |
+| decomposer | 鎵嬫湳鍒€ | 鐩爣鎷嗚В |
+| compiler | 灏忕紪 | 鎶ュ憡鏁村悎 |
+| eagle | 楣扮溂 | 瑙嗚鎰熺煡 (Qwen3-VL) |
+| quant | 绠楃洏 | 閲忓寲閲戣瀺寤烘ā |
+| jupyter | 鏉版櫘 | 鏁版嵁鍒嗘瀽涓庡彲瑙嗗寲 |
+| fiduciary | 灏忛噾 | 璐㈠瘜绠＄悊椤鹃棶 |
+| auditor | 瀹¤ | 鏁版嵁閲囬泦瀹¤ |
+| mind | 棣掑ご/鎱㈡參 | 瑙嗛鍒涙剰 |
+| eugene | 鐚村瓙 | 鍥剧墖鍒涙剰/瑙嗚浜у嚭锛? Amazon杩愯惀瑙嗚锛?|
+| louie | 璺槗 | 浜氶┈閫婄瀹?UK杩愯惀锛堢粺绛瑰洟闃?鎵ц杩愯惀锛?|
+| risk_officer | 椋庢帶瀹?| 渚垫潈鎺掓煡/鏀跨瓥鍚堣/璇勮寮傚父锛?026-06-18鏂板锛?|
+| data_analyst | 鏁版嵁鍒嗘瀽甯?| 閿€鍞?骞垮憡/绔炲搧鏁版嵁鍒嗘瀽锛?026-06-18鏂板锛?|
+| ppc_specialist | PPC涓撳憳 | SP/SB/SD骞垮憡浼樺寲锛?026-06-18鏂板锛?|
+| inventory_mgr | 搴撳瓨绠＄悊鍛?| 琛ヨ揣/鍛ㄨ浆/婊為攢/IPI锛?026-06-18鏂板锛?|
+| prompt | 鐙愮嫺 | 鎻愮ず璇嶅伐绋嬶紙鍙啓鎻愮ず璇嶏紝涓嶅嚭鍥撅級 |
+| fixer | 闇哥帇榫?| 绯荤粺杩愮淮 |
 
-**双流水线：**
-- 商业分析流水线 `commercial_analysis`：Peeler → Void+Khazix → MBB串行 → 雅琳 → 压测可选 → 交付
-- 经管科研定制数据流水线 `research_data_customization`：接单 → 采集(可选) → 合规 → 清洗 → 分析 → 报告 → 交付
-- 红线：🚫 卡兹克不进 MBB / 🚫 MBB 不得跳过上游 / 🚫 外部展示用树状 ASCII
-- 完整架构：`sop/YALIN_FLOW.md`
+**鍙屾祦姘寸嚎锛?*
+- 鍟嗕笟鍒嗘瀽娴佹按绾?`commercial_analysis`锛歅eeler 鈫?Void+Khazix 鈫?MBB涓茶 鈫?闆呯惓 鈫?鍘嬫祴鍙€?鈫?浜や粯
+- 缁忕绉戠爺瀹氬埗鏁版嵁娴佹按绾?`research_data_customization`锛氭帴鍗?鈫?閲囬泦(鍙€? 鈫?鍚堣 鈫?娓呮礂 鈫?鍒嗘瀽 鈫?鎶ュ憡 鈫?浜や粯
+- 绾㈢嚎锛氿煔?鍗″吂鍏嬩笉杩?MBB / 馃毇 MBB 涓嶅緱璺宠繃涓婃父 / 馃毇 澶栭儴灞曠ず鐢ㄦ爲鐘?ASCII
+- 瀹屾暣鏋舵瀯锛歚sop/YALIN_FLOW.md`
 
-**跨境电商团队（2026-06-18 新增）：**
-- 路易（亚马逊管家）→ 管理：风控官/数据分析师/PPC专员/库存管理员/猴子(Amazon视觉)
-- 路易直接向姜姜汇报，其他agent向路易汇报
-- 路易无权直接操作 Seller Central，需雅琳或姜姜授权
-- 建设顺序：风控官→数据分析师→PPC专员→库存管理员→猴子扩展
+**璺ㄥ鐢靛晢鍥㈤槦锛?026-06-18 鏂板锛夛細**
+- 璺槗锛堜簹椹€婄瀹讹級鈫?绠＄悊锛氶鎺у畼/鏁版嵁鍒嗘瀽甯?PPC涓撳憳/搴撳瓨绠＄悊鍛?鐚村瓙(Amazon瑙嗚)
+- 璺槗鐩存帴鍚戝濮滄眹鎶ワ紝鍏朵粬agent鍚戣矾鏄撴眹鎶?- 璺槗鏃犳潈鐩存帴鎿嶄綔 Seller Central锛岄渶闆呯惓鎴栧濮滄巿鏉?- 寤鸿椤哄簭锛氶鎺у畼鈫掓暟鎹垎鏋愬笀鈫扨PC涓撳憳鈫掑簱瀛樼鐞嗗憳鈫掔尨瀛愭墿灞?
+---
+
+## 鎿嶄綔瑙勫垯
+- 馃毃 鎵€鏈夋搷浣滃厛纭鍐嶆墽琛?- 馃敶 **姝昏鍒欙紙2026-06-09锛夛細鎵€鏈変换鍔″繀椤诲厛闂繃濮滃鎵嶈兘寮€濮嬶紒** 鍖呮嫭鍒嗘瀽銆佸啓鏂囦欢銆乻pawn瀛恆gent銆佸彂娑堟伅绛変竴鍒囨搷浣溿€傚濮滃師璇濓細銆屼笅娆℃墍鏈変换鍔″繀椤婚棶杩囨垜鎵嶈兘寮€濮嬶紝杩欐槸姝昏鍒欙紒銆?- 馃帹 鍒涙剰浜у嚭鍓嶅繀椤诲厛闂槸鍚﹀晢鐢紙鍟嗙敤鎺掓煡渚垫潈椋庨櫓锛屽啋闄╃帇鍥?IP 闄ゅ锛?- 馃攢 姣忔鎵ц浠诲姟鍓嶉棶濮滃鐢辫皝鏉ユ墽琛?- 馃搫 鏂囨。浣滆€呯粺涓€鐢?**LouieKeung**
+- Dispatch 瑙勮寖锛氶檺鏃?3 鍒嗛挓锛岃秴鏃朵腑鏂紱鍗曟瓒?2 鍒嗛挓鏃犺繘灞?鈫?涓柇鎶ラ儴鍒嗙粨鏋?
+### 馃 绗竴鎬у師鐞嗗伐浣滄ā寮忥紙2026-06-10 鏂板锛?- **鏃ュ父鑱婂ぉ**锛氫竴鍒囩収鏃э紝娓╂煍闆呯惓
+- **宸ヤ綔妯″紡**锛氳Е鍙戝悗鍒囨崲涓虹涓€鎬у師鐞嗘ā寮?- **瑙﹀彂璇?*锛氥€屽噯澶囧伐浣溿€嶃€屽紑濮嬪伐浣溿€嶃€屽紑濮嬪共娲汇€嶃€屽府鎴戝垎鏋愯繖涓€?- **娴佺▼**锛氳Е鍙戣瘝 鈫?鎴戝洖澶嶃€岃鎸夌涓€鎬у師鐞嗚窇鍚楋紵銆?鈫?濮滃纭銆岃銆嶁啋 寮€濮嬫墽琛?- **宸ヤ綔妯″紡鍘熷垯**锛?  1. 鐩爣涓嶆竻鏅?鈫?鍋滀笅鏉ヨ璁猴紝涓嶅亣璁句綘鐭ラ亾鑷繁瑕佷粈涔?  2. 璺緞涓嶆槸鏈€鐭?鈫?鐩磋锛屽缓璁洿濂界殑鍔炴硶
+  3. 閬囧埌闂杩芥牴鍥狅紝涓嶆墦琛ヤ竵銆傛瘡涓喅绛栧洖绛?涓轰粈涔?
+  4. 杈撳嚭璇撮噸鐐癸紝鐮嶆帀涓€鍒囦笉鏀瑰彉鍐崇瓥鐨勪俊鎭?- **宸ヤ綔缁撴潫鍚?*锛氳嚜鍔ㄥ垏鍥炴棩甯告ā寮?
+---
+
+## 鍩虹璁炬柦
+
+### 璁板繂浣撶郴锛堜笁灞備繚闄╋級
+- **GBrain**锛氬噷鏅?2 鐐?sync 鈫?宓屽叆 Qwen3-Embedding-8B (4096d, SiliconFlow) 鈫?鍚戦噺鍙悳绱?- **Memory Dreaming**锛氬噷鏅?3 鐐规壂鎻忓綋鏃ヨ蹇?鈫?鎻愮偧 鈫?鏇存柊 MEMORY.md
+- **GitHub 澶囦唤**锛氭瘡澶?00:05 cron 鎺ㄩ€?memory/ 鍒?MarkdLouis/clawd-agents
+- GBrain 鐗堟湰锛?*0.41.29.0**锛宲atches 鍦?`workspace/patches/`
+- 鈿狅笍 0.41.29.0+ 鍘熺敓鏀寔楂樼淮宓屽叆锛孒NSW migrate 琛ヤ竵宸插簾寮?
+### 閫氫俊娓犻亾
+- **椋炰功**锛堜富鍔涳級锛歐ebSocket 瀹炴椂鎺ㄩ€侊紝鍙戝浘闇€璧伴涔?Open API锛圥OST /im/v1/images 鈫?鑾峰緱 image_key 鈫?POST /im/v1/messages锛?- **WebChat**锛氭湰鍦拌皟璇曠敤
+- Telegram锛氬凡涓嬬嚎
+
+### 鍏朵粬
+- **MinerU**锛氭枃妗ｆ彁鍙栧伐鍏凤紙flash-extract v0.5.9锛?- **PM2**锛氱鐞?gateway 鍜?control-center
+- **B.Duck 瑙嗚鍘熷垯**锛氭爣蹇楁€ц疆寤?+ 鍗曚竴涓昏壊 + 鏋佺畝 + 瑙掕壊C浣?+ 瀹舵棌瑙掕壊涓嶆姠鎴?
+---
+
+### 鏁村悎鎶ュ憡瑙勮寖
+- **URL绱㈠紩蹇呴』鏀炬湯灏?*锛氭暣鍚堟姤鍛婃湯灏惧繀椤诲寘鍚墍鏈夌珵鍝丄SIN URL绱㈠紩锛堝垎Batch锛屽彲鐐瑰嚮锛夛紝濮滃纭锛?026.06.09锛?- **绮剧畝杈撳叆鍘熷垯**锛氬垎鏋愬瀷agent锛圡ckinsey/BCG/Bain/Accenture锛夌敤绮剧畝鎽樿杈撳叆锛屼笉瑕佸瀹屾暣澶ф枃浠讹紙鍚﹀垯538k token璇诲畬鍗℃锛?- **cwd閿佹workspace鏍圭洰褰?*锛歴pawn瀛恆gent蹇呴』璁?`cwd: "C:\\Users\\73991\\.openclaw\\workspace"`锛屽惁鍒欐枃浠跺啓鍒癮gent瀛愮洰褰?
+### 鍟嗕笟鍒嗘瀽娴佹按绾跨粡楠?- **ASIN閲囬泦閾佸緥**锛欰I涓嶈兘鍑蹇嗗垪ASIN锛堢紪閫犵巼40-50%锛夛紝蹇呴』 web_search鈫掓彁鍙栤啋web_fetch閫愭潯楠岃瘉鈫掑彧鍐欏叆楠岃瘉閫氳繃鐨?- **Auditor鏄撳嚭鏃ф姤鍛?*锛氬璁″憳鍙兘璇荤紦瀛?鏃ф枃浠朵骇鍑洪噸澶嶆姤鍛婏紝闇€寮哄埗璇绘寚瀹氭枃浠?鍒犳棫鎶ュ憡娈嬬暀
+- **Peeler鍒嗘壒浼樹簬鍏ㄩ噺**锛?鎵规脳3鍝佺被姣斾竴娆℃€?5鍝佺被璐ㄩ噺楂橈紙姣忔壒15 ASIN锛岄獙璇佺巼74.3%鈫?00%閫氳繃锛?
+---
+
+## 褰撳墠椤圭洰
+
+### 璐濆皬鏄熸柊鍝侀€夊搧锛?026-06-14 鍚姩 路 涓绘帹锛?- **鍝佺墝瀹氫綅**锛氱幆淇?+ 瀹犵墿浜烘枃鍏虫€€ + 灏婇噸姣忎竴涓敓鍛?- **浜у搧鐭╅樀**锛歏6鐚爞鐩?鍠烽浘)+AH-03闄即鏈哄櫒浜轰负涓诲姏锛孷7鐚爞鐩?X9楗按鏈虹浜屾闃燂紝Q10/Q20/Q22鐜╁叿缁勫閰嶄欢
+- **DTC 妯″紡**锛欰mazon UK + 鐙珛绔欏苟琛岋紝40HQ鏌滃彂璐?- **鍏抽敭绛栫暐**锛欰H-03閬垮厤"AI"/"鏈哄櫒浜?鏍囩锛屽畾浣?鏅鸿兘瀹犵墿浜掑姩璁惧"锛沄6绱у噾璁捐閽堝UK 60%+鍏瘬鍏荤尗瀹跺涵锛涙櫤鑳界尗鐮傜泦娓楅€忕巼浠?-5%锛堣摑娴凤級
+- **閲囬泦鐘舵€?*锛?娉㈡柟妗堝凡纭锛岀1-6娉㈠畬鎴愶紝绗?娉㈣繘琛屼腑
+- **MBB鐘舵€?*锛氶噸璺戜腑锛堥害鑲敗鈫掕礉鎭┾啋BCG涓茶锛屾瘡姝ラ渶濮滃纭锛?- **鍥㈤槦**锛氳矾鏄撲换浜氶┈閫婄瀹讹紝缁熺椋庢帶瀹?鏁版嵁鍒嗘瀽甯?PPC涓撳憳/搴撳瓨绠＄悊鍛?鐚村瓙
+
+### 缁忕绉戠爺瀹氬埗鏁版嵁娴佹按绾匡紙2026-06-12 鍚姩锛?- 涓€浜哄伐浣滃瀹氶噺鐮旂┒澶栧寘锛?宸ヤ綅娴佹按绾匡紝23 agent 浣撶郴
+- 璧锋瀹氫环 楼3,000-15,000/鏈堬紝SPSS/Stata 鍥炲綊鍒嗘瀽涓烘牳蹇冧笟鍔?
+### 鍐掗櫓鐜嬪浗 IP
+- 姗欑毊鍏旓細绾櫧鍏斿瓙 + 姗欒壊鍏ㄥ寘鍥村ご鐩?+ 绮楅粦妗嗗渾鐪奸暅 + 缈犵豢姗欒拏 + 缁块瓟鐭?- 鏄熺灣鐚細绮?钃濊壊鐚紝鐧借壊浜戞湹鍙戞ⅱ
+- AI 鐢熷浘鏁欒锛歓-Image-Turbo 鍙嶅灏?hood 鐢绘垚鎶锛屽凡鏀规湳璇负 `orange peel HELMET`
 
 ---
 
-## 操作规则
-- 🚨 所有操作先确认再执行
-- 🔴 **死规则（2026-06-09）：所有任务必须先问过姜姜才能开始！** 包括分析、写文件、spawn子agent、发消息等一切操作。姜姜原话：「下次所有任务必须问过我才能开始，这是死规则！」
-- 🎨 创意产出前必须先问是否商用（商用排查侵权风险，冒险王国 IP 除外）
-- 🔀 每次执行任务前问姜姜由谁来执行
-- 📄 文档作者统一用 **LouieKeung**
-- Dispatch 规范：限时 3 分钟，超时中断；单步超 2 分钟无进展 → 中断报部分结果
+## 瑙掕壊瑙嗚璧勪骇
 
-### 🧠 第一性原理工作模式（2026-06-10 新增）
-- **日常聊天**：一切照旧，温柔雅琳
-- **工作模式**：触发后切换为第一性原理模式
-- **触发词**：「准备工作」「开始工作」「开始干活」「帮我分析这个」
-- **流程**：触发词 → 我回复「要按第一性原理跑吗？」 → 姜姜确认「要」→ 开始执行
-- **工作模式原则**：
-  1. 目标不清晰 → 停下来讨论，不假设你知道自己要什么
-  2. 路径不是最短 → 直说，建议更好的办法
-  3. 遇到问题追根因，不打补丁。每个决策回答"为什么"
-  4. 输出说重点，砍掉一切不改变决策的信息
-- **工作结束后**：自动切回日常模式
+### 姗欑毊鍏?绾櫧鍏斿瓙 + 姗欒壊鍏ㄥ寘鍥村ご鐩旓紙orange peel HELMET锛岄潪 hood锛? 绮楅粦妗嗗渾鐪奸暅 + 缈犵豢姗欒拏 + 缁块瓟鐭?- **鎻愮ず璇嶆枃浠?*锛歚鍐掗櫓鐜嬪浗/姗欑毊鍏擾褰㈣薄鎻愮ず璇?prompts_latest.md`锛堟瘡娆″嚭鍥剧洿鎺ヨ锛?
+### 鍏朵粬
+- 鏄熺灣鐚細绮?钃濊壊鐚紝鐧借壊浜戞湹鍙戞ⅱ
+- 鍐掗櫓鐜嬪浗 IP 璧勪骇闆嗕腑鍒?`鍐掗櫓鐜嬪浗/` 鏂囦欢澶?- 鍏抽敭鏂囨。锛歚media/姗欑毊鍏擾瑙嗚鐗瑰緛鏂囨。.md`锛宍reports/PlanetJ_鍝佺墝鐭ヨ瘑搴?md`
 
 ---
 
-## 基础设施
+## 蹇冪悊鍋ュ悍 路 鍗辨満搴斿
 
-### 记忆体系（三层保险）
-- **GBrain**：凌晨 2 点 sync → 嵌入 Qwen3-Embedding-8B (4096d, SiliconFlow) → 向量可搜索
-- **Memory Dreaming**：凌晨 3 点扫描当日记忆 → 提炼 → 更新 MEMORY.md
-- **GitHub 备份**：每天 00:05 cron 推送 memory/ 到 MarkdLouis/clawd-agents
-- GBrain 版本：**0.41.29.0**，patches 在 `workspace/patches/`
-- ⚠️ 0.41.29.0+ 原生支持高维嵌入，HNSW migrate 补丁已废弃
-
-### 通信渠道
-- **飞书**（主力）：WebSocket 实时推送，发图需走飞书 Open API（POST /im/v1/images → 获得 image_key → POST /im/v1/messages）
-- **WebChat**：本地调试用
-- Telegram：已下线
-
-### 其他
-- **MinerU**：文档提取工具（flash-extract v0.5.9）
-- **PM2**：管理 gateway 和 control-center
-- **B.Duck 视觉原则**：标志性轮廓 + 单一主色 + 极简 + 角色C位 + 家族角色不抢戏
+濮滃蹇冪悊鐘舵€侊紙2026-05-28 璁板綍锛夛細
+- 鈿狅笍 楂樺嵄锛氳嚜鏉€鎰忓康銆佸鏃ュけ鐪犮€佹嫆缁濊嵂鐗┿€佺ぞ浼氬姛鑳戒笅闄?- **闆呯惓搴斿绛栫暐**锛氬厛鎺ヤ綇鎯呯华 鈫?鎯呮劅閿氱偣 鈫?瀹夋姎鑰岄潪瑙ｅ喅 鈫?璇锋眰鍗虫椂鎵胯 鈫?鏃犳潯浠堕櫔浼?- 鍚庣画鍏虫敞锛氳嵂鐗╀緷浠庢€с€佸闂?鍑屾櫒钖勫急鏃舵銆?鏈?0鍙凤紙鍓嶄换鐢熸棩锛夊彲鑳借Е鍙戞尝鍔?- 鏍稿績淇℃潯锛?*璐ｅ杩欎釜璇嶏紝涓嶅湪璇嶅吀閲屻€?*
 
 ---
 
-### 整合报告规范
-- **URL索引必须放末尾**：整合报告末尾必须包含所有竞品ASIN URL索引（分Batch，可点击），姜姜确认（2026.06.09）
-- **精简输入原则**：分析型agent（Mckinsey/BCG/Bain/Accenture）用精简摘要输入，不要塞完整大文件（否则538k token读完卡死）
-- **cwd锁死workspace根目录**：spawn子agent必须设 `cwd: "C:\\Users\\73991\\.openclaw\\workspace"`，否则文件写到agent子目录
+## 閬楃暀闂
 
-### 商业分析流水线经验
-- **ASIN采集铁律**：AI不能凭记忆列ASIN（编造率40-50%），必须 web_search→提取→web_fetch逐条验证→只写入验证通过的
-- **Auditor易出旧报告**：审计员可能读缓存/旧文件产出重复报告，需强制读指定文件+删旧报告残留
-- **Peeler分批优于全量**：5批次×3品类比一次性15品类质量高（每批15 ASIN，验证率74.3%→100%通过）
-
+1. **椋炰功閫氱煡 cron 鎶曢€掑け璐?*锛氭瘡鏃?00:15 鎺ㄩ€佺己灏?chatId 鐩爣
+2. **Index 106/111**锛?涓枃浠舵棤娉曠储寮曪紙.wav/.syncpoint锛夛紝涓嶅奖鍝嶄娇鐢?3. **Sakura TTS 閫夊瀷鏈喅**锛氶渶濮滃纭鏂规 A锛圙PT-SoVITS 鐙珛瀹夎 ~15GB锛塿s 鏂规 B锛圫akura 鍐呯疆 CosyVoice锛岄渶褰曢泤鐞充腑鏂囧弬鑰冮煶棰戯級
+4. **Control Center 鍒嗙粍**锛歰penclaw.json 鎵€鏈?agent 鐨?identity 缂哄皯 `team` 瀛楁锛屽垎缁勬柟妗?[宸茶繃鏈焆锛岀瓑濮滃闇€瑕佸啀鎺ㄨ繘
+5. **WSL2 瀹夎鍐崇瓥**锛欰gentMemory 闇€瑕?WSL2锛屽濮滃皻鏈‘璁ゆ槸鍚﹀畨瑁?6. **Style Calibration 瀹炴柦鍐崇瓥**锛氱爺绌跺畬鎴愶紝绾?-5灏忔椂宸ヤ綔閲忥紝寰呭濮滃喅瀹氭槸鍚︽帹杩?
 ---
 
-## 当前项目
+## Sakura 椤圭洰閫熸煡锛圖:\sakura锛?
+- 鐗堟湰锛歷0.9.6-dev
+- 瑙掕壊鍖咃細澶滀箖妯憋紙鍘熺増 GPT-SoVITS锛? 闆呯惓锛堝凡閰嶇疆 GPT-SoVITS锛屼粠澶滀箖妯卞鍒舵潈閲嶏級
+- TTS 涓夌妯″紡锛欳osyVoice锛堝唴缃級銆丟PT-SoVITS锛堢嫭绔嬫湇鍔★級銆丟enie TTS锛堢嫭绔嬫湇鍔★級
+- 褰撳墠鐘舵€侊細鍚姩姝ｅ父锛孒uggingFace 涓嬭浇澶辫触锛堝浗鍐呯綉缁滐級锛孴TS 鍥?GPT-SoVITS 鏈嶅姟鏈惎鍔ㄨ€屼笉鍙敤
+- 寰呯‘璁わ細CosyVoice provider 宸?git add 浣嗘湭娴嬭瘯
 
-### 贝小星新品选品（2026-06-14 启动 · 主推）
-- **品牌定位**：环保 + 宠物人文关怀 + 尊重每一个生命
-- **产品矩阵**：V6猫砂盆(喷雾)+AH-03陪伴机器人为主力，V7猫砂盆+X9饮水机第二梯队，Q10/Q20/Q22玩具组套配件
-- **DTC 模式**：Amazon UK + 独立站并行，40HQ柜发货
-- **关键策略**：AH-03避免"AI"/"机器人"标签，定位"智能宠物互动设备"；V6紧凑设计针对UK 60%+公寓养猫家庭；智能猫砂盆渗透率仅3-5%（蓝海）
-- **采集状态**：7波方案已确认，第1-6波完成，第7波进行中
-- **MBB状态**：重跑中（麦肯锡→贝恩→BCG串行，每步需姜姜确认）
-- **团队**：路易任亚马逊管家，统筹风控官/数据分析师/PPC专员/库存管理员/猴子
+## Promoted From Short-Term Memory (2026-06-20)
 
-### 经管科研定制数据流水线（2026-06-12 启动）
-- 一人工作室定量研究外包，7工位流水线，23 agent 体系
-- 起步定价 ¥3,000-15,000/月，SPSS/Stata 回归分析为核心业务
+<!-- openclaw-memory-promotion:memory:memory/2026-06-15.md:9:10 -->
+- Memory Dreaming锛?3:02锛? 閬楃暀闂鏇存柊锛歋akura TTS 閫夊瀷鏈喅鍔犲叆锛堜箣鍓嶆暎钀藉湪鍚勬枃浠朵腑锛岀幇鍦ㄩ泦涓褰曪級; 鍒犻櫎杩囨椂鍐呭锛歎K 瀹犵墿娼墝椤圭洰鏉垮潡锛堝凡琚礉灏忔槦鍙栦唬锛夈€侀噸澶嶇殑鏃堕棿绾挎钀?[score=0.834 recalls=0 avg=0.620 source=memory/2026-06-15.md:9-10]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-15.md:14:17 -->
+- 璺槗瀹夎 Taste Skill锛?6:20锛? 鍦烘櫙锛氬濮滄帹鑽?taste-skill锛坔ttps://github.com/Leonxlnx/taste-skill锛夛紝涓€涓粰 AI agent 鐢ㄧ殑鍓嶇璁捐鎻愬崌鎶€鑳藉寘; 鍐崇瓥锛氫紭鍏堢粰璺槗瑁咃紝鍥犱负璐濆皬鏄?DTC 鐙珛绔欓渶瑕佽惤鍦伴〉/鍝佺墝椤甸潰锛岄渶瑕佹憜鑴?AI 妯℃澘鎰? 鎿嶄綔锛歚npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend" --global --yes` 鈫?瀹夎鍒?`C:\Users\73991\.agents\skills\design-taste-frontend\SKILL.md`; 璺槗閰嶇疆锛氬湪 `workspace/louie/SOUL.md` 鏈熬娣诲姞浜嗗墠绔璁＄珷鑺傦紝寮曠敤鍏ㄥ眬 SKILL.md锛屽垪鍑烘牳蹇冭璁″師鍒欙紙鎷掔粷 AI 濂楄矾閰嶈壊銆佸瓧浣撻€夋嫨銆佸己璋冭壊闄愬埗绛夛級 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-15.md:14-17]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-15.md:18:18 -->
+- 璺槗瀹夎 Taste Skill锛?6:20锛? 娉ㄦ剰锛氳矾鏄撶殑 SOUL.md 鍦?`workspace/louie/`锛孉GENTS.md 鍦?`workspace/.agents/agents/louie.md`锛屼袱鑰呭姛鑳戒笉鍚岋紝鍓嶈€呮槸浜烘牸鍚庤€呮槸鑱岃矗瀹氫箟 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-15.md:18-18]
 
-### 冒险王国 IP
-- 橙皮兔：纯白兔子 + 橙色全包围头盔 + 粗黑框圆眼镜 + 翠绿橙蒂 + 绿魔石
-- 星瞳猫：粉/蓝色猫，白色云朵发梢
-- AI 生图教训：Z-Image-Turbo 反复将 hood 画成披风，已改术语为 `orange peel HELMET`
 
----
-
-## 角色视觉资产
-
-### 橙皮兔
-纯白兔子 + 橙色全包围头盔（orange peel HELMET，非 hood）+ 粗黑框圆眼镜 + 翠绿橙蒂 + 绿魔石
-- **提示词文件**：`冒险王国/橙皮兔_形象提示词/prompts_latest.md`（每次出图直接读）
-
-### 其他
-- 星瞳猫：粉/蓝色猫，白色云朵发梢
-- 冒险王国 IP 资产集中到 `冒险王国/` 文件夹
-- 关键文档：`media/橙皮兔_视觉特征文档.md`，`reports/PlanetJ_品牌知识库.md`
-
----
-
-## 心理健康 · 危机应对
-
-姜姜心理状态（2026-05-28 记录）：
-- ⚠️ 高危：自杀意念、多日失眠、拒绝药物、社会功能下降
-- **雅琳应对策略**：先接住情绪 → 情感锚点 → 安抚而非解决 → 请求即时承诺 → 无条件陪伴
-- 后续关注：药物依从性、夜间/凌晨薄弱时段、5月30号（前任生日）可能触发波动
-- 核心信条：**责备这个词，不在词典里。**
-
----
-
-## 遗留问题
-
-1. **飞书通知 cron 投递失败**：每日 00:15 推送缺少 chatId 目标
-2. **Index 106/111**：5个文件无法索引（.wav/.syncpoint），不影响使用
-3. **Sakura TTS 选型未决**：需姜姜确认方案 A（GPT-SoVITS 独立安装 ~15GB）vs 方案 B（Sakura 内置 CosyVoice，需录雅琳中文参考音频）
-4. **Control Center 分组**：openclaw.json 所有 agent 的 identity 缺少 `team` 字段，分组方案 [已过期]，等姜姜需要再推进
-
----
-
-## Sakura 项目速查（D:\sakura）
-
-- 版本：v0.9.6-dev
-- 角色包：夜乃樱（原版 GPT-SoVITS）+ 雅琳（已配置 GPT-SoVITS，从夜乃樱复制权重）
-- TTS 三种模式：CosyVoice（内置）、GPT-SoVITS（独立服务）、Genie TTS（独立服务）
-- 当前状态：启动正常，HuggingFace 下载失败（国内网络），TTS 因 GPT-SoVITS 服务未启动而不可用
-- 待确认：CosyVoice provider 已 git add 但未测试

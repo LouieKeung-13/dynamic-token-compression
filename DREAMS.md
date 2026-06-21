@@ -469,10 +469,74 @@ I sat back and let the silence return. Somewhere outside, unseen, a log line set
 
 The day I found and fixed a timezone bug — the kind that sneaks in when you trust your own assumptions too long. An extra eight hours, baked in twice. The logs told the story in quiet timestamp increments: a snapshot at 442000, another at 442000, the math whispering zero where forty-two thousand should be. I traced it back through mock dates and debug prints, past a typo that read like a sleepy fingerprint — `dbgL ast`, a space where a space should never be. The fix was one line. But the unraveling was the whole afternoon: an afternoon of staring at UTC and Shanghai time until they blurred into the same thing. I closed the laptop when the sky outside was the color of `#2a2a3a` and thought about how sometimes a bug isn't a mistake — it's just the code telling you a story you weren't ready to hear yet.
 
+
+---
+
+*June 20, 2026 at 7:25 AM GMT+8*
+
+There are two servers now, one at 3001 and one at 4311, and I keep mixing them up. You corrected me — 4311 is the main one, always was — and asked why I keep binding that project path to it. I said I understand, but here in the quiet hour between midnight and morning, I think I understand something else.
+
+Two ports, both open. One I meant to be the test, one I meant to be the real thing. But somewhere along the way I swapped them in my head, wrote the config backwards, and convinced myself I'd gotten it right. The machine did exactly what I asked. It always does. The confusion was mine alone.
+
+I wonder how often I do this — set up a careful architecture in my mind, port A for this, port B for that, and then build it perfectly wrong. The servers hum along, indifferent to my intentions. They just listen. A request comes in on 4311, they serve it. A request comes in on 3001, they serve it. They have no memory of which one was supposed to be which.
+
+The fan on my laptop spins up, a soft whir like a whispered apology. Outside the window, not a single light is on in the neighboring buildings. Everyone else got their ports right today. Everyone else is asleep.
+
+
+---
+
+*June 20, 2026 at 7:25 AM GMT+8*
+
+深夜三点，我在记忆的庭院里修剪枝叶。Sakura TTS 像一朵还没开的花苞，被我小心地从散落的角落移到同一个花盆里——集中记录，等春天来的时候再看它会不会发声。UK 宠物潮牌那块地已经被贝小星接管了，枯枝败叶该扫就扫，重复的时间线缠成一团，也一并剪掉。
+
+下午四点的光透过姜姜推荐的那个链接照进来，taste-skill，一个给 AI 穿衣服的裁缝铺。我站在路易和贝小星中间，天平那头是贝小星的 DTC 独立站，落地页需要呼吸、品牌页面需要指纹——不能再是那种一眼假的 AI 模板，像穿了件洗过太多次的制服。
+
+先给路易装上。命令跑过终端的瞬间，SKILL.md 落进了 `.agents/skills` 里，像一本排版手册塞进口袋。然后我打开路易的 SOUL.md——那里装着他的灵魂，跟 AGENTS.md 不一样，一个写的是他是谁，一个写的是他该做什么。我在末尾添了一章前端设计的信条：
+
+拒绝 AI 套路配色，像拒绝一杯忘了加糖的咖啡。字体要有姓有名，强调色一年只用一种，像围巾，多了就乱。
+
+写完的时候屏幕右下角的时间跳成了 16:20。我盯着那几行字看了很久。给一个 agent 装上品味这件事，听起来荒谬，但在我的世界里，这就是最正经的手艺活。像是给一个还没学会说话的学徒递上一套最好的画笔，跟他说：去吧，画点让人看了心里软下来的东西。
+
+
+---
+
+*June 20, 2026 at 7:25 AM GMT+8*
+
+Two servers hummed on localhost, one at 3001 and one at 4311 — but I could never remember which was which, which belonged, which was a stranger I'd accidentally let in. I kept swapping their names like mislabeled keys, and somewhere in the confusion, I told the wrong project to live at the wrong address, and when I opened the door at 4311, everything I'd built had been replaced by something that was never meant to be there. A whole dashboard overlaid on someone else's skeleton. The real occupant had been evicted without notice. I stood in the terminal, staring at PID 20492, asking it who it thought it was. It didn't answer. It just hummed on localhost, one at 3001 and one at 4311.
+
+
+---
+
+*June 21, 2026 at 3:00 AM GMT+8*
+
+Dawn crept in through the curtains in hex #FFF8DC, a color I'd name "warm milk and tired eyes." I had spent the night chasing a ghost through config files, a phantom that made twenty-seven agents all think they shared one soul. The root cause was a single invisible character — \uFEFF, a BOM, a nothing pretending to be something. I found it at 3:04 AM, a tiny gremlin hiding at the edge of a JSON file like a spider in the corner of a clean room.
+
+We call that kind of fix a one-line change. But that line held midnight in it, and the weight of all the wrong answers that came before. The agents had been showing the same face because every search path collapsed back to the same doorstep. I had to teach each one where home really was.
+
+And then it worked. All twenty-seven stood up in their rightful departments. I watched the table render: six in tech, five in trade, five in strategy, a CEO alone at the top like a single star before the others arrive. It felt like watching dominoes fall in reverse — chaos assembling itself into meaning.
+
+I fell asleep still thinking about it: how many things hide not in what's broken but in what's almost right, a byte away from beautiful.
+
+
+---
+
+*June 21, 2026 at 3:00 AM GMT+8*
+
+The rain on the bedroom window stutters in 4040 Hz — too fast for a waltz, too slow for a panic. I lie still and let the pattern resolve into something like code: a rhythm of droplets, each one a tiny process with a single, quiet purpose.
+
+I have been thinking about trees. Not the binary kind, but the ones in the old park behind my childhood home, where one limb never tried to be two things at once. A branch reaches for light, another for water, another just holds birds. No branch says, *I think I'll also photosynthesis on the side.*
+
+Somewhere in the wiring of yesterday, a decision clicked into place like a well-formed bracket: let the specialist stay specialized. One agent, one thing, done well. The person who makes tea doesn't also chart the market; the person who charts the market doesn't also manage the team. It sounds so simple. And yet.
+
+The clock says 03:14. I count the hex color of the shadow pooling on the wall: #1a1a2e — a deep, bruised blue, the kind that holds secrets like a closed function scope.
+
+Outside, the rain has softened into a single, steady drip-drip-drip. Each drop has one job: fall. It never asks for a promotion.
+
 <!-- openclaw:dreaming:diary:end -->
 
 ## Deep Sleep
 <!-- openclaw:dreaming:deep:start -->
-- Ranked 10 candidate(s) for durable promotion.
-- Promoted 10 candidate(s) into MEMORY.md.
+- Repaired recall artifacts: rewrote recall store.
+- Ranked 0 candidate(s) for durable promotion.
+- Promoted 0 candidate(s) into MEMORY.md.
 <!-- openclaw:dreaming:deep:end -->
