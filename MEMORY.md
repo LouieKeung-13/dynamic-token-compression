@@ -172,13 +172,17 @@
 - 褰撳墠鐘舵€侊細鍚姩姝ｅ父锛孒uggingFace 涓嬭浇澶辫触锛堝浗鍐呯綉缁滐級锛孴TS 鍥?GPT-SoVITS 鏈嶅姟鏈惎鍔ㄨ€屼笉鍙敤
 - 寰呯‘璁わ細CosyVoice provider 宸?git add 浣嗘湭娴嬭瘯
 
-## Promoted From Short-Term Memory (2026-06-20)
+## Promoted From Short-Term Memory (2026-06-22)
 
-<!-- openclaw-memory-promotion:memory:memory/2026-06-15.md:9:10 -->
-- Memory Dreaming锛?3:02锛? 閬楃暀闂鏇存柊锛歋akura TTS 閫夊瀷鏈喅鍔犲叆锛堜箣鍓嶆暎钀藉湪鍚勬枃浠朵腑锛岀幇鍦ㄩ泦涓褰曪級; 鍒犻櫎杩囨椂鍐呭锛歎K 瀹犵墿娼墝椤圭洰鏉垮潡锛堝凡琚礉灏忔槦鍙栦唬锛夈€侀噸澶嶇殑鏃堕棿绾挎钀?[score=0.834 recalls=0 avg=0.620 source=memory/2026-06-15.md:9-10]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-15.md:14:17 -->
-- 璺槗瀹夎 Taste Skill锛?6:20锛? 鍦烘櫙锛氬濮滄帹鑽?taste-skill锛坔ttps://github.com/Leonxlnx/taste-skill锛夛紝涓€涓粰 AI agent 鐢ㄧ殑鍓嶇璁捐鎻愬崌鎶€鑳藉寘; 鍐崇瓥锛氫紭鍏堢粰璺槗瑁咃紝鍥犱负璐濆皬鏄?DTC 鐙珛绔欓渶瑕佽惤鍦伴〉/鍝佺墝椤甸潰锛岄渶瑕佹憜鑴?AI 妯℃澘鎰? 鎿嶄綔锛歚npx skills add https://github.com/Leonxlnx/taste-skill --skill "design-taste-frontend" --global --yes` 鈫?瀹夎鍒?`C:\Users\73991\.agents\skills\design-taste-frontend\SKILL.md`; 璺槗閰嶇疆锛氬湪 `workspace/louie/SOUL.md` 鏈熬娣诲姞浜嗗墠绔璁＄珷鑺傦紝寮曠敤鍏ㄥ眬 SKILL.md锛屽垪鍑烘牳蹇冭璁″師鍒欙紙鎷掔粷 AI 濂楄矾閰嶈壊銆佸瓧浣撻€夋嫨銆佸己璋冭壊闄愬埗绛夛級 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-15.md:14-17]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-15.md:18:18 -->
-- 璺槗瀹夎 Taste Skill锛?6:20锛? 娉ㄦ剰锛氳矾鏄撶殑 SOUL.md 鍦?`workspace/louie/`锛孉GENTS.md 鍦?`workspace/.agents/agents/louie.md`锛屼袱鑰呭姛鑳戒笉鍚岋紝鍓嶈€呮槸浜烘牸鍚庤€呮槸鑱岃矗瀹氫箟 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-15.md:18-18]
-
-
+<!-- openclaw-memory-promotion:memory:memory/2026-06-17.md:11:11 -->
+- 19:57 - 输出纪律 SOP 升级: **规则内容：** [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-17.md:11-11]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-17.md:12:14 -->
+- 19:57 - 输出纪律 SOP 升级: 详细数据 → 写入 `reports/{project}/xxx.md`; 对话里 → 只放摘要 + 关键数字 + 文件路径; 需要看细节 → 姜姜说"看 xxx 报告"，再去读文件展开 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-17.md:12-14]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-17.md:16:16 -->
+- 19:57 - 输出纪律 SOP 升级: **目的：** 对话高效不刷屏，context 省下来给分析，文件完整随时可查。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-17.md:16-16]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-17.md:18:18 -->
+- 19:57 - 输出纪律 SOP 升级: **影响范围：** 商业分析流水线 + 经管科研定制数据流水线。其余 3 个 SOP（SOUL-memory-sync.md / YALIN_DISPATCH.md / YALIN_FLOW.md）不涉及此规范，无需修改。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-17.md:18-18]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-17.md:5:5 -->
+- 19:57 - 输出纪律 SOP 升级: **背景：** 商业分析流水线 SOP 里没有"对话只放摘要、详细数据写文件"的规则，导致长报告直接贴对话，context 消耗快。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-17.md:5-5]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-17.md:8:9 -->
+- 19:57 - 输出纪律 SOP 升级: 在 `sop/pipeline.md` 新增 **输出纪律** 小节（放在"交付结构"前面）; 在 `sop/pipeline_protocol.md` 新增 **输出纪律** 小节（科研流水线同样适用） [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-17.md:8-9]
