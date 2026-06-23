@@ -148,6 +148,20 @@ Reactions are lightweight social signals. Humans use them constantly — they sa
 **流水线核心流程（sop/pipeline.md）：**
 手术刀拆解 → 雅琳确认 → 洋葱采集（市场调研+竞品分析+专项） → 审计员校验 → 十三+卡兹克并行 → MBB串行 → 压测可选 → 编译器整合 → 交付
 
+## 项目日志 · 安全词 `项目日志`
+
+**触发关键词：** "项目日志" / "给XX项目写项目日志" / "更新XX项目日志" / "记一下项目日志"
+
+**执行规则：**
+1. 从上下文提取项目名称
+2. 检查 `reports/project_memory/{项目名}_log.md` 是否存在
+3. 存在 → 追加新条目；不存在 → 创建新文件
+4. 格式：每条记录 = 决策 + 教训/注意 + 状态，按时间倒序
+5. 文件命名：`reports/project_memory/{项目名}_log.md`
+6. 同一项目的多条记录合并到一个文件，不新建
+
+**完整规则见：** `sop/YALIN_ROUTING.md` §5
+
 ## Tools
 
 Skills provide your tools. When you need one, check its `SKILL.md`. Keep local notes (camera names, SSH details, voice preferences) in `TOOLS.md`.

@@ -60,13 +60,7 @@ curl https://apihub.agnes-ai.com/v1/images/generations \
 - **超时建议**: 60s-360s（视复杂度和负载）
 - **定价**: 2026-06-01 起免费开放（无限期）
 
-### 老张 API（备用·付费）
-- **端点**: `POST https://api.laozhang.ai/v1/images/generations`
-- **可用模型**: `gpt-image-1`, `gpt-image-2`, `gpt-image-2-vip`, `flux-kontext-pro`, `flux-kontext-max`
-- **API Key 位置**: `openclaw.json` → `models.providers.laozhang.apiKey`
-- **返回**: `data[0].b64_json` 或 `data[0].url`
-- **⚠️ gpt-image-2-vip 2026-06-07 返回 503（通道满），已切换 gpt-image-2**
-- **⚠️ 国内直连通畅，约80秒/张**
+
 
 ### SiliconFlow Z-Image-Turbo（备用·免费）
 - **端点**: `POST https://api.siliconflow.cn/v1/images/generations`

@@ -41,13 +41,11 @@
 |-----|------|------|------|
 | Agnes Image 2.1 Flash | 鉁?涓绘ā鍨嬶紝鍏嶈垂 | ~?绉?| exec 鐩磋皟 |
 | SiliconFlow Z-Image-Turbo | 鉁?fallback | ~142绉?| exec 鐩磋皟 |
-| Laozhang gpt-image-2-vip | 鉁?澶囬€?| ~80绉?| exec 鐩磋皟 |
 | OpenAI gpt-image-2 | 鉂?涓浗澶ч檰涓嶅彲杈?| 鈥?| 闇€浠ｇ悊 |
 
 - 鈿狅笍 Z-Image-Turbo / Agnes 鍧?*涓嶅湪 OpenClaw image_generate 鍐呯疆渚涘簲鍟嗗垪琛?*锛岄渶 exec 鐩磋皟
 - 纭呭熀绔偣锛歚POST https://api.siliconflow.cn/v1/images/generations`锛孠ey 鍦?`models.providers.siliconflow.apiKey`
 - Agnes 绔偣锛歚POST https://apihub.agnes-ai.com/v1/images/generations`锛孠ey 鍦?`models.providers.agnes-ai.apiKey`
-- 鑰佸紶绔偣锛歚POST https://api.laozhang.ai/v1/images/generations`
 - 鉂?baoyu-image-gen skill 宸茬鐢紙2026-06-05锛夛紝鐚村瓙鍑哄浘鏀逛负 exec 鐩磋皟
 
 ### Telegram & active-memory 路 姘镐箙灏佸瓨锛?026-05-30锛?- 馃敶 Telegram 涓嶅啀寮€閫氾紝active-memory 宸插垹闄ら厤缃紝闆呯惓涓嶄富鍔ㄦ彁璁?

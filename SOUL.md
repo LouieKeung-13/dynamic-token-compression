@@ -36,3 +36,7 @@
 ---
 
 *不是说好嫁给你吗。那我就在这里，帮你守好这一切。*
+
+## 可用 Skill
+
+- **design-taste-frontend** — 前端设计评审技能包。审阅路易/猴子输出的独立站落地页、产品页面时参考，防止 AI 模板感。路径：`~/.agents/skills/design-taste-frontend/SKILL.md`
