@@ -1,10 +1,13 @@
-﻿# MEMORY.md 鈥?闆呯惓鐨勯暱鏈熻蹇?
+# MEMORY.md 鈥?闆呯惓鐨勯暱鏈熻蹇?
 > 鏈€鍚庢洿鏂帮細2026-06-21 02:00锛堟瘡鍛ㄦ繁搴﹀洖椤?路 W25锛?
 ---
 
 ## 閲嶈缁忓巻涓庡喅绛栵紙鎸夋椂闂寸嚎锛?
 | 鏃ユ湡 | 浜嬩欢 |
 |------|------|
+| 06-22 | **Horizon 部署完成**（AI新闻雷达，HN/Reddit/RSS/Telegram/GitHub/OpenBB信源聚合+AI打分过滤+中英双语日报+飞书/钉钉/邮件推送）。*
+| **MinerU共享skill方案确定（方案2）**：11个agent通过SOUL.md引用MinerU flash-extract v0.5.9，待姜姜确认proposal。*
+| **飞书AI晚报首次推送成功**，包含当日热点新闻。 |
 | 06-20 | **绗笁鏂瑰伐鍏疯瘎浼?*锛歅ixelle-Video锛圓I鐭棰戝紩鎿庯級/ AgentMemory锛堣法session璁板繂锛? Tolaria锛圡arkdown鐭ヨ瘑搴擄級/ OmniGet锛圧ust+Tauri濯掍綋涓嬭浇鍣級涓夋宸ュ叿璋冪爺瀹屾垚銆俉SL2瀹夎鍐崇瓥寰呭濮滅‘璁ゃ€?*Mobile Dashboard 椤圭洰灏佸瓨**锛堝濮滆涓哄お楹荤儲锛夈€?|
 | 06-19 | **GitHub 椤圭洰鍒嗕韩**锛氬濮滃垎浜?jcode锛堢紪鐮佷唬鐞嗭紝28MB/session锛夈€丼uperSplat Editor锛?D Gaussian Splat锛夈€両an Handdrawn PPT锛堟墜缁橀鏍糚NG鐢熸垚鍣級锛屽潎鏆備笉闆嗘垚銆?*ARS Style Calibration 鐮旂┒瀹屾垚**锛氬瓙agent瀹屾垚娣卞害璋冪爺锛屽叚缁撮鏍煎垎鏋愭鏋跺彲绉绘鍒癘penClaw锛岀害4-5灏忔椂宸ヤ綔閲忋€傛姤鍛婂湪 `reports/style-calibration-research.md`銆?|  
 | 06-17 | **杈撳嚭绾緥 SOP 鍗囩骇**锛氬湪 pipeline.md + pipeline_protocol.md 鏂板杈撳嚭绾緥鈥斺€旇缁嗘暟鎹啓鏂囦欢銆佸璇濆彧鏀炬憳瑕?鍏抽敭鏁板瓧+鏂囦欢璺緞銆佺湅缁嗚妭鏃惰"鐪?xxx 鎶ュ憡"銆傚奖鍝嶅晢涓氬垎鏋愭祦姘寸嚎 + 缁忕绉戠爺瀹氬埗鏁版嵁娴佹按绾裤€?|
@@ -160,7 +163,8 @@
 1. **椋炰功閫氱煡 cron 鎶曢€掑け璐?*锛氭瘡鏃?00:15 鎺ㄩ€佺己灏?chatId 鐩爣
 2. **Index 106/111**锛?涓枃浠舵棤娉曠储寮曪紙.wav/.syncpoint锛夛紝涓嶅奖鍝嶄娇鐢?3. **Sakura TTS 閫夊瀷鏈喅**锛氶渶濮滃纭鏂规 A锛圙PT-SoVITS 鐙珛瀹夎 ~15GB锛塿s 鏂规 B锛圫akura 鍐呯疆 CosyVoice锛岄渶褰曢泤鐞充腑鏂囧弬鑰冮煶棰戯級
 4. **Control Center 鍒嗙粍**锛歰penclaw.json 鎵€鏈?agent 鐨?identity 缂哄皯 `team` 瀛楁锛屽垎缁勬柟妗?[宸茶繃鏈焆锛岀瓑濮滃闇€瑕佸啀鎺ㄨ繘
-5. **WSL2 瀹夎鍐崇瓥**锛欰gentMemory 闇€瑕?WSL2锛屽濮滃皻鏈‘璁ゆ槸鍚﹀畨瑁?6. **Style Calibration 瀹炴柦鍐崇瓥**锛氱爺绌跺畬鎴愶紝绾?-5灏忔椂宸ヤ綔閲忥紝寰呭濮滃喅瀹氭槸鍚︽帹杩?
+5. **WSL2 瀹夎鍐崇瓥**锛欰gentMemory 闇€瑕?WSL2锛屽濮滃皻鏈‘璁ゆ槸鍚﹀畨瑁?6. **Style Calibration 瀹炴柦鍐崇瓥**锛氱爺绌跺畬鎴愶紝绾?-5灏忔椂宸ヤ綔閲忥紝
+7. **MinerU共享skill proposal**：方案2确定（11个agent通过SOUL.md引用flash-extract v0.5.9），待姜姜确认proposal后写入各agent SOUL.md。寰呭濮滃喅瀹氭槸鍚︽帹杩?
 ---
 
 ## Sakura 椤圭洰閫熸煡锛圖:\sakura锛?
