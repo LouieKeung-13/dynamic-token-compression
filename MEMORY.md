@@ -174,17 +174,9 @@
 - 褰撳墠鐘舵€侊細鍚姩姝ｅ父锛孒uggingFace 涓嬭浇澶辫触锛堝浗鍐呯綉缁滐級锛孴TS 鍥?GPT-SoVITS 鏈嶅姟鏈惎鍔ㄨ€屼笉鍙敤
 - 寰呯‘璁わ細CosyVoice provider 宸?git add 浣嗘湭娴嬭瘯
 
-## Promoted From Short-Term Memory (2026-06-22)
+## Promoted From Short-Term Memory (2026-06-25)
 
-<!-- openclaw-memory-promotion:memory:memory/2026-06-17.md:11:11 -->
-- 19:57 - 输出纪律 SOP 升级: **规则内容：** [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-17.md:11-11]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-17.md:12:14 -->
-- 19:57 - 输出纪律 SOP 升级: 详细数据 → 写入 `reports/{project}/xxx.md`; 对话里 → 只放摘要 + 关键数字 + 文件路径; 需要看细节 → 姜姜说"看 xxx 报告"，再去读文件展开 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-17.md:12-14]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-17.md:16:16 -->
-- 19:57 - 输出纪律 SOP 升级: **目的：** 对话高效不刷屏，context 省下来给分析，文件完整随时可查。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-17.md:16-16]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-17.md:18:18 -->
-- 19:57 - 输出纪律 SOP 升级: **影响范围：** 商业分析流水线 + 经管科研定制数据流水线。其余 3 个 SOP（SOUL-memory-sync.md / YALIN_DISPATCH.md / YALIN_FLOW.md）不涉及此规范，无需修改。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-17.md:18-18]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-17.md:5:5 -->
-- 19:57 - 输出纪律 SOP 升级: **背景：** 商业分析流水线 SOP 里没有"对话只放摘要、详细数据写文件"的规则，导致长报告直接贴对话，context 消耗快。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-17.md:5-5]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-17.md:8:9 -->
-- 19:57 - 输出纪律 SOP 升级: 在 `sop/pipeline.md` 新增 **输出纪律** 小节（放在"交付结构"前面）; 在 `sop/pipeline_protocol.md` 新增 **输出纪律** 小节（科研流水线同样适用） [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-17.md:8-9]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-20.md:10:13 -->
+- Memory Dreaming（07:25）: 例行 review 06-17 至 06-20 记忆文件; 结论：MEMORY.md 已在 06-19 11:57 充分更新，无需额外修改; 06-20 尚无新活动记录（早晨时段）; 时间线、架构、项目信息均完整准确 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-20.md:10-13]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-20.md:3:4 -->
+- 2026-06-20 记忆日志: > 时间：2026-06-20 早晨 > 事件：Memory Dreaming 例行更新 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-20.md:3-4]
