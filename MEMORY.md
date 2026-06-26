@@ -1,10 +1,12 @@
-# MEMORY.md 鈥?闆呯惓鐨勯暱鏈熻蹇?
-> 鏈€鍚庢洿鏂帮細2026-06-21 02:00锛堟瘡鍛ㄦ繁搴﹀洖椤?路 W25锛?
+﻿# MEMORY.md 鈥?闆呯惓鐨勯暱鏈熻蹇?
+> 最后更新：2026-06-27 03:00（Memory Dreaming · W26）
 ---
 
 ## 閲嶈缁忓巻涓庡喅绛栵紙鎸夋椂闂寸嚎锛?
 | 鏃ユ湡 | 浜嬩欢 |
 |------|------|
+| 06-26 | **AIHOT 早报 cron 失败修复**：max_tokens 超限（65536），手动补发。需调整 cron token 预算。
+| **web-access 开源 Skill 框架分析**：对比 GitHub eze-is/web-access 与 OpenClaw，借鉴点：Skill 哲学设计、站点经验积累（适合流水线）、决策透明度（关键卡点加决策理由）。姜姜决定保存后续聊。
 | 06-22 | **Horizon 部署完成**（AI新闻雷达，HN/Reddit/RSS/Telegram/GitHub/OpenBB信源聚合+AI打分过滤+中英双语日报+飞书/钉钉/邮件推送）。*
 | **MinerU共享skill方案确定（方案2）**：11个agent通过SOUL.md引用MinerU flash-extract v0.5.9，待姜姜确认proposal。*
 | **飞书AI晚报首次推送成功**，包含当日热点新闻。 |
@@ -124,6 +126,7 @@
 ### 鏁村悎鎶ュ憡瑙勮寖
 - **URL绱㈠紩蹇呴』鏀炬湯灏?*锛氭暣鍚堟姤鍛婃湯灏惧繀椤诲寘鍚墍鏈夌珵鍝丄SIN URL绱㈠紩锛堝垎Batch锛屽彲鐐瑰嚮锛夛紝濮滃纭锛?026.06.09锛?- **绮剧畝杈撳叆鍘熷垯**锛氬垎鏋愬瀷agent锛圡ckinsey/BCG/Bain/Accenture锛夌敤绮剧畝鎽樿杈撳叆锛屼笉瑕佸瀹屾暣澶ф枃浠讹紙鍚﹀垯538k token璇诲畬鍗℃锛?- **cwd閿佹workspace鏍圭洰褰?*锛歴pawn瀛恆gent蹇呴』璁?`cwd: "C:\\Users\\73991\\.openclaw\\workspace"`锛屽惁鍒欐枃浠跺啓鍒癮gent瀛愮洰褰?
 ### 鍟嗕笟鍒嗘瀽娴佹按绾跨粡楠?- **ASIN閲囬泦閾佸緥**锛欰I涓嶈兘鍑蹇嗗垪ASIN锛堢紪閫犵巼40-50%锛夛紝蹇呴』 web_search鈫掓彁鍙栤啋web_fetch閫愭潯楠岃瘉鈫掑彧鍐欏叆楠岃瘉閫氳繃鐨?- **Auditor鏄撳嚭鏃ф姤鍛?*锛氬璁″憳鍙兘璇荤紦瀛?鏃ф枃浠朵骇鍑洪噸澶嶆姤鍛婏紝闇€寮哄埗璇绘寚瀹氭枃浠?鍒犳棫鎶ュ憡娈嬬暀
+- **决策透明度（2026-06-26）**：姜姜决定只在关键卡点加决策理由（手术刀拆目标、Peeler 采集、Auditor 审计），MBB 层本身在做根因分析，不再叠加。
 - **Peeler鍒嗘壒浼樹簬鍏ㄩ噺**锛?鎵规脳3鍝佺被姣斾竴娆℃€?5鍝佺被璐ㄩ噺楂橈紙姣忔壒15 ASIN锛岄獙璇佺巼74.3%鈫?00%閫氳繃锛?
 ---
 
@@ -174,9 +177,13 @@
 - 褰撳墠鐘舵€侊細鍚姩姝ｅ父锛孒uggingFace 涓嬭浇澶辫触锛堝浗鍐呯綉缁滐級锛孴TS 鍥?GPT-SoVITS 鏈嶅姟鏈惎鍔ㄨ€屼笉鍙敤
 - 寰呯‘璁わ細CosyVoice provider 宸?git add 浣嗘湭娴嬭瘯
 
-## Promoted From Short-Term Memory (2026-06-25)
+## Promoted From Short-Term Memory (2026-06-27)
 
-<!-- openclaw-memory-promotion:memory:memory/2026-06-20.md:10:13 -->
-- Memory Dreaming（07:25）: 例行 review 06-17 至 06-20 记忆文件; 结论：MEMORY.md 已在 06-19 11:57 充分更新，无需额外修改; 06-20 尚无新活动记录（早晨时段）; 时间线、架构、项目信息均完整准确 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-20.md:10-13]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-20.md:3:4 -->
-- 2026-06-20 记忆日志: > 时间：2026-06-20 早晨 > 事件：Memory Dreaming 例行更新 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-20.md:3-4]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-23.md:10:13 -->
+- Memory Dreaming（03:47 第二轮 review）: 06-23 凌晨无新交互活动; 06-22 所有重大事项已在 MEMORY.md 中充分体现; MEMORY.md 无需更新; ⚠️ GBrain embedding 不可用（memory_search 超时），需关注 [score=0.839 recalls=0 avg=0.620 source=memory/2026-06-23.md:10-13]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-23.md:3:4 -->
+- 2026-06-23 记忆日志: > 时间：2026-06-23 凌晨 03:05 > 事件：Memory Dreaming 例行更新（06-22 活动充分记录） [score=0.839 recalls=0 avg=0.620 source=memory/2026-06-23.md:3-4]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-22.md:10:13 -->
+- 第三方工具评估（06-22 凌晨~白天）: **Horizon（AI 新闻雷达）**：姜姜分享，评估后自己部署完成。支持 HN/Reddit/RSS/Telegram/GitHub/OpenBB 信源聚合 + AI 打分过滤 + 中英双语日报 + 飞书/钉钉/邮件推送。硅基 DeepSeek 免费跑打分。; **BentoPDF**：浏览器端全功能 PDF 工具箱（50+ 工具），纯客户端处理隐私友好，支持自托管。暂未集成决策。; **Next AI Draw.io**：AI 生成/编辑流程图工具，自然语言描述即可生成 draw.io 图表，支持云架构模板。暂未集成决策。; **ViMax**（06-21）：港大端到端 AI 视频创作框架，多 agent 协作（导演+编剧+制片人+视频生成器）。暂未集成决策。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-22.md:10-13]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-22.md:3:4 -->
+- 2026-06-22 记忆日志: > 时间：2026-06-22 凌晨~下午 > 事件：多项第三方工具评估 + MinerU 能力分配方案 + 飞书晚报推送 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-22.md:3-4]
