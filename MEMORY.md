@@ -177,19 +177,11 @@
 - 褰撳墠鐘舵€侊細鍚姩姝ｅ父锛孒uggingFace 涓嬭浇澶辫触锛堝浗鍐呯綉缁滐級锛孴TS 鍥?GPT-SoVITS 鏈嶅姟鏈惎鍔ㄨ€屼笉鍙敤
 - 寰呯‘璁わ細CosyVoice provider 宸?git add 浣嗘湭娴嬭瘯
 
-## Promoted From Short-Term Memory (2026-06-28)
+## Promoted From Short-Term Memory (2026-06-29)
 
-<!-- openclaw-memory-promotion:memory:memory/2026-06-23.md:19:21 -->
-- 遗留问题: | 问题 | 状态 | |------|------| | GBrain embedding 超时 | ⚠️ 待修复 | [score=0.836 recalls=0 avg=0.620 source=memory/2026-06-23.md:19-21]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-22.md:14:17 -->
-- 第三方工具评估（06-22 凌晨~白天）: **AgentMemory**（06-21）：跨 session 持久化记忆系统，自动捕获 agent 交互历史。与 GBrain 区别：自动捕获 vs 手动写入。暂未集成决策。; **Tolaria**（06-21）：Git-first Markdown 知识库。暂未集成决策。; **Agent Reach**（06-21）：CLI 工具，免费读取各大平台公开内容（全网语义搜索 Exa、YouTube 字幕、B站搜索等）。姜姜决定先安装零配置部分。; **Anthropic knowledge-work-plugins**（06-21）：enterprise-search/productivity/data 三个插件调研。优先级：productivity(task-management) > enterprise-search(search-strategy) > data。暂未决定实施。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-22.md:14-17]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-22.md:21:22 -->
-- 飞书 AI 晚报（06-22 00:12）: 首次成功推送 AI 晚报到飞书，包含当日热点新闻（NSA 安全危机、AlphaFold 负责人跳槽、Figure 机器人数首超人类、微软成最大 AI 中间商等）。; 后续 cron 定时推送待确认是否保留。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-22.md:21-22]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-22.md:26:26 -->
-- MinerU 能力分配方案（06-22 下午）: 姜姜想让多个 agent 具备 MinerU（flash-extract v0.5.9）文档解析能力。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-22.md:26-26]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-22.md:28:31 -->
-- MinerU 能力分配方案（06-22 下午）: 🟢 强烈推荐：Peeler、Auditor、lit_eng、academic_compliance、research_intake; 🟡 建议配备：Compiler、Accenture、Jupyter; 电商运营线（Data Analyst/Risk Officer/Inventory Manager/PPC Specialist）暂不需要; 方案确定：**方案 2** — 建一个共享 `mineru` skill，11 个 agent 通过 SOUL.md 引用。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-22.md:28-31]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-22.md:32:32 -->
-- MinerU 能力分配方案（06-22 下午）: 雅琳已创建 skill proposal，待姜姜确认后写入 11 个 agent 的 SOUL.md。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-22.md:32-32]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-22.md:36:36 -->
-- 飞书会话卡顿修复（06-22 凌晨）: 飞书 Horizon 配置会话卡死（进程死循环等待）。雅琳中断并修复。 [score=0.812 recalls=0 avg=0.620 source=memory/2026-06-22.md:36-36]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:11:13 -->
+- 08:39 - web-access 项目初探: 姜姜发了 https://github.com/yikart/AiToEarn 让我看看; 后来澄清是 https://github.com/eze-is/web-access（同名仓库）; 我做了初步分析：Skill 哲学设计、站点经验积累、find-url 三个维度 [score=0.806 recalls=0 avg=0.620 source=memory/2026-06-26.md:11-13]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:16:17 -->
+- 08:40 - web-access 深度分析: 姜姜确认要看 https://github.com/eze-is/web-access; 抓取了完整 SKILL.md 和项目介绍 [score=0.806 recalls=0 avg=0.620 source=memory/2026-06-26.md:16-17]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:6:8 -->
+- 08:37 - AIHOT 早报补发: 姜姜问早报，发现 cron 早报任务因 max_tokens 超限（65536）失败; 手动抓取 https://aihot.virxact.com/api/public/daily 数据补发; 问题：需要调整 cron 任务的 token 预算 [score=0.806 recalls=0 avg=0.620 source=memory/2026-06-26.md:6-8]
