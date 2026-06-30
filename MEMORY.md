@@ -1,10 +1,11 @@
 ﻿# MEMORY.md 鈥?闆呯惓鐨勯暱鏈熻蹇?
-> 最后更新：2026-06-27 03:00（Memory Dreaming · W26）
+> 最后更新：2026-06-30 06:54（Memory Dreaming · W26）
 ---
 
 ## 閲嶈缁忓巻涓庡喅绛栵紙鎸夋椂闂寸嚎锛?
 | 鏃ユ湡 | 浜嬩欢 |
 |------|------|
+| 06-29 | **数据置信度标签系统 v2.0 上线**：三级置信度（HIGH/MEDIUM/LOW），解决 Peeler 幻指风险。Peeler 采集标注、Auditor 二次验证、Compiler 附置信度摘要。pipeline.md v8.3→v8.4。关键洞察：幻指是 LLM 固有特性，最有效方案是让模型做逻辑推理、数据收集走结构化流程。 |
 | 06-26 | **AIHOT 早报 cron 失败修复**：max_tokens 超限（65536），手动补发。需调整 cron token 预算。
 | **web-access 开源 Skill 框架分析**：对比 GitHub eze-is/web-access 与 OpenClaw，借鉴点：Skill 哲学设计、站点经验积累（适合流水线）、决策透明度（关键卡点加决策理由）。姜姜决定保存后续聊。
 | 06-22 | **Horizon 部署完成**（AI新闻雷达，HN/Reddit/RSS/Telegram/GitHub/OpenBB信源聚合+AI打分过滤+中英双语日报+飞书/钉钉/邮件推送）。*
@@ -177,11 +178,17 @@
 - 褰撳墠鐘舵€侊細鍚姩姝ｅ父锛孒uggingFace 涓嬭浇澶辫触锛堝浗鍐呯綉缁滐級锛孴TS 鍥?GPT-SoVITS 鏈嶅姟鏈惎鍔ㄨ€屼笉鍙敤
 - 寰呯‘璁わ細CosyVoice provider 宸?git add 浣嗘湭娴嬭瘯
 
-## Promoted From Short-Term Memory (2026-06-29)
+## Promoted From Short-Term Memory (2026-06-30)
 
-<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:11:13 -->
-- 08:39 - web-access 项目初探: 姜姜发了 https://github.com/yikart/AiToEarn 让我看看; 后来澄清是 https://github.com/eze-is/web-access（同名仓库）; 我做了初步分析：Skill 哲学设计、站点经验积累、find-url 三个维度 [score=0.806 recalls=0 avg=0.620 source=memory/2026-06-26.md:11-13]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:16:17 -->
-- 08:40 - web-access 深度分析: 姜姜确认要看 https://github.com/eze-is/web-access; 抓取了完整 SKILL.md 和项目介绍 [score=0.806 recalls=0 avg=0.620 source=memory/2026-06-26.md:16-17]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:6:8 -->
-- 08:37 - AIHOT 早报补发: 姜姜问早报，发现 cron 早报任务因 max_tokens 超限（65536）失败; 手动抓取 https://aihot.virxact.com/api/public/daily 数据补发; 问题：需要调整 cron 任务的 token 预算 [score=0.806 recalls=0 avg=0.620 source=memory/2026-06-26.md:6-8]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:19:21 -->
+- 08:40 - web-access 深度分析: Skill 哲学式设计 ✅ 推荐学习; 站点经验积累 ✅ 特别适合商业分析流水线; find-url ⚠️ 有限适用 [score=0.820 recalls=0 avg=0.620 source=memory/2026-06-26.md:19-21]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:24:27 -->
+- 13:51 - spawn 子 agent 深度分析: 姜姜要求 spawn 子 agent 做更深入分析; 任务：对比 web-access 与 OpenClaw 体系，评估可借鉴点和冲突点; 7 个分析维度：哲学设计、站点经验、三层通道调度、并行分治、find-url、风险、行动建议; 输出文件：reports/web-access-analysis.md [score=0.820 recalls=0 avg=0.620 source=memory/2026-06-26.md:24-27]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:32:34 -->
+- 13:51 - 幻指对决策原则的影响: 姜姜追问：模型的幻指会不会影响决策原则层？; 分析结论：会影响，特别是经验积累和并行分治的判断; 建议：关键决策点让模型说明"为什么选这个工具" [score=0.820 recalls=0 avg=0.620 source=memory/2026-06-26.md:32-34]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:37:40 -->
+- 14:18 - 决策透明度方案的优劣势: 姜姜问加上"决策理由"的优劣势; 优势：减少盲错、便于 debug、倒逼模型认真; 劣势：Token 增加、延迟增加、可能事后合理化、prompt 复杂度增加; 姜姜的方案：**只在关键卡点加**（手术刀拆目标、Peeler 采集、Auditor 审计） [score=0.820 recalls=0 avg=0.620 source=memory/2026-06-26.md:37-40]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:41:41 -->
+- 14:18 - 决策透明度方案的优劣势: MBB 层本身在做根因分析，再加意义不大 [score=0.820 recalls=0 avg=0.620 source=memory/2026-06-26.md:41-41]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:44:45 -->
+- 14:20 - 项目保存: 姜姜说先把 web-access 项目保存，后续再聊; 深度分析子 agent 正在运行中 [score=0.820 recalls=0 avg=0.620 source=memory/2026-06-26.md:44-45]
