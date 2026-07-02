@@ -178,17 +178,11 @@
 - 褰撳墠鐘舵€侊細鍚姩姝ｅ父锛孒uggingFace 涓嬭浇澶辫触锛堝浗鍐呯綉缁滐級锛孴TS 鍥?GPT-SoVITS 鏈嶅姟鏈惎鍔ㄨ€屼笉鍙敤
 - 寰呯‘璁わ細CosyVoice provider 宸?git add 浣嗘湭娴嬭瘯
 
-## Promoted From Short-Term Memory (2026-06-30)
+## Promoted From Short-Term Memory (2026-07-02)
 
-<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:19:21 -->
-- 08:40 - web-access 深度分析: Skill 哲学式设计 ✅ 推荐学习; 站点经验积累 ✅ 特别适合商业分析流水线; find-url ⚠️ 有限适用 [score=0.820 recalls=0 avg=0.620 source=memory/2026-06-26.md:19-21]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:24:27 -->
-- 13:51 - spawn 子 agent 深度分析: 姜姜要求 spawn 子 agent 做更深入分析; 任务：对比 web-access 与 OpenClaw 体系，评估可借鉴点和冲突点; 7 个分析维度：哲学设计、站点经验、三层通道调度、并行分治、find-url、风险、行动建议; 输出文件：reports/web-access-analysis.md [score=0.820 recalls=0 avg=0.620 source=memory/2026-06-26.md:24-27]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:32:34 -->
-- 13:51 - 幻指对决策原则的影响: 姜姜追问：模型的幻指会不会影响决策原则层？; 分析结论：会影响，特别是经验积累和并行分治的判断; 建议：关键决策点让模型说明"为什么选这个工具" [score=0.820 recalls=0 avg=0.620 source=memory/2026-06-26.md:32-34]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:37:40 -->
-- 14:18 - 决策透明度方案的优劣势: 姜姜问加上"决策理由"的优劣势; 优势：减少盲错、便于 debug、倒逼模型认真; 劣势：Token 增加、延迟增加、可能事后合理化、prompt 复杂度增加; 姜姜的方案：**只在关键卡点加**（手术刀拆目标、Peeler 采集、Auditor 审计） [score=0.820 recalls=0 avg=0.620 source=memory/2026-06-26.md:37-40]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:41:41 -->
-- 14:18 - 决策透明度方案的优劣势: MBB 层本身在做根因分析，再加意义不大 [score=0.820 recalls=0 avg=0.620 source=memory/2026-06-26.md:41-41]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-26.md:44:45 -->
-- 14:20 - 项目保存: 姜姜说先把 web-access 项目保存，后续再聊; 深度分析子 agent 正在运行中 [score=0.820 recalls=0 avg=0.620 source=memory/2026-06-26.md:44-45]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-29.md:11:13 -->
+- 三级置信度标准: **🟢 HIGH**：直接抓取原始页面（web_fetch 成功 + URL 可溯源 + 24h 内采集）; **🟡 MEDIUM**：间接来源（搜索引擎摘要/第三方工具/二手引用 + 有 URL 但无法直接验证）; **🔴 LOW**：模型推断/估算（无直接数据支撑 + 基于推理/估算/历史数据） [score=0.806 recalls=0 avg=0.620 source=memory/2026-06-29.md:11-13]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-29.md:28:30 -->
+- 后续优化建议: 关键数据双人交叉验证（两个独立采集任务对比）; 置信度 > 20% LOW 时自动触发人工确认; 长期：建立"站点经验积累"知识库（web-access 思路） [score=0.806 recalls=0 avg=0.620 source=memory/2026-06-29.md:28-30]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-29.md:6:8 -->
+- 背景: 姜姜关注 agent 幻指风险，特别是 Peeler 采集层的数据准确性问题。 核心洞察：幻指是 LLM 固有特性——它倾向于"看起来合理"而非"完全准确"。 最有效方案：让模型做逻辑推理，把数据收集交给结构化流程（搜索→验证→写入）。 [score=0.806 recalls=0 avg=0.620 source=memory/2026-06-29.md:6-8]
