@@ -178,11 +178,11 @@
 - 褰撳墠鐘舵€侊細鍚姩姝ｅ父锛孒uggingFace 涓嬭浇澶辫触锛堝浗鍐呯綉缁滐級锛孴TS 鍥?GPT-SoVITS 鏈嶅姟鏈惎鍔ㄨ€屼笉鍙敤
 - 寰呯‘璁わ細CosyVoice provider 宸?git add 浣嗘湭娴嬭瘯
 
-## Promoted From Short-Term Memory (2026-07-02)
+## Promoted From Short-Term Memory (2026-07-03)
 
-<!-- openclaw-memory-promotion:memory:memory/2026-06-29.md:11:13 -->
-- 三级置信度标准: **🟢 HIGH**：直接抓取原始页面（web_fetch 成功 + URL 可溯源 + 24h 内采集）; **🟡 MEDIUM**：间接来源（搜索引擎摘要/第三方工具/二手引用 + 有 URL 但无法直接验证）; **🔴 LOW**：模型推断/估算（无直接数据支撑 + 基于推理/估算/历史数据） [score=0.806 recalls=0 avg=0.620 source=memory/2026-06-29.md:11-13]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-29.md:28:30 -->
-- 后续优化建议: 关键数据双人交叉验证（两个独立采集任务对比）; 置信度 > 20% LOW 时自动触发人工确认; 长期：建立"站点经验积累"知识库（web-access 思路） [score=0.806 recalls=0 avg=0.620 source=memory/2026-06-29.md:28-30]
-<!-- openclaw-memory-promotion:memory:memory/2026-06-29.md:6:8 -->
-- 背景: 姜姜关注 agent 幻指风险，特别是 Peeler 采集层的数据准确性问题。 核心洞察：幻指是 LLM 固有特性——它倾向于"看起来合理"而非"完全准确"。 最有效方案：让模型做逻辑推理，把数据收集交给结构化流程（搜索→验证→写入）。 [score=0.806 recalls=0 avg=0.620 source=memory/2026-06-29.md:6-8]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-29.md:17:19 -->
+- 实施范围: **Peeler（洋葱）** — 采集时标注置信度; **Auditor（审计员）** — 对置信度二次验证; **Compiler（整合专家）** — 整合报告附"数据置信度摘要" [score=0.863 recalls=0 avg=0.620 source=memory/2026-06-29.md:17-19]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-29.md:22:25 -->
+- Pipeline 改动: `sop/pipeline.md` v8.3.1 → v8.4; 引用格式新增 `confidence: HIGH/MEDIUM/LOW`; 红线新增：缺少 confidence 标签 = 不合格; 交付结构新增 `appendix_f_data_confidence_summary.md` [score=0.863 recalls=0 avg=0.620 source=memory/2026-06-29.md:22-25]
+<!-- openclaw-memory-promotion:memory:memory/2026-06-29.md:16:16 -->
+- 实施范围: 三个 agent 受影响： [score=0.833 recalls=0 avg=0.620 source=memory/2026-06-29.md:16-16]
