@@ -1,10 +1,11 @@
 ﻿# MEMORY.md 鈥?闆呯惓鐨勯暱鏈熻蹇?
-> 最后更新：2026-06-30 06:54（Memory Dreaming · W26）
+> 最后更新：2026-07-05 02:01（Weekly Review · W27）
 ---
 
 ## 閲嶈缁忓巻涓庡喅绛栵紙鎸夋椂闂寸嚎锛?
 | 鏃ユ湡 | 浜嬩欢 |
 |------|------|
+| 07-04 | **Web Search 配置修复**：Tavily API key 失效，更新为新 dev key + 显式设置 provider。备用方案 Parallel Free 待用。AIHOT 周报 cron timeout 改为不限时。 |
 | 06-29 | **数据置信度标签系统 v2.0 上线**：三级置信度（HIGH/MEDIUM/LOW），解决 Peeler 幻指风险。Peeler 采集标注、Auditor 二次验证、Compiler 附置信度摘要。pipeline.md v8.3→v8.4。关键洞察：幻指是 LLM 固有特性，最有效方案是让模型做逻辑推理、数据收集走结构化流程。 |
 | 06-26 | **AIHOT 早报 cron 失败修复**：max_tokens 超限（65536），手动补发。需调整 cron token 预算。
 | **web-access 开源 Skill 框架分析**：对比 GitHub eze-is/web-access 与 OpenClaw，借鉴点：Skill 哲学设计、站点经验积累（适合流水线）、决策透明度（关键卡点加决策理由）。姜姜决定保存后续聊。
@@ -167,8 +168,8 @@
 1. **椋炰功閫氱煡 cron 鎶曢€掑け璐?*锛氭瘡鏃?00:15 鎺ㄩ€佺己灏?chatId 鐩爣
 2. **Index 106/111**锛?涓枃浠舵棤娉曠储寮曪紙.wav/.syncpoint锛夛紝涓嶅奖鍝嶄娇鐢?3. **Sakura TTS 閫夊瀷鏈喅**锛氶渶濮滃纭鏂规 A锛圙PT-SoVITS 鐙珛瀹夎 ~15GB锛塿s 鏂规 B锛圫akura 鍐呯疆 CosyVoice锛岄渶褰曢泤鐞充腑鏂囧弬鑰冮煶棰戯級
 4. **Control Center 鍒嗙粍**锛歰penclaw.json 鎵€鏈?agent 鐨?identity 缂哄皯 `team` 瀛楁锛屽垎缁勬柟妗?[宸茶繃鏈焆锛岀瓑濮滃闇€瑕佸啀鎺ㄨ繘
-5. **WSL2 瀹夎鍐崇瓥**锛欰gentMemory 闇€瑕?WSL2锛屽濮滃皻鏈‘璁ゆ槸鍚﹀畨瑁?6. **Style Calibration 瀹炴柦鍐崇瓥**锛氱爺绌跺畬鎴愶紝绾?-5灏忔椂宸ヤ綔閲忥紝
-7. **MinerU共享skill proposal**：方案2确定（11个agent通过SOUL.md引用flash-extract v0.5.9），待姜姜确认proposal后写入各agent SOUL.md。寰呭濮滃喅瀹氭槸鍚︽帹杩?
+5. **WSL2 安装决策**：AgentMemory 需要 WSL2，姜姜尚未确认是否安装 **[已过期]** 6. **Style Calibration 实施决策**：研究完成，约 4-5 小时工作量，**[已过期]** 
+7. **MinerU共享skill proposal**：方案2确定（11个agent通过SOUL.md引用flash-extract v0.5.9），待姜姜确认proposal后写入各agent SOUL.md。 **[已过期]** 超过3周未推进，姜姜若有兴趣再重启寰呭濮滃喅瀹氭槸鍚︽帹杩?
 ---
 
 ## Sakura 椤圭洰閫熸煡锛圖:\sakura锛?
