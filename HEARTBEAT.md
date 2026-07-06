@@ -2,7 +2,11 @@
 - 💾 对话自动落盘 → 2h 未存就自动抓 sessions_history → memory/YYYY-MM-DD/
 - GBrain 升级了? → 比对 patches/.gbrain-version，版本变了自动跑 `bun run patches/apply.ts`
 - GB 凌晨2点跑了? 没跑 → 手动补: workdir C:\Users\73991\gbrain, C:\Users\73991\.bun\bin\bun.exe run src/cli.ts sync --source memory --skip-failed, then embed --stale
-- MD 凌晨3点跑了? 没跑 → 手动补: 读 memory/*.md → 提炼 → 更新 MEMORY.md
+- MD 凌晨3点跑了? 没跑 → 运行 `scripts/heartbeat_monitor.ps1`：
+  - 输出包含 [Action Required] → 抛出标记，YaLin 在下次对话中主动请示姜姜
+  - 输出 OK → 跳过，不抛标记
+  - 姜姜确认后 → YaLin 执行记忆提炼并更新 MEMORY.md
+- ARCHIVE 季度检查 → 检查 `ARCHIVE_2026_Q3.md` 是否超 50KB，超限则新建 Q4
 - Cron 调度器 wake → 发 cron wake now 确保定时任务触发
 - Tavily API 可用? → 搜一下测试
 - 🔄 飞书插件版本同步 → npm ls @openclaw/feishu -g 和 openclaw --version 比对，不一致就 npm update -g @openclaw/feishu
