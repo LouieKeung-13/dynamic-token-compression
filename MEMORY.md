@@ -1,5 +1,5 @@
 # MEMORY.md - 雅琳的长期记忆
-> 最后更新：2026-07-06 21:59（每周深度回顾 · W27）
+> 最后更新：2026-07-07 14:15（记忆提炼 · NanmiCoder 调研 + Preload & Cache README 更新 + Cron 修复）
 ---
 
 ## 姜姜的偏好与约定
@@ -53,15 +53,42 @@
 - 后续关注：药物依从性、夜间/凌晨薄弱时段、5 月 30 号（前任生日）可能触发波动
 - 核心信条：责备这个词，不在我的词典里。
 
+## 近期技术项目
+
+### Preload & Cache — 静态长文本注入方案（2026-07-07 启动）
+- 仓库：`preload-and-cache`，路径 `reports/preload-and-cache/`
+- GitHub：https://github.com/LouieKeung-13/preload-and-cache.git
+- 一句话：让 AI 助手消化长文本后反复问答无需重读
+- 双路线确认：静态注入缓存 + 实时搜索压缩（Tavily+实时摘要），互补不冲突
+- 缓存 AB Test 结果（07-06）：DeepSeek V4 Flash 97% vs Agnes 2.0 Flash 89%
+- **07-07 更新：** README 新增"Prerequisites and Baseline Considerations"章节，补充原生态基准命中率（20-30%）与前置条件说明，已推送到 GitHub
+- **07-07 更新：** 路径修正为 `reports/preload-and-cache/`，清理临时副本 `preload-and-cache-temp`
+
 ## 遗留问题（活跃）
 
-1. 飞书通知 cron 投递失败：每日 00:15 推送缺少 chatId 目标
-2. Sakura TTS 选型未决：需姜姜确认方案 A（GPT-SoVITS 独立安装 ~15GB）vs 方案 B（Sakura 内置 CosyVoice，需录雅琳中文参考音频）
-3. ARCHIVE 季度滚动检查：每季度末检查 `ARCHIVE_2026_Q3.md` 是否超 50KB，超限则新建下一季度归档
+1. Sakura TTS 选型未决：需姜姜确认方案 A（GPT-SoVITS 独立安装 ~15GB）vs 方案 B（Sakura 内置 CosyVoice，需录雅琳中文参考音频）
+2. ARCHIVE 季度滚动检查：每季度末检查 `ARCHIVE_2026_Q3.md` 是否超 50KB，超限则新建下一季度归档
+
+## 待决策事项
+
+1. **NanmiCoder（阿江）调研 P0 执行：**
+   - ✅ P0-1 Skills 三层加载优化 — 卡兹克已出 38 个 skill 的 When to Use 摘要，待姜姜确认后执行
+   - ✅ P0-2 NewsCrawler MCP 集成 — Fixer 已出完整部署方案，待姜姜确认 uv 运行还是装 Docker
+   - ❌ P0-3 MediaCrawler Pro 订阅 — 不建议（授权禁止商用，ROI 低）
+   - 调研报告：`reports/NanmiCoder-调研.md`
+   - P0 执行方案：`reports/P0-1-skills-execution-plan.md` + `reports/P0-2-newscrawler-execution-plan.md`
+
+2. **Horizon 中文信源集成：** 需确认 Horizon 运行状态及部署方式（uv 直接运行 vs Docker Desktop）
+
+## 已完成事项
+
+### Cron 修复（2026-07-07）
+- **AIHOT 早报** — 原因为 isolated session 模型回退链中 agnes-2.0-flash 404 + claude-opus-4-8 403，补发成功
+- **AIHOT 周报** — 原因为 isolated session exec 受限，curl 命令执行失败；修复：去掉 curl，改用 web_fetch + tavily_search fallback
+- **每周深度回顾** — 原因为 isolated session exec 受限，Python/PowerShell 命令执行失败；修复：去掉 exec 命令，改用 memory_get + sessions_list（limit 10, activeMinutes 10080），避免 sessions 过多导致超时
 
 ## 风险防控进展
 
-- **2026-07-06**：完成贝小星UK市场风险评估总报告（4板块并行：产品质量/合规认证/品牌信任/市场竞争）
 - 核心结论：£199价位存在战略窗口，但Catlink进入UK概率70%，价格底线£169
 - 认证策略：CE单标优先，10-12周完成，总预算£13,000
 - 报告路径：`reports/贝小星/风险防控/贝小星UK市场风险评估总报告.md`
