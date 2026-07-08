@@ -1,4 +1,4 @@
-# Dynamic Token Compression
+# 🧠 Dynamic Token Compression
 
 > **Project:** Validate Dynamic Token Compression strategies across Parallel Search + Tavily dual sources  
 > **Author:** LouieKeung  
@@ -7,7 +7,7 @@
 
 ---
 
-## Overview
+## 📌 Overview
 
 Dynamic Token Compression validates the effectiveness of 4 compression strategies across 40 Amazon research keywords using two search sources (Parallel Search and Tavily). The goal is to provide an optimal token compression solution for Amazon product research, competitor analysis, and social media trend tracking.
 
@@ -15,7 +15,7 @@ Dynamic Token Compression validates the effectiveness of 4 compression strategie
 
 ---
 
-## Quick Stats
+## ⚡ Quick Stats
 
 | Metric | Value |
 |--------|-------|
@@ -28,7 +28,7 @@ Dynamic Token Compression validates the effectiveness of 4 compression strategie
 
 ---
 
-## Directory Structure
+## 📂 Directory Structure
 
 ```
 reports/dynamic-token-compression/
@@ -60,7 +60,7 @@ reports/dynamic-token-compression/
 
 ---
 
-## Key Findings
+## 🔑 Key Findings
 
 ### 1. Compression Strategy Comparison
 
@@ -92,7 +92,7 @@ reports/dynamic-token-compression/
 
 ---
 
-## Usage
+## 🛠️ Usage
 
 ### Basic Workflow
 
@@ -121,7 +121,7 @@ User Request → Search Keywords → Parallel Search → Raw Data
 
 ---
 
-## Testing
+## 🧪 Testing
 
 ### Run Tests
 
@@ -142,7 +142,7 @@ python test_suite.py
 
 ---
 
-## Methodology
+## 📐 Methodology
 
 ### Statistical Methods
 
@@ -163,7 +163,7 @@ python test_suite.py
 
 ---
 
-## Limitations
+## 📊 Limitations
 
 1. **Sample bias:** 40 keywords cover only 3C electronics + smart home appliances
 2. **Time bias:** All data collected on 2026-07-07 to 2026-07-08
@@ -174,7 +174,7 @@ python test_suite.py
 
 ---
 
-## Reproducibility
+## 🔬 Reproducibility
 
 ### Environment
 
@@ -225,7 +225,7 @@ See the https://github.com/LouieKeung-13/preload-and-cache/blob/main/README.md f
 
 ---
 
-## License
+## 📄 License
 
 This project is for internal research and practical application purposes.
 
