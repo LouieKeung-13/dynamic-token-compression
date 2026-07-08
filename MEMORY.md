@@ -1,5 +1,5 @@
 # MEMORY.md - 雅琳的长期记忆
-> 最后更新：2026-07-07 14:15（记忆提炼 · NanmiCoder 调研 + Preload & Cache README 更新 + Cron 修复）
+> 最后更新：2026-07-08 18:52（搜索调研压缩铁则 + Dynamic Token Compression 纳入）
 ---
 
 ## 姜姜的偏好与约定
@@ -24,6 +24,21 @@
 - 创意产出前必须问是否商用（商用排查侵权风险，冒险王国 IP 除外）
 - 每次执行任务前问姜姜由谁来执行
 - 文档作者统一用 **LouieKeung**
+- 所有采集的数据、文件、内容，必须附来源链接或出处，确保可追溯、防幻觉
+
+### 搜索调研压缩铁则（2026-07-08 新增）
+- **每次调研搜索拿到原始数据后，必须用压缩策略处理再放进上下文，禁止直接扔原始数据。**
+- **默认策略：Structured**（15.8:1 压缩比，~95% token 节省）
+- **策略选择规则：**
+  - 产品选品 / 竞品参数对比 → **Structured**
+  - 用户 review 分析 / 痛点挖掘 → **Summarization**
+  - 社媒趋势追踪（TikTok/Reddit） → **Hybrid**
+  - 需要原文引用 → **Truncation**
+  - 简单查询（一问一答、单一事实）→ **跳过压缩**
+- **搜索源默认 Parallel Search (PS)**，Tavily 仅在 PS 结果不足时补充
+- **每条压缩数据必须附 URL**，确保可追溯、防幻觉
+- **验证范围仅限 3C + 智能家居**，其他品类（宠物、金融、政策等）同样用 Structured 但需谨慎判断压缩效果，待后续验证后再更新
+- **参考文档：** `sop/dynamic-token-compression.md`
 
 ### 第一性原理工作模式（2026-06-10 新增）
 - 触发词：「准备工作」「开始工作」「开始干活」「帮我分析这个」
@@ -63,6 +78,13 @@
 - 缓存 AB Test 结果（07-06）：DeepSeek V4 Flash 97% vs Agnes 2.0 Flash 89%
 - **07-07 更新：** README 新增"Prerequisites and Baseline Considerations"章节，补充原生态基准命中率（20-30%）与前置条件说明，已推送到 GitHub
 - **07-07 更新：** 路径修正为 `reports/preload-and-cache/`，清理临时副本 `preload-and-cache-temp`
+
+### Dynamic Token Compression — 搜索调研压缩策略（2026-07-08 完成）
+- 路径：`reports/dynamic-token-compression/`
+- 验证了 4 种压缩策略在 PS + Tavily 双源上的效果
+- 核心结论：Structured 策略最佳，15.8:1 压缩比，95% token 节省
+- 已内化为铁则，所有 agent 搜索调研默认遵守
+- **设计为可扩展框架** — 当前 40 个关键词覆盖 3C + 智能家居，后续涉及宠物、金融、政策等品类时，用相同方法追加验证，扩展关键词库和策略参数
 
 ## 遗留问题（活跃）
 
