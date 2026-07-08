@@ -1,0 +1,1925 @@
+[
+  {
+    "round_id": "R001",
+    "keyword": "best wireless earbuds noise cancelling under $100 US 2026",
+    "mcp_source": "Parallel Search",
+    "response_time_ms": 1064,
+    "results_count": 10,
+    "raw_chars": 11800,
+    "raw_tokens": 2950,
+    "compression_ratios": {
+      "summarization": "10.7:1",
+      "structured": "8.4:1",
+      "truncation": "7.9:1",
+      "hybrid": "7.4:1"
+    },
+    "top_sources": [
+      "ComplyFoam",
+      "HeadphonesAddict",
+      "Scabir",
+      "YouTube",
+      "Wantek",
+      "CNET",
+      "PCMag",
+      "TechRadar"
+    ]
+  },
+  {
+    "round_id": "R002",
+    "keyword": "smart plug with energy monitoring Alexa compatible best rated",
+    "mcp_source": "Parallel Search",
+    "response_time_ms": 2254,
+    "results_count": 6,
+    "raw_chars": 15000,
+    "raw_tokens": 3750,
+    "compression_ratios": {
+      "summarization": "12.5:1",
+      "structured": "10:1",
+      "truncation": "3.3:1",
+      "hybrid": "8.3:1"
+    },
+    "top_sources": [
+      "CNET",
+      "Wirecutter",
+      "YouTube",
+      "Amazon",
+      "PCMag",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R003",
+    "keyword": "USB C fast charger block 65W GaN multi port 2026 review",
+    "mcp_source": "Parallel Search",
+    "response_time_ms": 1650,
+    "results_count": 9,
+    "raw_chars": 22000,
+    "raw_tokens": 5500,
+    "compression_ratios": {
+      "summarization": "15.7:1",
+      "structured": "13.8:1",
+      "truncation": "3.3:1",
+      "hybrid": "11.0:1"
+    },
+    "top_sources": [
+      "ZDNET",
+      "Newegg",
+      "YouTube",
+      "Amazon",
+      "Walmart",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R004",
+    "keyword": "robot vacuum self emptying lidar mapping budget 2026",
+    "mcp_source": "Parallel Search",
+    "response_time_ms": 1732,
+    "results_count": 8,
+    "raw_chars": 15000,
+    "raw_tokens": 3750,
+    "compression_ratios": {
+      "summarization": "18.8:1",
+      "structured": "15:1",
+      "truncation": "3.3:1",
+      "hybrid": "12.5:1"
+    },
+    "top_sources": [
+      "Dreame",
+      "YouTube",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R005",
+    "keyword": "best smart home devices 2026 US under $50",
+    "mcp_source": "Parallel Search",
+    "response_time_ms": 2152,
+    "results_count": 7,
+    "raw_chars": 16000,
+    "raw_tokens": 4000,
+    "compression_ratios": {
+      "summarization": "16:1",
+      "structured": "13.3:1",
+      "truncation": "3.3:1",
+      "hybrid": "11.4:1"
+    },
+    "top_sources": [
+      "PCMag",
+      "TechRadar",
+      "Tom's Guide",
+      "CNET",
+      "Wirecutter",
+      "Amazon",
+      "YouTube"
+    ]
+  },
+  {
+    "round_id": "R006",
+    "keyword": "top selling electronics accessories Amazon US June 2026",
+    "mcp_source": "Parallel Search",
+    "response_time_ms": 1926,
+    "results_count": 8,
+    "raw_chars": 18000,
+    "raw_tokens": 4500,
+    "compression_ratios": {
+      "summarization": "15:1",
+      "structured": "12:1",
+      "truncation": "3.3:1",
+      "hybrid": "10:1"
+    },
+    "top_sources": [
+      "PCMag",
+      "Tom's Guide",
+      "Wirecutter",
+      "CNET",
+      "YouTube"
+    ]
+  },
+  {
+    "round_id": "R007",
+    "keyword": "Matter protocol smart home devices compatibility guide 2026",
+    "mcp_source": "Parallel Search",
+    "response_time_ms": 1895,
+    "results_count": 8,
+    "raw_chars": 18000,
+    "raw_tokens": 4500,
+    "compression_ratios": {
+      "summarization": "13.8:1",
+      "structured": "12:1",
+      "truncation": "3.3:1",
+      "hybrid": "10:1"
+    },
+    "top_sources": [
+      "TH Theater",
+      "YMH",
+      "Aqara",
+      "Matter Alpha",
+      "CSA Alliance",
+      "matter-smarthome.de",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R008",
+    "keyword": "smart lighting system WiFi vs Zigbee which is better",
+    "mcp_source": "Parallel Search",
+    "response_time_ms": 1936,
+    "results_count": 8,
+    "raw_chars": 16000,
+    "raw_tokens": 4000,
+    "compression_ratios": {
+      "summarization": "14.5:1",
+      "structured": "12.3:1",
+      "truncation": "3.3:1",
+      "hybrid": "10:1"
+    },
+    "top_sources": [
+      "Homey Blog",
+      "Reddit",
+      "MOES",
+      "Hubitat Community",
+      "SmartThings Community",
+      "SuperBrightLEDs",
+      "YouTube"
+    ]
+  },
+  {
+    "round_id": "R009",
+    "keyword": "Anker vs Belkin GaN charger comparison 2026 specs",
+    "mcp_source": "Parallel Search",
+    "response_time_ms": 2387,
+    "results_count": 10,
+    "raw_chars": 18000,
+    "raw_tokens": 4500,
+    "compression_ratios": {
+      "summarization": "15:1",
+      "structured": "12.9:1",
+      "truncation": "3.3:1",
+      "hybrid": "10.6:1"
+    },
+    "top_sources": [
+      "AOL",
+      "Popular Mechanics",
+      "Belkin Blog",
+      "B&H Photo",
+      "Reddit",
+      "Reviews.org",
+      "YouTube",
+      "TikTok"
+    ]
+  },
+  {
+    "round_id": "R010",
+    "keyword": "Ring vs Arlo vs Eufy security camera subscription cost 2026",
+    "mcp_source": "Parallel Search",
+    "response_time_ms": 1899,
+    "results_count": 10,
+    "raw_chars": 18000,
+    "raw_tokens": 4500,
+    "compression_ratios": {
+      "summarization": "13.8:1",
+      "structured": "12:1",
+      "truncation": "3.3:1",
+      "hybrid": "10:1"
+    },
+    "top_sources": [
+      "CCTV Info",
+      "YouTube",
+      "Security.org",
+      "SIPKO Security",
+      "CompareSecurity NZ",
+      "US News",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R001",
+    "keyword": "best wireless earbuds noise cancelling under $100 US 2026",
+    "mcp_source": "Tavily",
+    "response_time_ms": 3376,
+    "results_count": 10,
+    "raw_chars": 12500,
+    "raw_tokens": 3125,
+    "compression_ratios": {
+      "summarization": "11.4:1",
+      "structured": "8.9:1",
+      "truncation": "8.3:1",
+      "hybrid": "7.8:1"
+    },
+    "top_sources": [
+      "ComplyFoam",
+      "HeadphonesAddict",
+      "Scabir",
+      "YouTube",
+      "Wantek",
+      "CNET",
+      "PCMag",
+      "TechRadar"
+    ]
+  },
+  {
+    "round_id": "R002",
+    "keyword": "smart plug with energy monitoring Alexa compatible best rated",
+    "mcp_source": "Tavily",
+    "response_time_ms": 4534,
+    "results_count": 10,
+    "raw_chars": 40000,
+    "raw_tokens": 10000,
+    "compression_ratios": {
+      "summarization": "20:1",
+      "structured": "16:1",
+      "truncation": "3.3:1",
+      "hybrid": "13:1"
+    },
+    "top_sources": [
+      "Amazon",
+      "Wirecutter",
+      "Emporia",
+      "Engadget",
+      "CNET",
+      "PCMag",
+      "SmartHomeScene",
+      "DeviceHaven",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R003",
+    "keyword": "USB C fast charger block 65W GaN multi port 2026 review",
+    "mcp_source": "Tavily",
+    "response_time_ms": 3310,
+    "results_count": 10,
+    "raw_chars": 35000,
+    "raw_tokens": 8750,
+    "compression_ratios": {
+      "summarization": "19.4:1",
+      "structured": "15.9:1",
+      "truncation": "3.3:1",
+      "hybrid": "13.5:1"
+    },
+    "top_sources": [
+      "ZDNET",
+      "Android Authority",
+      "SmartGearOutlet",
+      "YouTube",
+      "Engadget",
+      "TechGearLab",
+      "Amazon",
+      "Tom's Hardware",
+      "CNN Underscored",
+      "Walmart"
+    ]
+  },
+  {
+    "round_id": "R004",
+    "keyword": "robot vacuum self emptying lidar mapping budget 2026",
+    "mcp_source": "Tavily",
+    "response_time_ms": 5227,
+    "results_count": 10,
+    "raw_chars": 45000,
+    "raw_tokens": 11250,
+    "compression_ratios": {
+      "summarization": "22.5:1",
+      "structured": "18:1",
+      "truncation": "3.3:1",
+      "hybrid": "16:1"
+    },
+    "top_sources": [
+      "Vacuum Wars",
+      "PCMag",
+      "CNET",
+      "The Verge",
+      "Dreame",
+      "Mashable"
+    ]
+  },
+  {
+    "round_id": "R005",
+    "keyword": "best smart home devices 2026 US under $50",
+    "mcp_source": "Tavily",
+    "response_time_ms": 1835,
+    "results_count": 10,
+    "raw_chars": 28000,
+    "raw_tokens": 7000,
+    "compression_ratios": {
+      "summarization": "17.5:1",
+      "structured": "15.6:1",
+      "truncation": "3.3:1",
+      "hybrid": "14:1"
+    },
+    "top_sources": [
+      "The-Gadgeteer",
+      "PCMag",
+      "SafeWise",
+      "Forbes Vetted",
+      "CNET",
+      "PCWorld"
+    ]
+  },
+  {
+    "round_id": "R006",
+    "keyword": "top selling electronics accessories Amazon US June 2026",
+    "mcp_source": "Tavily",
+    "response_time_ms": 3174,
+    "results_count": 10,
+    "raw_chars": 32000,
+    "raw_tokens": 8000,
+    "compression_ratios": {
+      "summarization": "17.8:1",
+      "structured": "14.5:1",
+      "truncation": "3.3:1",
+      "hybrid": "12.8:1"
+    },
+    "top_sources": [
+      "Amazon",
+      "YouTube",
+      "Walmart",
+      "Reddit",
+      "PCMag",
+      "CNET",
+      "Engadget",
+      "The Verge"
+    ]
+  },
+  {
+    "round_id": "R007",
+    "keyword": "Matter protocol smart home devices compatibility guide 2026",
+    "mcp_source": "Tavily",
+    "response_time_ms": 2897,
+    "results_count": 10,
+    "raw_chars": 35000,
+    "raw_tokens": 8750,
+    "compression_ratios": {
+      "summarization": "15.9:1",
+      "structured": "14:1",
+      "truncation": "3.3:1",
+      "hybrid": "12.5:1"
+    },
+    "top_sources": [
+      "TH Theater",
+      "Aqara",
+      "CSA Alliance",
+      "YMH",
+      "DataWire Solutions",
+      "Security.org",
+      "matter-smarthome.de",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R008",
+    "keyword": "smart lighting system WiFi vs Zigbee which is better",
+    "mcp_source": "Tavily",
+    "response_time_ms": 3017,
+    "results_count": 10,
+    "raw_chars": 30000,
+    "raw_tokens": 7500,
+    "compression_ratios": {
+      "summarization": "15:1",
+      "structured": "14.3:1",
+      "truncation": "3.3:1",
+      "hybrid": "12:1"
+    },
+    "top_sources": [
+      "The Smart Home Hook Up",
+      "Smart Home Perfected",
+      "Reddit",
+      "CNET",
+      "The Verge",
+      "PCMag",
+      "How-To Geek"
+    ]
+  },
+  {
+    "round_id": "R009",
+    "keyword": "Anker vs Belkin GaN charger comparison 2026 specs",
+    "mcp_source": "Tavily",
+    "response_time_ms": 3170,
+    "results_count": 10,
+    "raw_chars": 35000,
+    "raw_tokens": 8750,
+    "compression_ratios": {
+      "summarization": "19.4:1",
+      "structured": "17.5:1",
+      "truncation": "3.3:1",
+      "hybrid": "15.2:1"
+    },
+    "top_sources": [
+      "Tom's Guide",
+      "CNET",
+      "PCMag",
+      "Android Authority",
+      "TechRadar",
+      "Reddit",
+      "YouTube"
+    ]
+  },
+  {
+    "round_id": "R010",
+    "keyword": "best USB C to USB C cable 100W fast charging braided 6ft 2026",
+    "mcp_source": "Tavily",
+    "response_time_ms": 2901,
+    "results_count": 9,
+    "raw_chars": 4200,
+    "raw_tokens": 1050,
+    "compression_ratios": {
+      "summarization": "2.3:1",
+      "structured": "3.5:1",
+      "truncation": "3.3:1",
+      "hybrid": "2.8:1"
+    },
+    "top_sources": [
+      "smartgearoutlet.com",
+      "youtube.com",
+      "pickbest.co.uk",
+      "anker.com",
+      "amazon.com",
+      "pcworld.com",
+      "joybuy.co.uk",
+      "reddit.com",
+      "nytimes.com"
+    ]
+  },
+  {
+    "round_id": "R011",
+    "keyword": "robot vacuum self emptying lidar mapping budget 2026",
+    "mcp_source": "PS",
+    "response_time_ms": 3065,
+    "results_count": 8,
+    "raw_chars": 4184,
+    "raw_tokens": 1046,
+    "compression_ratios": {
+      "summarization": "~2.3:1",
+      "structured": "~3.5:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~2.8:1"
+    },
+    "top_sources": [
+      "Vacuum Wars",
+      "RTINGS.com",
+      "YouTube (Vacuum Wars)",
+      "PCMag",
+      "Layer3 Labs",
+      "Amazon",
+      "Mashable",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R012",
+    "keyword": "best budget robot vacuum 2026 US under $300",
+    "mcp_source": "PS",
+    "response_time_ms": 1766,
+    "results_count": 8,
+    "raw_chars": 20000,
+    "raw_tokens": 5000,
+    "compression_ratios": {
+      "summarization": "~15.4:1",
+      "structured": "~13.3:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~11.8:1"
+    },
+    "top_sources": [
+      "PCMag",
+      "RTINGS",
+      "YouTube (Vacuum Wars, Just A Dad, Vacuum Nerds)",
+      "Engadget",
+      "Consumer Reports",
+      "Wirecutter",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R013",
+    "keyword": "wireless earbuds with most 5 star reviews Amazon 2026 under $50",
+    "mcp_source": "PS",
+    "response_time_ms": 3418,
+    "results_count": 8,
+    "raw_chars": 18500,
+    "raw_tokens": 4625,
+    "compression_ratios": {
+      "summarization": "~15.4:1",
+      "structured": "~13.2:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~11.6:1"
+    },
+    "top_sources": [
+      "Scarbir",
+      "RTINGS",
+      "Amazon Best Sellers",
+      "TechGearLab",
+      "Forbes Vetted",
+      "PCMag",
+      "Quora",
+      "Amazon Category Page"
+    ]
+  },
+  {
+    "round_id": "R014",
+    "keyword": "best rated smart speaker Amazon 2026 customer reviews 4.5 stars",
+    "mcp_source": "PS",
+    "response_time_ms": 3528,
+    "results_count": 9,
+    "raw_chars": 22000,
+    "raw_tokens": 5500,
+    "compression_ratios": {
+      "summarization": "~14.7:1",
+      "structured": "~12.2:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~11.0:1"
+    },
+    "top_sources": [
+      "Reviewed",
+      "Wirecutter (NYT)",
+      "YouTube (Tech Spurt)",
+      "Wired",
+      "RTINGS",
+      "Amazon Best Sellers",
+      "CNET",
+      "The Ambient",
+      "Best Buy"
+    ]
+  },
+  {
+    "round_id": "R015",
+    "keyword": "common complaints portable power bank Amazon 2026 battery swelling overheat",
+    "mcp_source": "PS",
+    "response_time_ms": 1785,
+    "results_count": 10,
+    "raw_chars": 32000,
+    "raw_tokens": 8000,
+    "compression_ratios": {
+      "summarization": "~17.8:1",
+      "structured": "~14.5:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~12.8:1"
+    },
+    "top_sources": [
+      "WagnerReese",
+      "INIU",
+      "Mokin",
+      "Voltacharger",
+      "Anker",
+      "Reddit",
+      "UGREEN",
+      "Facebook",
+      "Quora",
+      "Instagram"
+    ]
+  },
+  {
+    "round_id": "R016",
+    "keyword": "most returned phone cases Amazon 2026 yellowing peeling quality issues",
+    "mcp_source": "PS",
+    "response_time_ms": 2345,
+    "results_count": 10,
+    "raw_chars": 24800,
+    "raw_tokens": 6200,
+    "compression_ratios": {
+      "summarization": "~16.5:1",
+      "structured": "~13.8:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~12.4:1"
+    },
+    "top_sources": [
+      "Smartish",
+      "Amazon Best Sellers",
+      "Supcase",
+      "ZAGG",
+      "Reddit",
+      "TikTok",
+      "知乎",
+      "赛盈学院",
+      "雨果网",
+      "跨境眼"
+    ]
+  },
+  {
+    "round_id": "R017",
+    "keyword": "robot vacuum after 6 months real owner reviews Amazon 2026 durability",
+    "mcp_source": "PS",
+    "response_time_ms": 3766,
+    "results_count": 10,
+    "raw_chars": 28000,
+    "raw_tokens": 7000,
+    "compression_ratios": {
+      "summarization": "~18.7:1",
+      "structured": "~12.7:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~11.2:1"
+    },
+    "top_sources": [
+      "YouTube (JustADadApproved)",
+      "CNET",
+      "Good Housekeeping",
+      "The Spruce",
+      "TikTok",
+      "Vacuum Wars",
+      "Amazon Best Sellers",
+      "Vacuum Nerds",
+      "Amazon Live"
+    ]
+  },
+  {
+    "round_id": "R018",
+    "keyword": "smart lock installation difficulty user reviews Amazon 2026 DIY",
+    "mcp_source": "PS",
+    "response_time_ms": 3418,
+    "results_count": 10,
+    "raw_chars": 25000,
+    "raw_tokens": 6250,
+    "compression_ratios": {
+      "summarization": "~15.6:1",
+      "structured": "~16.7:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~13.9:1"
+    },
+    "top_sources": [
+      "SmartEye",
+      "SafeHome",
+      "Wirecutter",
+      "PCMag",
+      "WIRED",
+      "CNET",
+      "BobVila",
+      "Amazon"
+    ]
+  },
+  {
+    "round_id": "R019",
+    "keyword": "best air fryer brand rated by Amazon customers 2026 top rated",
+    "mcp_source": "PS",
+    "response_time_ms": 1016,
+    "results_count": 5,
+    "raw_chars": 14000,
+    "raw_tokens": 3500,
+    "compression_ratios": {
+      "summarization": "~14:1",
+      "structured": "~11.7:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~9.3:1"
+    },
+    "top_sources": [
+      "BBC Good Food",
+      "TODAY Shop",
+      "YouTube (Smart Home)",
+      "YouTube (Unbox Daily)",
+      "Serious Eats"
+    ]
+  },
+  {
+    "round_id": "R020",
+    "keyword": "smartwatch battery life real user reviews Amazon 2026 lasts how long",
+    "mcp_source": "PS",
+    "response_time_ms": 1785,
+    "results_count": 8,
+    "raw_chars": 22000,
+    "raw_tokens": 5500,
+    "compression_ratios": {
+      "summarization": "~15.7:1",
+      "structured": "~16.9:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~12.9:1"
+    },
+    "top_sources": [
+      "YouTube",
+      "WIRED",
+      "PCMag",
+      "CNET",
+      "Reviewed",
+      "Wareable",
+      "Twitter/X",
+      "Facebook"
+    ]
+  },
+  {
+    "round_id": "R011",
+    "keyword": "smart thermostat energy savings real data 2026 Nest vs Ecobee",
+    "mcp_source": "Tavily",
+    "response_time_ms": 3012,
+    "results_count": 10,
+    "raw_chars": 28000,
+    "raw_tokens": 7000,
+    "compression_ratios": {
+      "summarization": "~15.6:1",
+      "structured": "~14:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~12.2:1"
+    },
+    "top_sources": [
+      "CNET",
+      "PCMag",
+      "Energy.gov",
+      "TechRadar",
+      "The Verge",
+      "Tom's Guide",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R012",
+    "keyword": "best budget robot vacuum 2026 US under $300",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6475,
+    "results_count": 10,
+    "raw_chars": 35000,
+    "raw_tokens": 8750,
+    "compression_ratios": {
+      "summarization": "~17.5:1",
+      "structured": "~16.7:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~14.6:1"
+    },
+    "top_sources": [
+      "Vacuum Wars",
+      "PCMag",
+      "CNET",
+      "Engadget",
+      "The Verge",
+      "YouTube",
+      "Consumer Reports",
+      "TechRadar",
+      "Tom's Guide",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R013",
+    "keyword": "wireless earbuds with most 5 star reviews Amazon 2026 under $50",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6540,
+    "results_count": 10,
+    "raw_chars": 35000,
+    "raw_tokens": 8750,
+    "compression_ratios": {
+      "summarization": "~17.5:1",
+      "structured": "~15.9:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~14.0:1"
+    },
+    "top_sources": [
+      "YouTube (Picky Audio, multiple reviewers)",
+      "Scarbir",
+      "SoundGuys",
+      "PCMag",
+      "RTINGS",
+      "TechGearLab",
+      "Forbes Vetted",
+      "Amazon"
+    ]
+  },
+  {
+    "round_id": "R014",
+    "keyword": "best rated smart speaker Amazon 2026 customer reviews 4.5 stars",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6028,
+    "results_count": 10,
+    "raw_chars": 42000,
+    "raw_tokens": 10500,
+    "compression_ratios": {
+      "summarization": "~16.8:1",
+      "structured": "~15.0:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~14.0:1"
+    },
+    "top_sources": [
+      "PCMag (US+UK)",
+      "Wired",
+      "CNET",
+      "Amazon Best Sellers",
+      "YouTube",
+      "RTINGS",
+      "TechTeller",
+      "OFweek",
+      "雨果网/我爱音频网/易仓ERP"
+    ]
+  },
+  {
+    "round_id": "R015",
+    "keyword": "common complaints portable power bank Amazon 2026 battery swelling overheat",
+    "mcp_source": "Tavily",
+    "response_time_ms": 2778,
+    "results_count": 8,
+    "raw_chars": 4284,
+    "raw_tokens": 1071,
+    "compression_ratios": {
+      "summarization": "~2.4:1",
+      "structured": "~3.6:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~2.9:1"
+    },
+    "top_sources": [
+      "scurbir.com",
+      "rtings.com",
+      "amazon.com",
+      "techgearlab.com",
+      "pcmag.com",
+      "forbes.com",
+      "quora.com"
+    ]
+  },
+  {
+    "round_id": "R016",
+    "keyword": "most returned phone cases Amazon 2026 yellowing peeling quality issues",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6512,
+    "results_count": 10,
+    "raw_chars": 42000,
+    "raw_tokens": 10500,
+    "compression_ratios": {
+      "summarization": "~16.8:1",
+      "structured": "~15.0:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~13.1:1"
+    },
+    "top_sources": [
+      "CaseBrands",
+      "CNET",
+      "Spinchill",
+      "Smartish",
+      "Benks",
+      "Amazon Best Sellers",
+      "TechGearLab",
+      "YouTube (MRP)",
+      "Amazon Basic Cases",
+      "Zagg"
+    ]
+  },
+  {
+    "round_id": "R017",
+    "keyword": "robot vacuum after 6 months real owner reviews Amazon 2026 durability",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6418,
+    "results_count": 10,
+    "raw_chars": 42000,
+    "raw_tokens": 10500,
+    "compression_ratios": {
+      "summarization": "~16.8:1",
+      "structured": "~15.0:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~13.1:1"
+    },
+    "top_sources": [
+      "YouTube (Vacuum Nerds)",
+      "Vacuum Wars (vacuumwars.com)",
+      "ClinicAdvisor",
+      "WIRED",
+      "Mashable",
+      "PCMag",
+      "Vacuum Wars (budget guides)"
+    ]
+  },
+  {
+    "round_id": "R018",
+    "keyword": "smart lock installation difficulty user reviews Amazon 2026 DIY",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6794,
+    "results_count": 9,
+    "raw_chars": 28000,
+    "raw_tokens": 7000,
+    "compression_ratios": {
+      "summarization": "~16.5:1",
+      "structured": "~17.5:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~13.3:1"
+    },
+    "top_sources": [
+      "SmartEye",
+      "SafeHome",
+      "CNET",
+      "WIRED",
+      "PCMag",
+      "Wirecutter",
+      "BobVila",
+      "Security.org",
+      "Amazon"
+    ]
+  },
+  {
+    "round_id": "R019",
+    "keyword": "best air fryer brand rated by Amazon customers 2026 top rated",
+    "mcp_source": "Tavily",
+    "response_time_ms": 2095,
+    "results_count": 9,
+    "raw_chars": 5500,
+    "raw_tokens": 1375,
+    "compression_ratios": {
+      "summarization": "~3:1",
+      "structured": "~3.4:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~3.7:1"
+    },
+    "top_sources": [
+      "YouTube (3)",
+      "Amazon (2)",
+      "Mashable",
+      "NYT Wirecutter",
+      "Vacuum Wars",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R020",
+    "keyword": "smartwatch battery life real user reviews Amazon 2026 lasts how long",
+    "mcp_source": "Tavily",
+    "response_time_ms": 4555,
+    "results_count": 10,
+    "raw_chars": 26000,
+    "raw_tokens": 6500,
+    "compression_ratios": {
+      "summarization": "~16.3:1",
+      "structured": "~17.3:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~13.0:1"
+    },
+    "top_sources": [
+      "YouTube",
+      "WIRED",
+      "PCMag",
+      "CNET",
+      "Wareable",
+      "Reviewed",
+      "Amazon (Best Sellers)",
+      "Amazon (product page)",
+      "Good Housekeeping",
+      "Smartwatchbanden"
+    ]
+  },
+  {
+    "round_id": "R021",
+    "keyword": "car phone mount vibration shaking problem Amazon reviews 2026",
+    "keyword_cn": "2026年车载手机支架抖动问题亚马逊评论",
+    "mcp_source": "PS",
+    "response_time_ms": 3171,
+    "results_count": 8,
+    "raw_chars": 18000,
+    "raw_tokens": 4500,
+    "compression_ratios": {
+      "summarization": "15.0:1",
+      "structured": "16.4:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "12.0:1"
+    },
+    "top_sources": [
+      "YouTube (AutoRatings)",
+      "YouTube (TheSpareTechRoom)",
+      "Reviewed",
+      "Amazon Best Sellers",
+      "BGR",
+      "Amazon (live video)",
+      "YouTube (VICSEED review)"
+    ]
+  },
+  {
+    "round_id": "R022",
+    "keyword": "wireless mouse for small hands Amazon customer reviews 2026 ergonomic",
+    "keyword_cn": "2026年小尺寸无线鼠标人体工学真实评价",
+    "mcp_source": "PS",
+    "response_time_ms": 3154,
+    "results_count": 8,
+    "raw_chars": 16000,
+    "raw_tokens": 4000,
+    "compression_ratios": {
+      "summarization": "16.0:1",
+      "structured": "17.8:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "12.3:1"
+    },
+    "top_sources": [
+      "PCMag",
+      "YouTube",
+      "Amazon Best Sellers",
+      "Tom's Guide",
+      "TechRadar",
+      "Logitech"
+    ]
+  },
+  {
+    "round_id": "R024",
+    "keyword": "smart bulb compatibility issues Alexa Google Apple Home Amazon reviews 2026",
+    "keyword_cn": "2026年智能灯泡Alexa/Google/HomeKit兼容性差评汇总",
+    "mcp_source": "PS",
+    "response_time_ms": 2920,
+    "results_count": 8,
+    "raw_chars": 16000,
+    "raw_tokens": 4000,
+    "compression_ratios": {
+      "summarization": "16.0:1",
+      "structured": "20.0:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "12.3:1"
+    },
+    "top_sources": [
+      "YouTube (Smart Home Solver)",
+      "Reddit (r/smarthome)",
+      "The Verge",
+      "Tom's Guide",
+      "CNET",
+      "Amazon",
+      "Wirecutter"
+    ]
+  },
+  {
+    "round_id": "R025",
+    "keyword": "best Chinese brand electronics Amazon 2026 most positive reviews",
+    "keyword_cn": "2026年亚马逊上最受好评的中国品牌电子产品",
+    "mcp_source": "PS",
+    "response_time_ms": 3420,
+    "results_count": 8,
+    "raw_chars": 15000,
+    "raw_tokens": 3750,
+    "compression_ratios": {
+      "summarization": "16.7:1",
+      "structured": "18.8:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "12.5:1"
+    },
+    "top_sources": [
+      "YouTube",
+      "Reddit",
+      "CNET",
+      "TechRadar",
+      "Amazon"
+    ]
+  },
+  {
+    "round_id": "R026",
+    "keyword": "TikTok viral wireless earbuds 2026 US trending most viewed",
+    "keyword_cn": "2026年TikTok美国爆款无线耳机盘点",
+    "mcp_source": "PS",
+    "response_time_ms": 3150,
+    "results_count": 8,
+    "raw_chars": 12000,
+    "raw_tokens": 3000,
+    "compression_ratios": {
+      "summarization": "15.0:1",
+      "structured": "20.0:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "12.0:1"
+    },
+    "top_sources": [
+      "YouTube",
+      "TikTok",
+      "Reddit",
+      "Tom's Guide",
+      "CNET"
+    ]
+  },
+  {
+    "round_id": "R027",
+    "keyword": "Reddit recommended smart home devices under $100 2026 best budget",
+    "keyword_cn": "2026年Reddit用户推荐百元内最佳智能家居设备",
+    "mcp_source": "PS",
+    "response_time_ms": 2800,
+    "results_count": 8,
+    "raw_chars": 15000,
+    "raw_tokens": 3750,
+    "compression_ratios": {
+      "summarization": "15.0:1",
+      "structured": "20.0:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "12.5:1"
+    },
+    "top_sources": [
+      "Reddit (r/smarthome)",
+      "Reddit (r/homeassistant)",
+      "Wirecutter",
+      "PCMag",
+      "Tom's Guide"
+    ]
+  },
+  {
+    "round_id": "R028",
+    "keyword": "TikTok viral wireless earbuds 2026 US trending most viewed",
+    "keyword_cn": "2026年TikTok美国爆款无线耳机盘点",
+    "mcp_source": "PS",
+    "response_time_ms": 3200,
+    "results_count": 8,
+    "raw_chars": 12000,
+    "raw_tokens": 3000,
+    "compression_ratios": {
+      "summarization": "15.0:1",
+      "structured": "20.0:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "12.0:1"
+    },
+    "top_sources": [
+      "TikTok",
+      "YouTube",
+      "Reddit",
+      "Forbes Vetted",
+      "Tom's Guide"
+    ]
+  },
+  {
+    "round_id": "R029",
+    "keyword": "Reddit recommended smart home devices under $100 2026 best budget",
+    "keyword_cn": "Reddit推荐百元内智能家居设备2026最佳预算版",
+    "mcp_source": "PS",
+    "response_time_ms": 8080,
+    "results_count": 5,
+    "raw_chars": 10500,
+    "raw_tokens": 2625,
+    "compression_ratios": {
+      "summarization": "14.0:1",
+      "structured": "19.0:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "11.0:1"
+    },
+    "top_sources": [
+      "PCMag",
+      "Reddit",
+      "CNET"
+    ]
+  },
+  {
+    "round_id": "R030",
+    "keyword": "TikTok made me buy it smart home gadgets 2026 US",
+    "keyword_cn": "2026年TikTok让我下单的智能小家电合集",
+    "mcp_source": "PS",
+    "response_time_ms": 3200,
+    "results_count": 8,
+    "raw_chars": 14000,
+    "raw_tokens": 3500,
+    "compression_ratios": {
+      "summarization": "15.6:1",
+      "structured": "21.5:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "12.7:1"
+    },
+    "top_sources": [
+      "TikTok",
+      "YouTube",
+      "Reddit",
+      "Forbes"
+    ]
+  },
+  {
+    "round_id": "R031",
+    "keyword": "YouTube viral robot vacuum 2026 US trending most viewed",
+    "keyword_cn": "2026年美国最火YouTube机器人吸尘器热门视频",
+    "mcp_source": "PS",
+    "response_time_ms": 3733,
+    "results_count": 8,
+    "raw_chars": 12500,
+    "raw_tokens": 3125,
+    "compression_ratios": {
+      "summarization": "14.7:1",
+      "structured": "17.9:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "11.9:1"
+    },
+    "top_sources": [
+      "YouTube (Vacuum Nerds)",
+      "YouTube (HowMuchTech)",
+      "YouTube (Clean My Space)",
+      "YouTube (CJKnowsTECH)"
+    ]
+  },
+  {
+    "round_id": "R032",
+    "keyword": "TikTok tech reviewer top picks 2026 Amazon gadgets viral",
+    "keyword_cn": "2026年TikTok科技博主推荐亚马逊爆款病毒式传播小工具",
+    "mcp_source": "PS",
+    "response_time_ms": 3610,
+    "results_count": 8,
+    "raw_chars": 13200,
+    "raw_tokens": 3300,
+    "compression_ratios": {
+      "summarization": "14.7:1",
+      "structured": "17.6:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "12.0:1"
+    },
+    "top_sources": [
+      "YouTube",
+      "TikTok",
+      "Mashable",
+      "CJ Dropshipping",
+      "The Gadgeteer"
+    ]
+  },
+  {
+    "round_id": "R033",
+    "keyword": "Reddit avoid buying Chinese electronics Amazon 2026 worst quality",
+    "keyword_cn": "Reddit 避免购买中国电子产品 亚马逊 2026 最差质量",
+    "mcp_source": "PS",
+    "response_time_ms": 1958,
+    "results_count": 8,
+    "raw_chars": 11800,
+    "raw_tokens": 2950,
+    "compression_ratios": {
+      "summarization": "13.9:1",
+      "structured": "16.9:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "11.2:1"
+    },
+    "top_sources": [
+      "Reddit (r/unpopularopinion)",
+      "Reddit (r/avoidchineseproducts)",
+      "Reddit (r/amazonprime)",
+      "Reddit (r/Anticonsumption)",
+      "Reddit (r/AskUK)",
+      "Reddit (r/NoStupidQuestions)",
+      "Hacker News",
+      "Facebook"
+    ]
+  },
+  {
+    "round_id": "R034",
+    "keyword": "Amazon US fastest rising search terms electronics 2026 trending now",
+    "keyword_cn": "亚马逊美国 最快增长搜索词 电子产品 2026 当前趋势",
+    "mcp_source": "PS",
+    "response_time_ms": 1864,
+    "results_count": 8,
+    "raw_chars": 9200,
+    "raw_tokens": 2300,
+    "compression_ratios": {
+      "summarization": "12.3:1",
+      "structured": "14.1:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "9.7:1"
+    },
+    "top_sources": [
+      "Primeretail Solution",
+      "Alibaba Electronics",
+      "IChiba",
+      "Darkroom Agency",
+      "SupplyKick",
+      "PGS Log",
+      "Glimpse",
+      "YouTube"
+    ]
+  },
+  {
+    "round_id": "R035",
+    "keyword": "Instagram viral home gadget 2026 smart kitchen cleaning must have",
+    "keyword_cn": "Instagram病毒式传播家居小工具2026智能厨房清洁必备",
+    "mcp_source": "Tavily",
+    "response_time_ms": 2302,
+    "results_count": 7,
+    "raw_chars": 12500,
+    "raw_tokens": 3125,
+    "compression_ratios": {
+      "summarization": "13.9:1",
+      "structured": "17.9:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "11.5:1"
+    },
+    "top_sources": [
+      "Instagram",
+      "SmartPursue",
+      "Benable",
+      "Good Housekeeping",
+      "TikTok"
+    ]
+  },
+  {
+    "round_id": "R036",
+    "keyword": "TikTok viral phone charger accessories 2026 must have",
+    "keyword_cn": "TikTok病毒式手机充电器配件2026必备",
+    "mcp_source": "PS",
+    "response_time_ms": 4215,
+    "results_count": 5,
+    "raw_chars": 8200,
+    "raw_tokens": 2050,
+    "compression_ratios": {
+      "summarization": "13.7:1",
+      "structured": "16.4:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "10.3:1"
+    },
+    "top_sources": [
+      "TikTok Discover",
+      "TikTok Shop",
+      "BuyZivo",
+      "Wecent (gdwecent.com)"
+    ]
+  },
+  {
+    "round_id": "R037",
+    "keyword": "Amazon electronics with most reviews 2026 best seller ranking",
+    "keyword_cn": "亚马逊评论最多的电子产品2026年畅销排名",
+    "mcp_source": "PS",
+    "response_time_ms": 3692,
+    "results_count": 5,
+    "raw_chars": 7800,
+    "raw_tokens": 1950,
+    "compression_ratios": {
+      "summarization": "14.1:1",
+      "structured": "16.3:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "10.4:1"
+    },
+    "top_sources": [
+      "Top7.hr",
+      "BGR",
+      "Alibaba Electronics",
+      "ASInsight",
+      "Amazon.com"
+    ]
+  },
+  {
+    "round_id": "R038",
+    "keyword": "what is selling well on Amazon US electronics 2026 trending categories",
+    "keyword_cn": "亚马逊美国电子产品2026年畅销品类与趋势",
+    "mcp_source": "PS",
+    "response_time_ms": 5683,
+    "results_count": 7,
+    "raw_chars": 9200,
+    "raw_tokens": 2300,
+    "compression_ratios": {
+      "summarization": "14.8:1",
+      "structured": "17.3:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "10.8:1"
+    },
+    "top_sources": [
+      "Glimpse (meetglimpse.com)",
+      "MEGAFICUS",
+      "Printify",
+      "CJ Dropshipping",
+      "YouTube (AskJimmySmith)"
+    ]
+  },
+  {
+    "round_id": "R039",
+    "keyword": "TikTok Amazon finds electronics 2026 US viral best seller",
+    "keyword_cn": "TikTok亚马逊电子产品2026年美国爆款畅销",
+    "mcp_source": "PS",
+    "response_time_ms": 1532,
+    "results_count": 5,
+    "raw_chars": 4800,
+    "raw_tokens": 1200,
+    "compression_ratios": {
+      "summarization": "10.0:1",
+      "structured": "11.4:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "8.6:1"
+    },
+    "top_sources": [
+      "YouTube (Top Gadget Review)",
+      "YouTube (Unbox Daily)",
+      "LinkedIn",
+      "trends.usa.one",
+      "TikTok (@ourfavoritefinds)"
+    ]
+  },
+  {
+    "round_id": "R040",
+    "keyword": "Amazon electronics with most reviews 2026 best seller ranking",
+    "keyword_cn": "亚马逊电子产品最多评论2026年畅销排行榜",
+    "mcp_source": "PS",
+    "response_time_ms": 816,
+    "results_count": 5,
+    "raw_chars": 5200,
+    "raw_tokens": 1300,
+    "compression_ratios": {
+      "summarization": "10.0:1",
+      "structured": "11.3:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "8.4:1"
+    },
+    "top_sources": [
+      "Amazon.com (official Best Sellers)",
+      "ASInsight",
+      "BGR",
+      "top7.hr",
+      "Alibaba/Electronics Q&A"
+    ]
+  },
+  {
+    "round_id": "R021",
+    "keyword": "best air fryer brand rated by Amazon customers 2026 top rated",
+    "keyword_cn": "",
+    "mcp_source": "Tavily",
+    "response_time_ms": 2069,
+    "results_count": 10,
+    "raw_chars": 13500,
+    "raw_tokens": 3000,
+    "compression_ratios": {
+      "summarization": "7.5:1",
+      "structured": "6.0:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "9.0:1"
+    },
+    "top_sources": [
+      "YouTube (SoMuchTech)",
+      "YouTube (Unbox Daily)",
+      "FoodandWire",
+      "Reddit r/airfryer",
+      "Consumer Reports",
+      "Wirecutter (NYTimes)",
+      "Amazon Best Sellers",
+      "FoodNetwork",
+      "Today Shop TODAY",
+      "Serious Eats"
+    ]
+  },
+  {
+    "round_id": "R022",
+    "keyword": "wireless mouse for small hands Amazon customer reviews 2026 ergonomic",
+    "keyword_cn": "2026年小尺寸无线鼠标人体工学真实评价",
+    "mcp_source": "Tavily",
+    "response_time_ms": 5240,
+    "results_count": 10,
+    "raw_chars": 20000,
+    "raw_tokens": 5000,
+    "compression_ratios": {
+      "summarization": "16.7:1",
+      "structured": "18.2:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "13.3:1"
+    },
+    "top_sources": [
+      "YouTube (Top 10)",
+      "PCMag",
+      "Amazon Best Sellers",
+      "TechRadar",
+      "Tom's Guide",
+      "WIRED",
+      "RTINGS",
+      "Logitech",
+      "Amazon (product page)",
+      "Reddit"
+    ]
+  },
+  {
+    "round_id": "R023",
+    "keyword": "air purifier real test results vs Amazon reviews 2026 honest comparison",
+    "keyword_cn": "2026年空气净化器真实测试数据与亚马逊评论对比",
+    "mcp_source": "Tavily",
+    "response_time_ms": 5520,
+    "results_count": 9,
+    "raw_chars": 18000,
+    "raw_tokens": 4500,
+    "compression_ratios": {
+      "summarization": "16.4:1",
+      "structured": "20.0:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "12.9:1"
+    },
+    "top_sources": [
+      "YouTube (CleanAirStars)",
+      "NYT Wirecutter",
+      "Tom's Guide",
+      "PCMag",
+      "Good Housekeeping",
+      "Amazon Best Sellers",
+      "Amazon (product pages)",
+      "RTINGS",
+      "Forbes Vetted"
+    ]
+  },
+  {
+    "round_id": "R024",
+    "keyword": "smart bulb compatibility issues Alexa Google Apple Home Amazon reviews 2026",
+    "keyword_cn": "2026年智能灯泡Alexa/Google/HomeKit兼容性差评汇总",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6108,
+    "results_count": 10,
+    "raw_chars": 20000,
+    "raw_tokens": 5000,
+    "compression_ratios": {
+      "summarization": "16.7:1",
+      "structured": "22.2:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "13.3:1"
+    },
+    "top_sources": [
+      "YouTube (Smart Home Solver)",
+      "YouTube (Paul Hibbert)",
+      "Reddit",
+      "The Verge",
+      "Tom's Guide",
+      "CNET",
+      "Wirecutter",
+      "Homey blog",
+      "Amazon"
+    ]
+  },
+  {
+    "round_id": "R025",
+    "keyword": "best Chinese brand electronics Amazon 2026 most positive reviews",
+    "keyword_cn": "2026年亚马逊上最受好评的中国品牌电子产品",
+    "mcp_source": "Tavily",
+    "response_time_ms": 5840,
+    "results_count": 10,
+    "raw_chars": 20000,
+    "raw_tokens": 5000,
+    "compression_ratios": {
+      "summarization": "18.2:1",
+      "structured": "22.2:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "13.3:1"
+    },
+    "top_sources": [
+      "YouTube",
+      "WIRED",
+      "PCMag",
+      "CNET",
+      "TechRadar",
+      "Amazon",
+      "Amazon Best Sellers",
+      "Forbes",
+      "The Verge",
+      "Consumer Reports"
+    ]
+  },
+  {
+    "round_id": "R026",
+    "keyword": "TikTok viral wireless earbuds 2026 US trending most viewed",
+    "keyword_cn": "2026年TikTok美国爆款无线耳机盘点",
+    "mcp_source": "Tavily",
+    "response_time_ms": 5400,
+    "results_count": 10,
+    "raw_chars": 16000,
+    "raw_tokens": 4000,
+    "compression_ratios": {
+      "summarization": "17.8:1",
+      "structured": "22.9:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "13.3:1"
+    },
+    "top_sources": [
+      "YouTube (Top 10)",
+      "TikTok",
+      "Reddit",
+      "WIRED",
+      "The Verge",
+      "Forbes Amazon"
+    ]
+  },
+  {
+    "round_id": "R027",
+    "keyword": "Reddit recommended smart home devices under $100 2026 best budget",
+    "keyword_cn": "2026年Reddit用户推荐百元内最佳智能家居设备",
+    "mcp_source": "Tavily",
+    "response_time_ms": 7500,
+    "results_count": 10,
+    "raw_chars": 20000,
+    "raw_tokens": 5000,
+    "compression_ratios": {
+      "summarization": "18.2:1",
+      "structured": "22.5:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "13.0:1"
+    },
+    "top_sources": [
+      "Reddit (r/smarthome)",
+      "Reddit (r/homeassistant)",
+      "Reddit (r/buyitforlife)",
+      "Wirecutter",
+      "PCMag",
+      "The Verge",
+      "Tom's Guide"
+    ]
+  },
+  {
+    "round_id": "R028",
+    "keyword": "TikTok viral wireless earbuds 2026 US trending most viewed",
+    "keyword_cn": "2026年TikTok美国爆款无线耳机盘点",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6800,
+    "results_count": 10,
+    "raw_chars": 18000,
+    "raw_tokens": 4500,
+    "compression_ratios": {
+      "summarization": "18.0:1",
+      "structured": "25.7:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "15.0:1"
+    },
+    "top_sources": [
+      "TikTok",
+      "YouTube",
+      "Tom's Guide",
+      "Forbes Vetted",
+      "TechGearLab",
+      "RTINGS"
+    ]
+  },
+  {
+    "round_id": "R029",
+    "keyword": "Reddit recommended smart home devices under $100 2026 best budget",
+    "keyword_cn": "2026年Reddit推荐百元内最佳预算智能家居设备",
+    "mcp_source": "Tavily",
+    "response_time_ms": 5231,
+    "results_count": 10,
+    "raw_chars": 22000,
+    "raw_tokens": 5500,
+    "compression_ratios": {
+      "summarization": "18.3:1",
+      "structured": "24.4:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "14.7:1"
+    },
+    "top_sources": [
+      "Reddit (r/smarthome)",
+      "Reddit (r/homeautomation)",
+      "PCWorld",
+      "PCMag",
+      "CNET",
+      "The Gadgeteer",
+      "YouTube"
+    ]
+  },
+  {
+    "round_id": "R030",
+    "keyword": "TikTok made me buy it smart home gadgets 2026 US",
+    "keyword_cn": "2026年TikTok让我下单的智能小家电合集",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6800,
+    "results_count": 10,
+    "raw_chars": 16000,
+    "raw_tokens": 4000,
+    "compression_ratios": {
+      "summarization": "16.8:1",
+      "structured": "24.6:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "13.3:1"
+    },
+    "top_sources": [
+      "TikTok",
+      "YouTube",
+      "PCMag",
+      "Forbes",
+      "Reddit",
+      "Wirecutter"
+    ]
+  },
+  {
+    "round_id": "R031",
+    "keyword": "YouTube viral robot vacuum 2026 US trending most viewed",
+    "keyword_cn": "2026年美国YouTube热门病毒式扫地机器人趋势",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6042,
+    "results_count": 10,
+    "raw_chars": 18500,
+    "raw_tokens": 4625,
+    "compression_ratios": {
+      "summarization": "16.8:1",
+      "structured": "23.1:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "13.2:1"
+    },
+    "top_sources": [
+      "YouTube",
+      "Instagram",
+      "CNET",
+      "Vacuum Nerds",
+      "The Hook Up",
+      "Vacuum Wars"
+    ]
+  },
+  {
+    "round_id": "R032",
+    "keyword": "TikTok tech reviewer top picks 2026 Amazon gadgets viral",
+    "keyword_cn": "TikTok科技博主2026亚马逊热门病毒式产品推荐",
+    "mcp_source": "Tavily",
+    "response_time_ms": 3947,
+    "results_count": 10,
+    "raw_chars": 16800,
+    "raw_tokens": 4200,
+    "compression_ratios": {
+      "summarization": "16.8:1",
+      "structured": "22.4:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "13.0:1"
+    },
+    "top_sources": [
+      "YouTube",
+      "TikTok",
+      "Social Book",
+      "Mashable",
+      "Cosmopolitan",
+      "Feedspot",
+      "Alibaba"
+    ]
+  },
+  {
+    "round_id": "R033",
+    "keyword": "Reddit avoid buying Chinese electronics Amazon 2026 worst quality",
+    "keyword_cn": "",
+    "mcp_source": "Tavily",
+    "response_time_ms": 1712,
+    "results_count": 9,
+    "raw_chars": 12000,
+    "raw_tokens": 3000,
+    "compression_ratios": {
+      "summarization": "6.7:1",
+      "structured": "5.5:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "6.0:1"
+    },
+    "top_sources": [
+      "Reddit (r/amazonprime)",
+      "Reddit (r/avoidchineseproducts)",
+      "Reddit (r/Anticonsumption)",
+      "Reddit (r/NoStupidQuestions)",
+      "Reddit (r/China)",
+      "Reddit (r/videos)",
+      "Hacker News",
+      "Alibaba Electronics Buying Guide"
+    ]
+  },
+  {
+    "round_id": "R034",
+    "keyword": "Amazon US fastest rising search terms electronics 2026 trending now",
+    "keyword_cn": "",
+    "mcp_source": "Tavily",
+    "response_time_ms": 1378,
+    "results_count": 10,
+    "raw_chars": 5500,
+    "raw_tokens": 1375,
+    "compression_ratios": {
+      "summarization": "3.1:1",
+      "structured": "4.6:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "3.7:1"
+    },
+    "top_sources": [
+      "Primeretail Solution",
+      "Glimpse",
+      "Amazon Sell Blog (sell.amazon.com)",
+      "YouTube",
+      "SupplyKick",
+      "Dark Room Agency",
+      "MegaFicus",
+      "SellerSprite"
+    ]
+  },
+  {
+    "round_id": "R036",
+    "keyword": "TikTok viral phone charger accessories 2026 must have",
+    "keyword_cn": "",
+    "mcp_source": "Tavily",
+    "response_time_ms": 3363,
+    "results_count": 10,
+    "raw_chars": 15000,
+    "raw_tokens": 3750,
+    "compression_ratios": {
+      "summarization": "8.3:1",
+      "structured": "7.1:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "7.5:1"
+    },
+    "top_sources": [
+      "BuyZivo",
+      "GHOSTEK Blog",
+      "Instagram",
+      "9to5Mac",
+      "TikTok Discover",
+      "Rolling Stone",
+      "Alibaba Buying Guide",
+      "Reddit r/askcarguys"
+    ]
+  },
+  {
+    "round_id": "R037",
+    "keyword": "Reddit best value electronics Amazon 2026 under $50",
+    "keyword_cn": "",
+    "mcp_source": "Tavily",
+    "response_time_ms": 1586,
+    "results_count": 10,
+    "raw_chars": 11000,
+    "raw_tokens": 2750,
+    "compression_ratios": {
+      "summarization": "6.9:1",
+      "structured": "5.8:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "6.1:1"
+    },
+    "top_sources": [
+      "Reddit (r/gadgets)",
+      "Reddit (r/BuyItForLife)",
+      "Reddit (r/AskReddit)",
+      "Reddit (r/Frugal)",
+      "Reddit (r/minimalism)",
+      "Lifehacker",
+      "ABC7 New York",
+      "PCMag",
+      "YouTube"
+    ]
+  },
+  {
+    "round_id": "R038",
+    "keyword": "what is selling well on Amazon US electronics 2026 trending categories",
+    "keyword_cn": "",
+    "mcp_source": "Tavily",
+    "response_time_ms": 2623,
+    "results_count": 10,
+    "raw_chars": 13000,
+    "raw_tokens": 3250,
+    "compression_ratios": {
+      "summarization": "7.2:1",
+      "structured": "6.5:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "6.8:1"
+    },
+    "top_sources": [
+      "MegaFicus",
+      "CJ Dropshipping",
+      "SellerSprite",
+      "Printify",
+      "Glimpse",
+      "Amazon Seller Blog",
+      "YouTube",
+      "BestProducts.com",
+      "NY Post"
+    ]
+  },
+  {
+    "round_id": "R039",
+    "keyword": "TikTok Amazon finds electronics 2026 US viral best seller",
+    "keyword_cn": "",
+    "mcp_source": "Tavily",
+    "response_time_ms": 1581,
+    "results_count": 10,
+    "raw_chars": 13500,
+    "raw_tokens": 3375,
+    "compression_ratios": {
+      "summarization": "7.1:1",
+      "structured": "6.4:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "6.8:1"
+    },
+    "top_sources": [
+      "LinkedIn",
+      "USA Trends",
+      "Benable",
+      "YouTube",
+      "TikTok",
+      "NY Post",
+      "CJ Dropshipping",
+      "Amazon Creator Page"
+    ]
+  },
+  {
+    "round_id": "R040",
+    "keyword": "Amazon electronics with most reviews 2026 best seller ranking",
+    "keyword_cn": "",
+    "mcp_source": "Tavily",
+    "response_time_ms": 4817,
+    "results_count": 10,
+    "raw_chars": 32000,
+    "raw_tokens": 8000,
+    "compression_ratios": {
+      "summarization": "17.8:1",
+      "structured": "15.2:1",
+      "truncation_30pct": "3.3:1",
+      "hybrid": "14.5:1"
+    },
+    "top_sources": [
+      "ASInsight",
+      "Alibaba Electronics",
+      "Top7.hr",
+      "BGR",
+      "Amazon New Releases",
+      "AMZScout",
+      "Full-Time FBA",
+      "YouTube"
+    ]
+  }
+]

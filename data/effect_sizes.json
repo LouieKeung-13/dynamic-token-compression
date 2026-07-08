@@ -1,0 +1,44 @@
+[
+  {
+    "comparison": "Summarization vs Structured",
+    "paired_d": -0.15810648881072334,
+    "paired_ci": [
+      -2.1316010050316576,
+      1.815388027410211
+    ],
+    "independent_d": -0.10357325602841141,
+    "independent_ci": [
+      -1.6458845632262553,
+      1.4387380511694323
+    ],
+    "interpretation": "negligible"
+  },
+  {
+    "comparison": "Summarization vs Hybrid",
+    "paired_d": 1.8406084887073286,
+    "paired_ci": [
+      -0.16408336907773458,
+      3.845300346492392
+    ],
+    "independent_d": 0.8552737722165509,
+    "independent_ci": [
+      -0.32464345798787564,
+      2.0351910024209774
+    ],
+    "interpretation": "large"
+  },
+  {
+    "comparison": "Structured vs Hybrid",
+    "paired_d": 1.1451042568734244,
+    "paired_ci": [
+      -0.8704056519754111,
+      3.1606141657222597
+    ],
+    "independent_d": 0.8523310291328619,
+    "independent_ci": [
+      -0.5190779942666046,
+      2.223740052532328
+    ],
+    "interpretation": "large"
+  }
+]

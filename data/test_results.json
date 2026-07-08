@@ -1,0 +1,118 @@
+{
+  "passed": 22,
+  "failed": 0,
+  "total": 22,
+  "all_passed": true,
+  "tests": [
+    {
+      "name": "keywords_master_list.md exists",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "All 40 PS files exist",
+      "status": "PASS",
+      "details": "40/40 found"
+    },
+    {
+      "name": "All 40 Tavily files exist",
+      "status": "PASS",
+      "details": "40/40 found"
+    },
+    {
+      "name": "All report files exist",
+      "status": "PASS",
+      "details": "4/4 found"
+    },
+    {
+      "name": "all_rounds_merged.json is valid JSON",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Record count is reasonable (76-80)",
+      "status": "PASS",
+      "details": "Got 78 records"
+    },
+    {
+      "name": "All records have required fields",
+      "status": "PASS",
+      "details": "0 missing fields"
+    },
+    {
+      "name": "All compression ratios are populated",
+      "status": "PASS",
+      "details": "0 missing ratios"
+    },
+    {
+      "name": "Round IDs are sequential (R001-R040)",
+      "status": "PASS",
+      "details": "Found 40 unique rounds"
+    },
+    {
+      "name": "All compression ratios are positive",
+      "status": "PASS",
+      "details": "0 negative ratios"
+    },
+    {
+      "name": "Truncation ratio is consistent (~3.3:1)",
+      "status": "PASS",
+      "details": "Range: 3.3-3.3"
+    },
+    {
+      "name": "Structured avg > Hybrid avg",
+      "status": "PASS",
+      "details": "Structured=14.8, Hybrid=11.1"
+    },
+    {
+      "name": "Summarization and Structured are close",
+      "status": "PASS",
+      "details": "Difference=0.5"
+    },
+    {
+      "name": "Master list mentions 40 keywords",
+      "status": "PASS",
+      "details": "Checking content..."
+    },
+    {
+      "name": "Master list has status table",
+      "status": "PASS",
+      "details": "Checking table..."
+    },
+    {
+      "name": "Master list has progress summary",
+      "status": "PASS",
+      "details": "Checking summary..."
+    },
+    {
+      "name": "All 40 keywords in master list",
+      "status": "PASS",
+      "details": "40/40 found"
+    },
+    {
+      "name": "statistical_results.json is valid JSON",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Statistical results have all strategies",
+      "status": "PASS",
+      "details": "Keys: ['Summarization', 'Structured', 'Hybrid', 'Response Time (ms)', 'Raw Chars', 'Raw Tokens']"
+    },
+    {
+      "name": "cross_validation.json is valid JSON",
+      "status": "PASS",
+      "details": ""
+    },
+    {
+      "name": "Cross-validation has fold results",
+      "status": "PASS",
+      "details": "Keys: ['fold_results', 'overall', 'fold_results_10']"
+    },
+    {
+      "name": "sensitivity_analysis.json is valid JSON",
+      "status": "PASS",
+      "details": ""
+    }
+  ]
+}

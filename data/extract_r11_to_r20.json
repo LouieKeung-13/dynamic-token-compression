@@ -1,0 +1,322 @@
+[
+  {
+    "round_id": "R011",
+    "keyword": "robot vacuum self emptying lidar mapping budget 2026",
+    "mcp_source": "PS",
+    "response_time_ms": 3065,
+    "results_count": 8,
+    "raw_chars": 4184,
+    "raw_tokens": 1046,
+    "compression_ratios": {
+      "summarization": "~2.3:1",
+      "structured": "~3.5:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~2.8:1"
+    },
+    "top_sources": ["Vacuum Wars", "RTINGS.com", "YouTube (Vacuum Wars)", "PCMag", "Layer3 Labs", "Amazon", "Mashable", "Reddit"]
+  },
+  {
+    "round_id": "R012",
+    "keyword": "best budget robot vacuum 2026 US under $300",
+    "mcp_source": "PS",
+    "response_time_ms": 1766,
+    "results_count": 8,
+    "raw_chars": 20000,
+    "raw_tokens": 5000,
+    "compression_ratios": {
+      "summarization": "~15.4:1",
+      "structured": "~13.3:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~11.8:1"
+    },
+    "top_sources": ["PCMag", "RTINGS", "YouTube (Vacuum Wars, Just A Dad, Vacuum Nerds)", "Engadget", "Consumer Reports", "Wirecutter", "Reddit"]
+  },
+  {
+    "round_id": "R013",
+    "keyword": "wireless earbuds with most 5 star reviews Amazon 2026 under $50",
+    "mcp_source": "PS",
+    "response_time_ms": 3418,
+    "results_count": 8,
+    "raw_chars": 18500,
+    "raw_tokens": 4625,
+    "compression_ratios": {
+      "summarization": "~15.4:1",
+      "structured": "~13.2:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~11.6:1"
+    },
+    "top_sources": ["Scarbir", "RTINGS", "Amazon Best Sellers", "TechGearLab", "Forbes Vetted", "PCMag", "Quora", "Amazon Category Page"]
+  },
+  {
+    "round_id": "R014",
+    "keyword": "best rated smart speaker Amazon 2026 customer reviews 4.5 stars",
+    "mcp_source": "PS",
+    "response_time_ms": 3528,
+    "results_count": 9,
+    "raw_chars": 22000,
+    "raw_tokens": 5500,
+    "compression_ratios": {
+      "summarization": "~14.7:1",
+      "structured": "~12.2:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~11.0:1"
+    },
+    "top_sources": ["Reviewed", "Wirecutter (NYT)", "YouTube (Tech Spurt)", "Wired", "RTINGS", "Amazon Best Sellers", "CNET", "The Ambient", "Best Buy"]
+  },
+  {
+    "round_id": "R015",
+    "keyword": "common complaints portable power bank Amazon 2026 battery swelling overheat",
+    "mcp_source": "PS",
+    "response_time_ms": 1785,
+    "results_count": 10,
+    "raw_chars": 32000,
+    "raw_tokens": 8000,
+    "compression_ratios": {
+      "summarization": "~17.8:1",
+      "structured": "~14.5:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~12.8:1"
+    },
+    "top_sources": ["WagnerReese", "INIU", "Mokin", "Voltacharger", "Anker", "Reddit", "UGREEN", "Facebook", "Quora", "Instagram"]
+  },
+  {
+    "round_id": "R016",
+    "keyword": "most returned phone cases Amazon 2026 yellowing peeling quality issues",
+    "mcp_source": "PS",
+    "response_time_ms": 2345,
+    "results_count": 10,
+    "raw_chars": 24800,
+    "raw_tokens": 6200,
+    "compression_ratios": {
+      "summarization": "~16.5:1",
+      "structured": "~13.8:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~12.4:1"
+    },
+    "top_sources": ["Smartish", "Amazon Best Sellers", "Supcase", "ZAGG", "Reddit", "TikTok", "知乎", "赛盈学院", "雨果网", "跨境眼"]
+  },
+  {
+    "round_id": "R017",
+    "keyword": "robot vacuum after 6 months real owner reviews Amazon 2026 durability",
+    "mcp_source": "PS",
+    "response_time_ms": 3766,
+    "results_count": 10,
+    "raw_chars": 28000,
+    "raw_tokens": 7000,
+    "compression_ratios": {
+      "summarization": "~18.7:1",
+      "structured": "~12.7:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~11.2:1"
+    },
+    "top_sources": ["YouTube (JustADadApproved)", "CNET", "Good Housekeeping", "The Spruce", "TikTok", "Vacuum Wars", "Amazon Best Sellers", "Vacuum Nerds", "Amazon Live"]
+  },
+  {
+    "round_id": "R018",
+    "keyword": "smart lock installation difficulty user reviews Amazon 2026 DIY",
+    "mcp_source": "PS",
+    "response_time_ms": 3418,
+    "results_count": 10,
+    "raw_chars": 25000,
+    "raw_tokens": 6250,
+    "compression_ratios": {
+      "summarization": "~15.6:1",
+      "structured": "~16.7:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~13.9:1"
+    },
+    "top_sources": ["SmartEye", "SafeHome", "Wirecutter", "PCMag", "WIRED", "CNET", "BobVila", "Amazon"]
+  },
+  {
+    "round_id": "R019",
+    "keyword": "best air fryer brand rated by Amazon customers 2026 top rated",
+    "mcp_source": "PS",
+    "response_time_ms": 1016,
+    "results_count": 5,
+    "raw_chars": 14000,
+    "raw_tokens": 3500,
+    "compression_ratios": {
+      "summarization": "~14:1",
+      "structured": "~11.7:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~9.3:1"
+    },
+    "top_sources": ["BBC Good Food", "TODAY Shop", "YouTube (Smart Home)", "YouTube (Unbox Daily)", "Serious Eats"]
+  },
+  {
+    "round_id": "R020",
+    "keyword": "smartwatch battery life real user reviews Amazon 2026 lasts how long",
+    "mcp_source": "PS",
+    "response_time_ms": 1785,
+    "results_count": 8,
+    "raw_chars": 22000,
+    "raw_tokens": 5500,
+    "compression_ratios": {
+      "summarization": "~15.7:1",
+      "structured": "~16.9:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~12.9:1"
+    },
+    "top_sources": ["YouTube", "WIRED", "PCMag", "CNET", "Reviewed", "Wareable", "Twitter/X", "Facebook"]
+  },
+  {
+    "round_id": "R011",
+    "keyword": "smart thermostat energy savings real data 2026 Nest vs Ecobee",
+    "mcp_source": "Tavily",
+    "response_time_ms": 3012,
+    "results_count": 10,
+    "raw_chars": 28000,
+    "raw_tokens": 7000,
+    "compression_ratios": {
+      "summarization": "~15.6:1",
+      "structured": "~14:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~12.2:1"
+    },
+    "top_sources": ["CNET", "PCMag", "Energy.gov", "TechRadar", "The Verge", "Tom's Guide", "Reddit"]
+  },
+  {
+    "round_id": "R012",
+    "keyword": "best budget robot vacuum 2026 US under $300",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6475,
+    "results_count": 10,
+    "raw_chars": 35000,
+    "raw_tokens": 8750,
+    "compression_ratios": {
+      "summarization": "~17.5:1",
+      "structured": "~16.7:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~14.6:1"
+    },
+    "top_sources": ["Vacuum Wars", "PCMag", "CNET", "Engadget", "The Verge", "YouTube", "Consumer Reports", "TechRadar", "Tom's Guide", "Reddit"]
+  },
+  {
+    "round_id": "R013",
+    "keyword": "wireless earbuds with most 5 star reviews Amazon 2026 under $50",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6540,
+    "results_count": 10,
+    "raw_chars": 35000,
+    "raw_tokens": 8750,
+    "compression_ratios": {
+      "summarization": "~17.5:1",
+      "structured": "~15.9:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~14.0:1"
+    },
+    "top_sources": ["YouTube (Picky Audio, multiple reviewers)", "Scarbir", "SoundGuys", "PCMag", "RTINGS", "TechGearLab", "Forbes Vetted", "Amazon"]
+  },
+  {
+    "round_id": "R014",
+    "keyword": "best rated smart speaker Amazon 2026 customer reviews 4.5 stars",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6028,
+    "results_count": 10,
+    "raw_chars": 42000,
+    "raw_tokens": 10500,
+    "compression_ratios": {
+      "summarization": "~16.8:1",
+      "structured": "~15.0:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~14.0:1"
+    },
+    "top_sources": ["PCMag (US+UK)", "Wired", "CNET", "Amazon Best Sellers", "YouTube", "RTINGS", "TechTeller", "OFweek", "雨果网/我爱音频网/易仓ERP"]
+  },
+  {
+    "round_id": "R015",
+    "keyword": "common complaints portable power bank Amazon 2026 battery swelling overheat",
+    "mcp_source": "Tavily",
+    "response_time_ms": 2778,
+    "results_count": 8,
+    "raw_chars": 4284,
+    "raw_tokens": 1071,
+    "compression_ratios": {
+      "summarization": "~2.4:1",
+      "structured": "~3.6:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~2.9:1"
+    },
+    "top_sources": ["scurbir.com", "rtings.com", "amazon.com", "techgearlab.com", "pcmag.com", "forbes.com", "quora.com"]
+  },
+  {
+    "round_id": "R016",
+    "keyword": "most returned phone cases Amazon 2026 yellowing peeling quality issues",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6512,
+    "results_count": 10,
+    "raw_chars": 42000,
+    "raw_tokens": 10500,
+    "compression_ratios": {
+      "summarization": "~16.8:1",
+      "structured": "~15.0:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~13.1:1"
+    },
+    "top_sources": ["CaseBrands", "CNET", "Spinchill", "Smartish", "Benks", "Amazon Best Sellers", "TechGearLab", "YouTube (MRP)", "Amazon Basic Cases", "Zagg"]
+  },
+  {
+    "round_id": "R017",
+    "keyword": "robot vacuum after 6 months real owner reviews Amazon 2026 durability",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6418,
+    "results_count": 10,
+    "raw_chars": 42000,
+    "raw_tokens": 10500,
+    "compression_ratios": {
+      "summarization": "~16.8:1",
+      "structured": "~15.0:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~13.1:1"
+    },
+    "top_sources": ["YouTube (Vacuum Nerds)", "Vacuum Wars (vacuumwars.com)", "ClinicAdvisor", "WIRED", "Mashable", "PCMag", "Vacuum Wars (budget guides)"]
+  },
+  {
+    "round_id": "R018",
+    "keyword": "smart lock installation difficulty user reviews Amazon 2026 DIY",
+    "mcp_source": "Tavily",
+    "response_time_ms": 6794,
+    "results_count": 9,
+    "raw_chars": 28000,
+    "raw_tokens": 7000,
+    "compression_ratios": {
+      "summarization": "~16.5:1",
+      "structured": "~17.5:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~13.3:1"
+    },
+    "top_sources": ["SmartEye", "SafeHome", "CNET", "WIRED", "PCMag", "Wirecutter", "BobVila", "Security.org", "Amazon"]
+  },
+  {
+    "round_id": "R019",
+    "keyword": "best air fryer brand rated by Amazon customers 2026 top rated",
+    "mcp_source": "Tavily",
+    "response_time_ms": 2095,
+    "results_count": 9,
+    "raw_chars": 5500,
+    "raw_tokens": 1375,
+    "compression_ratios": {
+      "summarization": "~3:1",
+      "structured": "~3.4:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~3.7:1"
+    },
+    "top_sources": ["YouTube (3)", "Amazon (2)", "Mashable", "NYT Wirecutter", "Vacuum Wars", "Reddit"]
+  },
+  {
+    "round_id": "R020",
+    "keyword": "smartwatch battery life real user reviews Amazon 2026 lasts how long",
+    "mcp_source": "Tavily",
+    "response_time_ms": 4555,
+    "results_count": 10,
+    "raw_chars": 26000,
+    "raw_tokens": 6500,
+    "compression_ratios": {
+      "summarization": "~16.3:1",
+      "structured": "~17.3:1",
+      "truncation": "~3.3:1",
+      "hybrid": "~13.0:1"
+    },
+    "top_sources": ["YouTube", "WIRED", "PCMag", "CNET", "Wareable", "Reviewed", "Amazon (Best Sellers)", "Amazon (product page)", "Good Housekeeping", "Smartwatchbanden"]
+  }
+]

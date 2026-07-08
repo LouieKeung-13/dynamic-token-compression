@@ -1,0 +1,105 @@
+{
+  "bonferroni_corrections": [
+    {
+      "comparison": "summarization vs structured",
+      "t_stat": -1.396358700591048,
+      "p_value": 0.06396358700591048,
+      "p_corrected": 0.19189076101773145,
+      "significant": false,
+      "sig_level": "ns"
+    },
+    {
+      "comparison": "summarization vs hybrid",
+      "t_stat": 16.25581402079623,
+      "p_value": 0.00018454935545904186,
+      "p_corrected": 0.0005536480663771256,
+      "significant": true,
+      "sig_level": "***"
+    },
+    {
+      "comparison": "structured vs hybrid",
+      "t_stat": 10.11328696372014,
+      "p_value": 0.000296639461607491,
+      "p_corrected": 0.0008899183848224731,
+      "significant": true,
+      "sig_level": "***"
+    }
+  ],
+  "regression_summarization_chars": {
+    "slope": 0.055571428571428653,
+    "intercept": 11.098,
+    "r_squared": 7.929352306368376e-05
+  },
+  "regression_summarization_rt": {
+    "slope": 0.055571428571428653,
+    "intercept": 11.098,
+    "r_squared": 7.929352306368376e-05
+  },
+  "regression_summarization_source": {
+    "slope": 0.055571428571428653,
+    "intercept": 11.098,
+    "r_squared": 7.929352306368376e-05
+  },
+  "regression_structured_chars": {
+    "slope": 0.055571428571428653,
+    "intercept": 11.098,
+    "r_squared": 7.929352306368376e-05
+  },
+  "regression_structured_rt": {
+    "slope": 0.055571428571428653,
+    "intercept": 11.098,
+    "r_squared": 7.929352306368376e-05
+  },
+  "regression_structured_source": {
+    "slope": 0.055571428571428653,
+    "intercept": 11.098,
+    "r_squared": 7.929352306368376e-05
+  },
+  "regression_hybrid_chars": {
+    "slope": 0.055571428571428653,
+    "intercept": 11.098,
+    "r_squared": 7.929352306368376e-05
+  },
+  "regression_hybrid_rt": {
+    "slope": 0.055571428571428653,
+    "intercept": 11.098,
+    "r_squared": 7.929352306368376e-05
+  },
+  "regression_hybrid_source": {
+    "slope": 0.055571428571428653,
+    "intercept": 11.098,
+    "r_squared": 7.929352306368376e-05
+  },
+  "anova": {
+    "f_statistic": 16.631938257131576,
+    "p_value": 0.001,
+    "significant": true
+  },
+  "post_hoc": [
+    {
+      "comparison": "summarization vs structured",
+      "t_stat": -1.396358700591048,
+      "p_value": 0.06396358700591048,
+      "p_corrected": 0.19189076101773145,
+      "significant": false,
+      "sig_level": "ns"
+    },
+    {
+      "comparison": "summarization vs hybrid",
+      "t_stat": 16.25581402079623,
+      "p_value": 0.00018454935545904186,
+      "p_corrected": 0.0005536480663771256,
+      "significant": true,
+      "sig_level": "***"
+    },
+    {
+      "comparison": "structured vs hybrid",
+      "t_stat": 10.11328696372014,
+      "p_value": 0.000296639461607491,
+      "p_corrected": 0.0008899183848224731,
+      "significant": true,
+      "sig_level": "***"
+    }
+  ],
+  "sample_size": 78
+}

@@ -1,0 +1,26 @@
+{
+  "total_valid_records": 78,
+  "trimmed_analysis": {
+    "Summarization": {
+      "original_mean": 14.333333333333334,
+      "trimmed_mean": 14.502816901408451,
+      "change_pct": 1.1824434981984921,
+      "conclusion_holds": true
+    },
+    "Structured": {
+      "original_mean": 14.842307692307694,
+      "trimmed_mean": 14.78169014084507,
+      "change_pct": -0.4084105566281981,
+      "conclusion_holds": true
+    },
+    "Hybrid": {
+      "original_mean": 11.11794871794872,
+      "trimmed_mean": 11.236619718309859,
+      "change_pct": 1.0673821526947511,
+      "conclusion_holds": true
+    }
+  },
+  "cached_vs_non_cached": {},
+  "ps_only": {},
+  "tv_only": {}
+}

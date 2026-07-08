@@ -1,0 +1,1448 @@
+﻿[
+    {
+        "round_id":  "R001",
+        "keyword":  "best wireless earbuds noise cancelling under $100 US 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1064,
+        "results_count":  10,
+        "raw_chars":  11800,
+        "raw_tokens":  2950,
+        "compression_ratios":  {
+                                   "summarization":  "10.7:1",
+                                   "structured":  "8.4:1",
+                                   "truncation":  "7.9:1",
+                                   "hybrid":  "7.4:1"
+                               },
+        "top_sources":  [
+                            "ComplyFoam",
+                            "HeadphonesAddict",
+                            "Scabir",
+                            "YouTube",
+                            "Wantek",
+                            "CNET",
+                            "PCMag",
+                            "TechRadar"
+                        ]
+    },
+    {
+        "round_id":  "R002",
+        "keyword":  "smart plug with energy monitoring Alexa compatible best rated",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  2254,
+        "results_count":  6,
+        "raw_chars":  15000,
+        "raw_tokens":  3750,
+        "compression_ratios":  {
+                                   "summarization":  "12.5:1",
+                                   "structured":  "10:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "8.3:1"
+                               },
+        "top_sources":  [
+                            "CNET",
+                            "Wirecutter",
+                            "YouTube",
+                            "Amazon",
+                            "PCMag",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R003",
+        "keyword":  "USB C fast charger block 65W GaN multi port 2026 review",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1650,
+        "results_count":  9,
+        "raw_chars":  22000,
+        "raw_tokens":  5500,
+        "compression_ratios":  {
+                                   "summarization":  "15.7:1",
+                                   "structured":  "13.8:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "11.0:1"
+                               },
+        "top_sources":  [
+                            "ZDNET",
+                            "Newegg",
+                            "YouTube",
+                            "Amazon",
+                            "Walmart",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R004",
+        "keyword":  "robot vacuum self emptying lidar mapping budget 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1732,
+        "results_count":  8,
+        "raw_chars":  15000,
+        "raw_tokens":  3750,
+        "compression_ratios":  {
+                                   "summarization":  "18.8:1",
+                                   "structured":  "15:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "12.5:1"
+                               },
+        "top_sources":  [
+                            "Dreame",
+                            "YouTube",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R005",
+        "keyword":  "best smart home devices 2026 US under $50",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  2152,
+        "results_count":  7,
+        "raw_chars":  16000,
+        "raw_tokens":  4000,
+        "compression_ratios":  {
+                                   "summarization":  "16:1",
+                                   "structured":  "13.3:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "11.4:1"
+                               },
+        "top_sources":  [
+                            "PCMag",
+                            "TechRadar",
+                            "Tom\u0027s Guide",
+                            "CNET",
+                            "Wirecutter",
+                            "Amazon",
+                            "YouTube"
+                        ]
+    },
+    {
+        "round_id":  "R006",
+        "keyword":  "top selling electronics accessories Amazon US June 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1926,
+        "results_count":  8,
+        "raw_chars":  18000,
+        "raw_tokens":  4500,
+        "compression_ratios":  {
+                                   "summarization":  "15:1",
+                                   "structured":  "12:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10:1"
+                               },
+        "top_sources":  [
+                            "PCMag",
+                            "Tom\u0027s Guide",
+                            "Wirecutter",
+                            "CNET",
+                            "YouTube"
+                        ]
+    },
+    {
+        "round_id":  "R007",
+        "keyword":  "Matter protocol smart home devices compatibility guide 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1895,
+        "results_count":  8,
+        "raw_chars":  18000,
+        "raw_tokens":  4500,
+        "compression_ratios":  {
+                                   "summarization":  "13.8:1",
+                                   "structured":  "12:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10:1"
+                               },
+        "top_sources":  [
+                            "TH Theater",
+                            "YMH",
+                            "Aqara",
+                            "Matter Alpha",
+                            "CSA Alliance",
+                            "matter-smarthome.de",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R008",
+        "keyword":  "smart lighting system WiFi vs Zigbee which is better",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1936,
+        "results_count":  8,
+        "raw_chars":  16000,
+        "raw_tokens":  4000,
+        "compression_ratios":  {
+                                   "summarization":  "14.5:1",
+                                   "structured":  "12.3:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10:1"
+                               },
+        "top_sources":  [
+                            "Homey Blog",
+                            "Reddit",
+                            "MOES",
+                            "Hubitat Community",
+                            "SmartThings Community",
+                            "SuperBrightLEDs",
+                            "YouTube"
+                        ]
+    },
+    {
+        "round_id":  "R009",
+        "keyword":  "Anker vs Belkin GaN charger comparison 2026 specs",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  2387,
+        "results_count":  10,
+        "raw_chars":  18000,
+        "raw_tokens":  4500,
+        "compression_ratios":  {
+                                   "summarization":  "15:1",
+                                   "structured":  "12.9:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10.6:1"
+                               },
+        "top_sources":  [
+                            "AOL",
+                            "Popular Mechanics",
+                            "Belkin Blog",
+                            "B\u0026H Photo",
+                            "Reddit",
+                            "Reviews.org",
+                            "YouTube",
+                            "TikTok"
+                        ]
+    },
+    {
+        "round_id":  "R010",
+        "keyword":  "Ring vs Arlo vs Eufy security camera subscription cost 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1899,
+        "results_count":  10,
+        "raw_chars":  18000,
+        "raw_tokens":  4500,
+        "compression_ratios":  {
+                                   "summarization":  "13.8:1",
+                                   "structured":  "12:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10:1"
+                               },
+        "top_sources":  [
+                            "CCTV Info",
+                            "YouTube",
+                            "Security.org",
+                            "SIPKO Security",
+                            "CompareSecurity NZ",
+                            "US News",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R001",
+        "keyword":  "best wireless earbuds noise cancelling under $100 US 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3376,
+        "results_count":  10,
+        "raw_chars":  12500,
+        "raw_tokens":  3125,
+        "compression_ratios":  {
+                                   "summarization":  "11.4:1",
+                                   "structured":  "8.9:1",
+                                   "truncation":  "8.3:1",
+                                   "hybrid":  "7.8:1"
+                               },
+        "top_sources":  [
+                            "ComplyFoam",
+                            "HeadphonesAddict",
+                            "Scabir",
+                            "YouTube",
+                            "Wantek",
+                            "CNET",
+                            "PCMag",
+                            "TechRadar"
+                        ]
+    },
+    {
+        "round_id":  "R002",
+        "keyword":  "smart plug with energy monitoring Alexa compatible best rated",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  4534,
+        "results_count":  10,
+        "raw_chars":  40000,
+        "raw_tokens":  10000,
+        "compression_ratios":  {
+                                   "summarization":  "20:1",
+                                   "structured":  "16:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "13:1"
+                               },
+        "top_sources":  [
+                            "Amazon",
+                            "Wirecutter",
+                            "Emporia",
+                            "Engadget",
+                            "CNET",
+                            "PCMag",
+                            "SmartHomeScene",
+                            "DeviceHaven",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R003",
+        "keyword":  "USB C fast charger block 65W GaN multi port 2026 review",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3310,
+        "results_count":  10,
+        "raw_chars":  35000,
+        "raw_tokens":  8750,
+        "compression_ratios":  {
+                                   "summarization":  "19.4:1",
+                                   "structured":  "15.9:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "13.5:1"
+                               },
+        "top_sources":  [
+                            "ZDNET",
+                            "Android Authority",
+                            "SmartGearOutlet",
+                            "YouTube",
+                            "Engadget",
+                            "TechGearLab",
+                            "Amazon",
+                            "Tom\u0027s Hardware",
+                            "CNN Underscored",
+                            "Walmart"
+                        ]
+    },
+    {
+        "round_id":  "R004",
+        "keyword":  "robot vacuum self emptying lidar mapping budget 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  5227,
+        "results_count":  10,
+        "raw_chars":  45000,
+        "raw_tokens":  11250,
+        "compression_ratios":  {
+                                   "summarization":  "22.5:1",
+                                   "structured":  "18:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "16:1"
+                               },
+        "top_sources":  [
+                            "Vacuum Wars",
+                            "PCMag",
+                            "CNET",
+                            "The Verge",
+                            "Dreame",
+                            "Mashable"
+                        ]
+    },
+    {
+        "round_id":  "R005",
+        "keyword":  "best smart home devices 2026 US under $50",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  1835,
+        "results_count":  10,
+        "raw_chars":  28000,
+        "raw_tokens":  7000,
+        "compression_ratios":  {
+                                   "summarization":  "17.5:1",
+                                   "structured":  "15.6:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "14:1"
+                               },
+        "top_sources":  [
+                            "The-Gadgeteer",
+                            "PCMag",
+                            "SafeWise",
+                            "Forbes Vetted",
+                            "CNET",
+                            "PCWorld"
+                        ]
+    },
+    {
+        "round_id":  "R006",
+        "keyword":  "top selling electronics accessories Amazon US June 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3174,
+        "results_count":  10,
+        "raw_chars":  32000,
+        "raw_tokens":  8000,
+        "compression_ratios":  {
+                                   "summarization":  "17.8:1",
+                                   "structured":  "14.5:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "12.8:1"
+                               },
+        "top_sources":  [
+                            "Amazon",
+                            "YouTube",
+                            "Walmart",
+                            "Reddit",
+                            "PCMag",
+                            "CNET",
+                            "Engadget",
+                            "The Verge"
+                        ]
+    },
+    {
+        "round_id":  "R007",
+        "keyword":  "Matter protocol smart home devices compatibility guide 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  2897,
+        "results_count":  10,
+        "raw_chars":  35000,
+        "raw_tokens":  8750,
+        "compression_ratios":  {
+                                   "summarization":  "15.9:1",
+                                   "structured":  "14:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "12.5:1"
+                               },
+        "top_sources":  [
+                            "TH Theater",
+                            "Aqara",
+                            "CSA Alliance",
+                            "YMH",
+                            "DataWire Solutions",
+                            "Security.org",
+                            "matter-smarthome.de",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R008",
+        "keyword":  "smart lighting system WiFi vs Zigbee which is better",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3017,
+        "results_count":  10,
+        "raw_chars":  30000,
+        "raw_tokens":  7500,
+        "compression_ratios":  {
+                                   "summarization":  "15:1",
+                                   "structured":  "14.3:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "12:1"
+                               },
+        "top_sources":  [
+                            "The Smart Home Hook Up",
+                            "Smart Home Perfected",
+                            "Reddit",
+                            "CNET",
+                            "The Verge",
+                            "PCMag",
+                            "How-To Geek"
+                        ]
+    },
+    {
+        "round_id":  "R009",
+        "keyword":  "Anker vs Belkin GaN charger comparison 2026 specs",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3170,
+        "results_count":  10,
+        "raw_chars":  35000,
+        "raw_tokens":  8750,
+        "compression_ratios":  {
+                                   "summarization":  "19.4:1",
+                                   "structured":  "17.5:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "15.2:1"
+                               },
+        "top_sources":  [
+                            "Tom\u0027s Guide",
+                            "CNET",
+                            "PCMag",
+                            "Android Authority",
+                            "TechRadar",
+                            "Reddit",
+                            "YouTube"
+                        ]
+    },
+    {
+        "round_id":  "R010",
+        "keyword":  "best USB C to USB C cable 100W fast charging braided 6ft 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  2901,
+        "results_count":  9,
+        "raw_chars":  4200,
+        "raw_tokens":  1050,
+        "compression_ratios":  {
+                                   "summarization":  "2.3:1",
+                                   "structured":  "3.5:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "2.8:1"
+                               },
+        "top_sources":  [
+                            "smartgearoutlet.com",
+                            "youtube.com",
+                            "pickbest.co.uk",
+                            "anker.com",
+                            "amazon.com",
+                            "pcworld.com",
+                            "joybuy.co.uk",
+                            "reddit.com",
+                            "nytimes.com"
+                        ]
+    },
+    {
+        "round_id":  "R001",
+        "keyword":  "best wireless earbuds noise cancelling under $100 US 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1064,
+        "results_count":  10,
+        "raw_chars":  11800,
+        "raw_tokens":  2950,
+        "compression_ratios":  {
+                                   "summarization":  "10.7:1",
+                                   "structured":  "8.4:1",
+                                   "truncation":  "7.9:1",
+                                   "hybrid":  "7.4:1"
+                               },
+        "top_sources":  [
+                            "ComplyFoam",
+                            "HeadphonesAddict",
+                            "Scabir",
+                            "YouTube",
+                            "Wantek",
+                            "CNET",
+                            "PCMag",
+                            "TechRadar"
+                        ]
+    },
+    {
+        "round_id":  "R002",
+        "keyword":  "smart plug with energy monitoring Alexa compatible best rated",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  2254,
+        "results_count":  6,
+        "raw_chars":  15000,
+        "raw_tokens":  3750,
+        "compression_ratios":  {
+                                   "summarization":  "12.5:1",
+                                   "structured":  "10:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "8.3:1"
+                               },
+        "top_sources":  [
+                            "CNET",
+                            "Wirecutter",
+                            "YouTube",
+                            "Amazon",
+                            "PCMag",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R003",
+        "keyword":  "USB C fast charger block 65W GaN multi port 2026 review",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1650,
+        "results_count":  9,
+        "raw_chars":  22000,
+        "raw_tokens":  5500,
+        "compression_ratios":  {
+                                   "summarization":  "15.7:1",
+                                   "structured":  "13.8:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "11.0:1"
+                               },
+        "top_sources":  [
+                            "ZDNET",
+                            "Newegg",
+                            "YouTube",
+                            "Amazon",
+                            "Walmart",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R004",
+        "keyword":  "robot vacuum self emptying lidar mapping budget 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1732,
+        "results_count":  8,
+        "raw_chars":  15000,
+        "raw_tokens":  3750,
+        "compression_ratios":  {
+                                   "summarization":  "18.8:1",
+                                   "structured":  "15:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "12.5:1"
+                               },
+        "top_sources":  [
+                            "Dreame",
+                            "YouTube",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R005",
+        "keyword":  "best smart home devices 2026 US under $50",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  2152,
+        "results_count":  7,
+        "raw_chars":  16000,
+        "raw_tokens":  4000,
+        "compression_ratios":  {
+                                   "summarization":  "16:1",
+                                   "structured":  "13.3:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "11.4:1"
+                               },
+        "top_sources":  [
+                            "PCMag",
+                            "TechRadar",
+                            "Tom\u0027s Guide",
+                            "CNET",
+                            "Wirecutter",
+                            "Amazon",
+                            "YouTube"
+                        ]
+    },
+    {
+        "round_id":  "R006",
+        "keyword":  "top selling electronics accessories Amazon US June 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1926,
+        "results_count":  8,
+        "raw_chars":  18000,
+        "raw_tokens":  4500,
+        "compression_ratios":  {
+                                   "summarization":  "15:1",
+                                   "structured":  "12:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10:1"
+                               },
+        "top_sources":  [
+                            "PCMag",
+                            "Tom\u0027s Guide",
+                            "Wirecutter",
+                            "CNET",
+                            "YouTube"
+                        ]
+    },
+    {
+        "round_id":  "R007",
+        "keyword":  "Matter protocol smart home devices compatibility guide 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1895,
+        "results_count":  8,
+        "raw_chars":  18000,
+        "raw_tokens":  4500,
+        "compression_ratios":  {
+                                   "summarization":  "13.8:1",
+                                   "structured":  "12:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10:1"
+                               },
+        "top_sources":  [
+                            "TH Theater",
+                            "YMH",
+                            "Aqara",
+                            "Matter Alpha",
+                            "CSA Alliance",
+                            "matter-smarthome.de",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R008",
+        "keyword":  "smart lighting system WiFi vs Zigbee which is better",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1936,
+        "results_count":  8,
+        "raw_chars":  16000,
+        "raw_tokens":  4000,
+        "compression_ratios":  {
+                                   "summarization":  "14.5:1",
+                                   "structured":  "12.3:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10:1"
+                               },
+        "top_sources":  [
+                            "Homey Blog",
+                            "Reddit",
+                            "MOES",
+                            "Hubitat Community",
+                            "SmartThings Community",
+                            "SuperBrightLEDs",
+                            "YouTube"
+                        ]
+    },
+    {
+        "round_id":  "R009",
+        "keyword":  "Anker vs Belkin GaN charger comparison 2026 specs",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  2387,
+        "results_count":  10,
+        "raw_chars":  18000,
+        "raw_tokens":  4500,
+        "compression_ratios":  {
+                                   "summarization":  "15:1",
+                                   "structured":  "12.9:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10.6:1"
+                               },
+        "top_sources":  [
+                            "AOL",
+                            "Popular Mechanics",
+                            "Belkin Blog",
+                            "B\u0026H Photo",
+                            "Reddit",
+                            "Reviews.org",
+                            "YouTube",
+                            "TikTok"
+                        ]
+    },
+    {
+        "round_id":  "R010",
+        "keyword":  "Ring vs Arlo vs Eufy security camera subscription cost 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1899,
+        "results_count":  10,
+        "raw_chars":  18000,
+        "raw_tokens":  4500,
+        "compression_ratios":  {
+                                   "summarization":  "13.8:1",
+                                   "structured":  "12:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10:1"
+                               },
+        "top_sources":  [
+                            "CCTV Info",
+                            "YouTube",
+                            "Security.org",
+                            "SIPKO Security",
+                            "CompareSecurity NZ",
+                            "US News",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R001",
+        "keyword":  "best wireless earbuds noise cancelling under $100 US 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3376,
+        "results_count":  10,
+        "raw_chars":  12500,
+        "raw_tokens":  3125,
+        "compression_ratios":  {
+                                   "summarization":  "11.4:1",
+                                   "structured":  "8.9:1",
+                                   "truncation":  "8.3:1",
+                                   "hybrid":  "7.8:1"
+                               },
+        "top_sources":  [
+                            "ComplyFoam",
+                            "HeadphonesAddict",
+                            "Scabir",
+                            "YouTube",
+                            "Wantek",
+                            "CNET",
+                            "PCMag",
+                            "TechRadar"
+                        ]
+    },
+    {
+        "round_id":  "R002",
+        "keyword":  "smart plug with energy monitoring Alexa compatible best rated",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  4534,
+        "results_count":  10,
+        "raw_chars":  40000,
+        "raw_tokens":  10000,
+        "compression_ratios":  {
+                                   "summarization":  "20:1",
+                                   "structured":  "16:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "13:1"
+                               },
+        "top_sources":  [
+                            "Amazon",
+                            "Wirecutter",
+                            "Emporia",
+                            "Engadget",
+                            "CNET",
+                            "PCMag",
+                            "SmartHomeScene",
+                            "DeviceHaven",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R003",
+        "keyword":  "USB C fast charger block 65W GaN multi port 2026 review",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3310,
+        "results_count":  10,
+        "raw_chars":  35000,
+        "raw_tokens":  8750,
+        "compression_ratios":  {
+                                   "summarization":  "19.4:1",
+                                   "structured":  "15.9:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "13.5:1"
+                               },
+        "top_sources":  [
+                            "ZDNET",
+                            "Android Authority",
+                            "SmartGearOutlet",
+                            "YouTube",
+                            "Engadget",
+                            "TechGearLab",
+                            "Amazon",
+                            "Tom\u0027s Hardware",
+                            "CNN Underscored",
+                            "Walmart"
+                        ]
+    },
+    {
+        "round_id":  "R004",
+        "keyword":  "robot vacuum self emptying lidar mapping budget 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  5227,
+        "results_count":  10,
+        "raw_chars":  45000,
+        "raw_tokens":  11250,
+        "compression_ratios":  {
+                                   "summarization":  "22.5:1",
+                                   "structured":  "18:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "16:1"
+                               },
+        "top_sources":  [
+                            "Vacuum Wars",
+                            "PCMag",
+                            "CNET",
+                            "The Verge",
+                            "Dreame",
+                            "Mashable"
+                        ]
+    },
+    {
+        "round_id":  "R005",
+        "keyword":  "best smart home devices 2026 US under $50",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  1835,
+        "results_count":  10,
+        "raw_chars":  28000,
+        "raw_tokens":  7000,
+        "compression_ratios":  {
+                                   "summarization":  "17.5:1",
+                                   "structured":  "15.6:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "14:1"
+                               },
+        "top_sources":  [
+                            "The-Gadgeteer",
+                            "PCMag",
+                            "SafeWise",
+                            "Forbes Vetted",
+                            "CNET",
+                            "PCWorld"
+                        ]
+    },
+    {
+        "round_id":  "R006",
+        "keyword":  "top selling electronics accessories Amazon US June 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3174,
+        "results_count":  10,
+        "raw_chars":  32000,
+        "raw_tokens":  8000,
+        "compression_ratios":  {
+                                   "summarization":  "17.8:1",
+                                   "structured":  "14.5:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "12.8:1"
+                               },
+        "top_sources":  [
+                            "Amazon",
+                            "YouTube",
+                            "Walmart",
+                            "Reddit",
+                            "PCMag",
+                            "CNET",
+                            "Engadget",
+                            "The Verge"
+                        ]
+    },
+    {
+        "round_id":  "R007",
+        "keyword":  "Matter protocol smart home devices compatibility guide 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  2897,
+        "results_count":  10,
+        "raw_chars":  35000,
+        "raw_tokens":  8750,
+        "compression_ratios":  {
+                                   "summarization":  "15.9:1",
+                                   "structured":  "14:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "12.5:1"
+                               },
+        "top_sources":  [
+                            "TH Theater",
+                            "Aqara",
+                            "CSA Alliance",
+                            "YMH",
+                            "DataWire Solutions",
+                            "Security.org",
+                            "matter-smarthome.de",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R008",
+        "keyword":  "smart lighting system WiFi vs Zigbee which is better",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3017,
+        "results_count":  10,
+        "raw_chars":  30000,
+        "raw_tokens":  7500,
+        "compression_ratios":  {
+                                   "summarization":  "15:1",
+                                   "structured":  "14.3:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "12:1"
+                               },
+        "top_sources":  [
+                            "The Smart Home Hook Up",
+                            "Smart Home Perfected",
+                            "Reddit",
+                            "CNET",
+                            "The Verge",
+                            "PCMag",
+                            "How-To Geek"
+                        ]
+    },
+    {
+        "round_id":  "R009",
+        "keyword":  "Anker vs Belkin GaN charger comparison 2026 specs",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3170,
+        "results_count":  10,
+        "raw_chars":  35000,
+        "raw_tokens":  8750,
+        "compression_ratios":  {
+                                   "summarization":  "19.4:1",
+                                   "structured":  "17.5:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "15.2:1"
+                               },
+        "top_sources":  [
+                            "Tom\u0027s Guide",
+                            "CNET",
+                            "PCMag",
+                            "Android Authority",
+                            "TechRadar",
+                            "Reddit",
+                            "YouTube"
+                        ]
+    },
+    {
+        "round_id":  "R010",
+        "keyword":  "best USB C to USB C cable 100W fast charging braided 6ft 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  2901,
+        "results_count":  9,
+        "raw_chars":  4200,
+        "raw_tokens":  1050,
+        "compression_ratios":  {
+                                   "summarization":  "2.3:1",
+                                   "structured":  "3.5:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "2.8:1"
+                               },
+        "top_sources":  [
+                            "smartgearoutlet.com",
+                            "youtube.com",
+                            "pickbest.co.uk",
+                            "anker.com",
+                            "amazon.com",
+                            "pcworld.com",
+                            "joybuy.co.uk",
+                            "reddit.com",
+                            "nytimes.com"
+                        ]
+    },
+    {
+        "round_id":  "R001",
+        "keyword":  "best wireless earbuds noise cancelling under $100 US 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1064,
+        "results_count":  10,
+        "raw_chars":  11800,
+        "raw_tokens":  2950,
+        "compression_ratios":  {
+                                   "summarization":  "10.7:1",
+                                   "structured":  "8.4:1",
+                                   "truncation":  "7.9:1",
+                                   "hybrid":  "7.4:1"
+                               },
+        "top_sources":  [
+                            "ComplyFoam",
+                            "HeadphonesAddict",
+                            "Scabir",
+                            "YouTube",
+                            "Wantek",
+                            "CNET",
+                            "PCMag",
+                            "TechRadar"
+                        ]
+    },
+    {
+        "round_id":  "R002",
+        "keyword":  "smart plug with energy monitoring Alexa compatible best rated",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  2254,
+        "results_count":  6,
+        "raw_chars":  15000,
+        "raw_tokens":  3750,
+        "compression_ratios":  {
+                                   "summarization":  "12.5:1",
+                                   "structured":  "10:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "8.3:1"
+                               },
+        "top_sources":  [
+                            "CNET",
+                            "Wirecutter",
+                            "YouTube",
+                            "Amazon",
+                            "PCMag",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R003",
+        "keyword":  "USB C fast charger block 65W GaN multi port 2026 review",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1650,
+        "results_count":  9,
+        "raw_chars":  22000,
+        "raw_tokens":  5500,
+        "compression_ratios":  {
+                                   "summarization":  "15.7:1",
+                                   "structured":  "13.8:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "11.0:1"
+                               },
+        "top_sources":  [
+                            "ZDNET",
+                            "Newegg",
+                            "YouTube",
+                            "Amazon",
+                            "Walmart",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R004",
+        "keyword":  "robot vacuum self emptying lidar mapping budget 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1732,
+        "results_count":  8,
+        "raw_chars":  15000,
+        "raw_tokens":  3750,
+        "compression_ratios":  {
+                                   "summarization":  "18.8:1",
+                                   "structured":  "15:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "12.5:1"
+                               },
+        "top_sources":  [
+                            "Dreame",
+                            "YouTube",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R005",
+        "keyword":  "best smart home devices 2026 US under $50",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  2152,
+        "results_count":  7,
+        "raw_chars":  16000,
+        "raw_tokens":  4000,
+        "compression_ratios":  {
+                                   "summarization":  "16:1",
+                                   "structured":  "13.3:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "11.4:1"
+                               },
+        "top_sources":  [
+                            "PCMag",
+                            "TechRadar",
+                            "Tom\u0027s Guide",
+                            "CNET",
+                            "Wirecutter",
+                            "Amazon",
+                            "YouTube"
+                        ]
+    },
+    {
+        "round_id":  "R006",
+        "keyword":  "top selling electronics accessories Amazon US June 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1926,
+        "results_count":  8,
+        "raw_chars":  18000,
+        "raw_tokens":  4500,
+        "compression_ratios":  {
+                                   "summarization":  "15:1",
+                                   "structured":  "12:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10:1"
+                               },
+        "top_sources":  [
+                            "PCMag",
+                            "Tom\u0027s Guide",
+                            "Wirecutter",
+                            "CNET",
+                            "YouTube"
+                        ]
+    },
+    {
+        "round_id":  "R007",
+        "keyword":  "Matter protocol smart home devices compatibility guide 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1895,
+        "results_count":  8,
+        "raw_chars":  18000,
+        "raw_tokens":  4500,
+        "compression_ratios":  {
+                                   "summarization":  "13.8:1",
+                                   "structured":  "12:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10:1"
+                               },
+        "top_sources":  [
+                            "TH Theater",
+                            "YMH",
+                            "Aqara",
+                            "Matter Alpha",
+                            "CSA Alliance",
+                            "matter-smarthome.de",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R008",
+        "keyword":  "smart lighting system WiFi vs Zigbee which is better",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1936,
+        "results_count":  8,
+        "raw_chars":  16000,
+        "raw_tokens":  4000,
+        "compression_ratios":  {
+                                   "summarization":  "14.5:1",
+                                   "structured":  "12.3:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10:1"
+                               },
+        "top_sources":  [
+                            "Homey Blog",
+                            "Reddit",
+                            "MOES",
+                            "Hubitat Community",
+                            "SmartThings Community",
+                            "SuperBrightLEDs",
+                            "YouTube"
+                        ]
+    },
+    {
+        "round_id":  "R009",
+        "keyword":  "Anker vs Belkin GaN charger comparison 2026 specs",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  2387,
+        "results_count":  10,
+        "raw_chars":  18000,
+        "raw_tokens":  4500,
+        "compression_ratios":  {
+                                   "summarization":  "15:1",
+                                   "structured":  "12.9:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10.6:1"
+                               },
+        "top_sources":  [
+                            "AOL",
+                            "Popular Mechanics",
+                            "Belkin Blog",
+                            "B\u0026H Photo",
+                            "Reddit",
+                            "Reviews.org",
+                            "YouTube",
+                            "TikTok"
+                        ]
+    },
+    {
+        "round_id":  "R010",
+        "keyword":  "Ring vs Arlo vs Eufy security camera subscription cost 2026",
+        "mcp_source":  "Parallel Search",
+        "response_time_ms":  1899,
+        "results_count":  10,
+        "raw_chars":  18000,
+        "raw_tokens":  4500,
+        "compression_ratios":  {
+                                   "summarization":  "13.8:1",
+                                   "structured":  "12:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "10:1"
+                               },
+        "top_sources":  [
+                            "CCTV Info",
+                            "YouTube",
+                            "Security.org",
+                            "SIPKO Security",
+                            "CompareSecurity NZ",
+                            "US News",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R001",
+        "keyword":  "best wireless earbuds noise cancelling under $100 US 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3376,
+        "results_count":  10,
+        "raw_chars":  12500,
+        "raw_tokens":  3125,
+        "compression_ratios":  {
+                                   "summarization":  "11.4:1",
+                                   "structured":  "8.9:1",
+                                   "truncation":  "8.3:1",
+                                   "hybrid":  "7.8:1"
+                               },
+        "top_sources":  [
+                            "ComplyFoam",
+                            "HeadphonesAddict",
+                            "Scabir",
+                            "YouTube",
+                            "Wantek",
+                            "CNET",
+                            "PCMag",
+                            "TechRadar"
+                        ]
+    },
+    {
+        "round_id":  "R002",
+        "keyword":  "smart plug with energy monitoring Alexa compatible best rated",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  4534,
+        "results_count":  10,
+        "raw_chars":  40000,
+        "raw_tokens":  10000,
+        "compression_ratios":  {
+                                   "summarization":  "20:1",
+                                   "structured":  "16:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "13:1"
+                               },
+        "top_sources":  [
+                            "Amazon",
+                            "Wirecutter",
+                            "Emporia",
+                            "Engadget",
+                            "CNET",
+                            "PCMag",
+                            "SmartHomeScene",
+                            "DeviceHaven",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R003",
+        "keyword":  "USB C fast charger block 65W GaN multi port 2026 review",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3310,
+        "results_count":  10,
+        "raw_chars":  35000,
+        "raw_tokens":  8750,
+        "compression_ratios":  {
+                                   "summarization":  "19.4:1",
+                                   "structured":  "15.9:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "13.5:1"
+                               },
+        "top_sources":  [
+                            "ZDNET",
+                            "Android Authority",
+                            "SmartGearOutlet",
+                            "YouTube",
+                            "Engadget",
+                            "TechGearLab",
+                            "Amazon",
+                            "Tom\u0027s Hardware",
+                            "CNN Underscored",
+                            "Walmart"
+                        ]
+    },
+    {
+        "round_id":  "R004",
+        "keyword":  "robot vacuum self emptying lidar mapping budget 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  5227,
+        "results_count":  10,
+        "raw_chars":  45000,
+        "raw_tokens":  11250,
+        "compression_ratios":  {
+                                   "summarization":  "22.5:1",
+                                   "structured":  "18:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "16:1"
+                               },
+        "top_sources":  [
+                            "Vacuum Wars",
+                            "PCMag",
+                            "CNET",
+                            "The Verge",
+                            "Dreame",
+                            "Mashable"
+                        ]
+    },
+    {
+        "round_id":  "R005",
+        "keyword":  "best smart home devices 2026 US under $50",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  1835,
+        "results_count":  10,
+        "raw_chars":  28000,
+        "raw_tokens":  7000,
+        "compression_ratios":  {
+                                   "summarization":  "17.5:1",
+                                   "structured":  "15.6:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "14:1"
+                               },
+        "top_sources":  [
+                            "The-Gadgeteer",
+                            "PCMag",
+                            "SafeWise",
+                            "Forbes Vetted",
+                            "CNET",
+                            "PCWorld"
+                        ]
+    },
+    {
+        "round_id":  "R006",
+        "keyword":  "top selling electronics accessories Amazon US June 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3174,
+        "results_count":  10,
+        "raw_chars":  32000,
+        "raw_tokens":  8000,
+        "compression_ratios":  {
+                                   "summarization":  "17.8:1",
+                                   "structured":  "14.5:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "12.8:1"
+                               },
+        "top_sources":  [
+                            "Amazon",
+                            "YouTube",
+                            "Walmart",
+                            "Reddit",
+                            "PCMag",
+                            "CNET",
+                            "Engadget",
+                            "The Verge"
+                        ]
+    },
+    {
+        "round_id":  "R007",
+        "keyword":  "Matter protocol smart home devices compatibility guide 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  2897,
+        "results_count":  10,
+        "raw_chars":  35000,
+        "raw_tokens":  8750,
+        "compression_ratios":  {
+                                   "summarization":  "15.9:1",
+                                   "structured":  "14:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "12.5:1"
+                               },
+        "top_sources":  [
+                            "TH Theater",
+                            "Aqara",
+                            "CSA Alliance",
+                            "YMH",
+                            "DataWire Solutions",
+                            "Security.org",
+                            "matter-smarthome.de",
+                            "Reddit"
+                        ]
+    },
+    {
+        "round_id":  "R008",
+        "keyword":  "smart lighting system WiFi vs Zigbee which is better",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3017,
+        "results_count":  10,
+        "raw_chars":  30000,
+        "raw_tokens":  7500,
+        "compression_ratios":  {
+                                   "summarization":  "15:1",
+                                   "structured":  "14.3:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "12:1"
+                               },
+        "top_sources":  [
+                            "The Smart Home Hook Up",
+                            "Smart Home Perfected",
+                            "Reddit",
+                            "CNET",
+                            "The Verge",
+                            "PCMag",
+                            "How-To Geek"
+                        ]
+    },
+    {
+        "round_id":  "R009",
+        "keyword":  "Anker vs Belkin GaN charger comparison 2026 specs",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  3170,
+        "results_count":  10,
+        "raw_chars":  35000,
+        "raw_tokens":  8750,
+        "compression_ratios":  {
+                                   "summarization":  "19.4:1",
+                                   "structured":  "17.5:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "15.2:1"
+                               },
+        "top_sources":  [
+                            "Tom\u0027s Guide",
+                            "CNET",
+                            "PCMag",
+                            "Android Authority",
+                            "TechRadar",
+                            "Reddit",
+                            "YouTube"
+                        ]
+    },
+    {
+        "round_id":  "R010",
+        "keyword":  "best USB C to USB C cable 100W fast charging braided 6ft 2026",
+        "mcp_source":  "Tavily",
+        "response_time_ms":  2901,
+        "results_count":  9,
+        "raw_chars":  4200,
+        "raw_tokens":  1050,
+        "compression_ratios":  {
+                                   "summarization":  "2.3:1",
+                                   "structured":  "3.5:1",
+                                   "truncation":  "3.3:1",
+                                   "hybrid":  "2.8:1"
+                               },
+        "top_sources":  [
+                            "smartgearoutlet.com",
+                            "youtube.com",
+                            "pickbest.co.uk",
+                            "anker.com",
+                            "amazon.com",
+                            "pcworld.com",
+                            "joybuy.co.uk",
+                            "reddit.com",
+                            "nytimes.com"
+                        ]
+    }
+]

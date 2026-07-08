@@ -1,0 +1,233 @@
+{
+  "top5_high": [
+    {
+      "round_id": "R028",
+      "keyword": "TikTok viral wireless earbuds 2026 US trending most viewed",
+      "mcp_source": "Tavily",
+      "response_time_ms": 6800,
+      "raw_chars": 18000,
+      "raw_tokens": 4500,
+      "structured_ratio": 25.7,
+      "summarization_ratio": 18.0,
+      "hybrid_ratio": 15.0,
+      "top_sources": [
+        "TikTok",
+        "YouTube",
+        "Tom's Guide",
+        "Forbes Vetted",
+        "TechGearLab",
+        "RTINGS"
+      ]
+    },
+    {
+      "round_id": "R030",
+      "keyword": "TikTok made me buy it smart home gadgets 2026 US",
+      "mcp_source": "Tavily",
+      "response_time_ms": 6800,
+      "raw_chars": 16000,
+      "raw_tokens": 4000,
+      "structured_ratio": 24.6,
+      "summarization_ratio": 16.8,
+      "hybrid_ratio": 13.3,
+      "top_sources": [
+        "TikTok",
+        "YouTube",
+        "PCMag",
+        "Forbes",
+        "Reddit",
+        "Wirecutter"
+      ]
+    },
+    {
+      "round_id": "R029",
+      "keyword": "Reddit recommended smart home devices under $100 2026 best budget",
+      "mcp_source": "Tavily",
+      "response_time_ms": 5231,
+      "raw_chars": 22000,
+      "raw_tokens": 5500,
+      "structured_ratio": 24.4,
+      "summarization_ratio": 18.3,
+      "hybrid_ratio": 14.7,
+      "top_sources": [
+        "Reddit (r/smarthome)",
+        "Reddit (r/homeautomation)",
+        "PCWorld",
+        "PCMag",
+        "CNET",
+        "The Gadgeteer",
+        "YouTube"
+      ]
+    },
+    {
+      "round_id": "R031",
+      "keyword": "YouTube viral robot vacuum 2026 US trending most viewed",
+      "mcp_source": "Tavily",
+      "response_time_ms": 6042,
+      "raw_chars": 18500,
+      "raw_tokens": 4625,
+      "structured_ratio": 23.1,
+      "summarization_ratio": 16.8,
+      "hybrid_ratio": 13.2,
+      "top_sources": [
+        "YouTube",
+        "Instagram",
+        "CNET",
+        "Vacuum Nerds",
+        "The Hook Up",
+        "Vacuum Wars"
+      ]
+    },
+    {
+      "round_id": "R026",
+      "keyword": "TikTok viral wireless earbuds 2026 US trending most viewed",
+      "mcp_source": "Tavily",
+      "response_time_ms": 5400,
+      "raw_chars": 16000,
+      "raw_tokens": 4000,
+      "structured_ratio": 22.9,
+      "summarization_ratio": 17.8,
+      "hybrid_ratio": 13.3,
+      "top_sources": [
+        "YouTube (Top 10)",
+        "TikTok",
+        "Reddit",
+        "WIRED",
+        "The Verge",
+        "Forbes Amazon"
+      ]
+    }
+  ],
+  "bottom5_low": [
+    {
+      "round_id": "R034",
+      "keyword": "Amazon US fastest rising search terms electronics 2026 trending now",
+      "mcp_source": "Tavily",
+      "response_time_ms": 1378,
+      "raw_chars": 5500,
+      "raw_tokens": 1375,
+      "structured_ratio": 4.6,
+      "summarization_ratio": 3.1,
+      "hybrid_ratio": 3.7,
+      "top_sources": [
+        "Primeretail Solution",
+        "Glimpse",
+        "Amazon Sell Blog (sell.amazon.com)",
+        "YouTube",
+        "SupplyKick",
+        "Dark Room Agency",
+        "MegaFicus",
+        "SellerSprite"
+      ]
+    },
+    {
+      "round_id": "R015",
+      "keyword": "common complaints portable power bank Amazon 2026 battery swelling overheat",
+      "mcp_source": "Tavily",
+      "response_time_ms": 2778,
+      "raw_chars": 4284,
+      "raw_tokens": 1071,
+      "structured_ratio": 3.6,
+      "summarization_ratio": 2.4,
+      "hybrid_ratio": 2.9,
+      "top_sources": [
+        "scurbir.com",
+        "rtings.com",
+        "amazon.com",
+        "techgearlab.com",
+        "pcmag.com",
+        "forbes.com",
+        "quora.com"
+      ]
+    },
+    {
+      "round_id": "R010",
+      "keyword": "best USB C to USB C cable 100W fast charging braided 6ft 2026",
+      "mcp_source": "Tavily",
+      "response_time_ms": 2901,
+      "raw_chars": 4200,
+      "raw_tokens": 1050,
+      "structured_ratio": 3.5,
+      "summarization_ratio": 2.3,
+      "hybrid_ratio": 2.8,
+      "top_sources": [
+        "smartgearoutlet.com",
+        "youtube.com",
+        "pickbest.co.uk",
+        "anker.com",
+        "amazon.com",
+        "pcworld.com",
+        "joybuy.co.uk",
+        "reddit.com",
+        "nytimes.com"
+      ]
+    },
+    {
+      "round_id": "R011",
+      "keyword": "robot vacuum self emptying lidar mapping budget 2026",
+      "mcp_source": "PS",
+      "response_time_ms": 3065,
+      "raw_chars": 4184,
+      "raw_tokens": 1046,
+      "structured_ratio": 3.5,
+      "summarization_ratio": 2.3,
+      "hybrid_ratio": 2.8,
+      "top_sources": [
+        "Vacuum Wars",
+        "RTINGS.com",
+        "YouTube (Vacuum Wars)",
+        "PCMag",
+        "Layer3 Labs",
+        "Amazon",
+        "Mashable",
+        "Reddit"
+      ]
+    },
+    {
+      "round_id": "R019",
+      "keyword": "best air fryer brand rated by Amazon customers 2026 top rated",
+      "mcp_source": "Tavily",
+      "response_time_ms": 2095,
+      "raw_chars": 5500,
+      "raw_tokens": 1375,
+      "structured_ratio": 3.4,
+      "summarization_ratio": 3.0,
+      "hybrid_ratio": 3.7,
+      "top_sources": [
+        "YouTube (3)",
+        "Amazon (2)",
+        "Mashable",
+        "NYT Wirecutter",
+        "Vacuum Wars",
+        "Reddit"
+      ]
+    }
+  ],
+  "ps_stats": {
+    "n": 28,
+    "mean": 15.757142857142856,
+    "min": 3.5,
+    "max": 21.5
+  },
+  "tv_stats": {
+    "n": 40,
+    "mean": 14.87,
+    "min": 3.4,
+    "max": 25.7
+  },
+  "high_raw_correlation": {
+    "n": 25,
+    "avg_ratio": 15.696
+  },
+  "low_raw_correlation": {
+    "n": 53,
+    "avg_ratio": 14.439622641509434
+  },
+  "fast_response_correlation": {
+    "n": 33,
+    "avg_ratio": 11.466666666666667
+  },
+  "slow_response_correlation": {
+    "n": 45,
+    "avg_ratio": 17.317777777777778
+  }
+}

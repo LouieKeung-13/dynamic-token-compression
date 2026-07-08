@@ -1,0 +1,23 @@
+{
+  "decision_rules": {
+    "small_data": {
+      "threshold": "<5K chars",
+      "recommendation": "Summarization",
+      "reason": "Less aggressive compression preserves more detail"
+    },
+    "large_data": {
+      "threshold": ">15K chars",
+      "recommendation": "Structured",
+      "reason": "Best compression ratio for structured content"
+    },
+    "cached_data": {
+      "threshold": "Response time <2s",
+      "recommendation": "Flag and re-fetch",
+      "reason": "Cached data has lower compression ratio and information density"
+    },
+    "default": {
+      "recommendation": "Structured",
+      "reason": "Best overall compression ratio and acceptable stability"
+    }
+  }
+}

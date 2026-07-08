@@ -1,0 +1,123 @@
+{
+  "fold_results": [
+    {
+      "fold": 1,
+      "test_rounds": 16,
+      "train_means": {
+        "summarization": 13.812903225806451,
+        "structured": 13.146774193548387,
+        "hybrid": 10.674193548387096
+      },
+      "test_actual_means": {
+        "summarization": 16.35,
+        "structured": 21.4125,
+        "hybrid": 12.8375
+      },
+      "mae": {
+        "summarization": 2.537096774193549,
+        "structured": 8.265725806451613,
+        "hybrid": 2.1633064516129035
+      }
+    },
+    {
+      "fold": 2,
+      "test_rounds": 16,
+      "train_means": {
+        "summarization": 14.496774193548386,
+        "structured": 15.501612903225807,
+        "hybrid": 11.216129032258063
+      },
+      "test_actual_means": {
+        "summarization": 13.7,
+        "structured": 12.2875,
+        "hybrid": 10.7375
+      },
+      "mae": {
+        "summarization": 3.8516129032258064,
+        "structured": 3.663508064516129,
+        "hybrid": 2.920967741935484
+      }
+    },
+    {
+      "fold": 3,
+      "test_rounds": 15,
+      "train_means": {
+        "summarization": 14.23968253968254,
+        "structured": 14.696825396825396,
+        "hybrid": 10.97936507936508
+      },
+      "test_actual_means": {
+        "summarization": 14.726666666666667,
+        "structured": 15.453333333333331,
+        "hybrid": 11.7
+      },
+      "mae": {
+        "summarization": 2.9161904761904753,
+        "structured": 4.088148148148148,
+        "hybrid": 2.1790476190476196
+      }
+    },
+    {
+      "fold": 4,
+      "test_rounds": 15,
+      "train_means": {
+        "summarization": 15.20952380952381,
+        "structured": 15.634920634920634,
+        "hybrid": 11.665079365079364
+      },
+      "test_actual_means": {
+        "summarization": 10.653333333333334,
+        "structured": 11.513333333333332,
+        "hybrid": 8.82
+      },
+      "mae": {
+        "summarization": 4.901587301587302,
+        "structured": 5.004973544973544,
+        "hybrid": 3.2230687830687827
+      }
+    },
+    {
+      "fold": 5,
+      "test_rounds": 16,
+      "train_means": {
+        "summarization": 13.89516129032258,
+        "structured": 15.220967741935485,
+        "hybrid": 11.048387096774194
+      },
+      "test_actual_means": {
+        "summarization": 16.03125,
+        "structured": 13.375,
+        "hybrid": 11.3875
+      },
+      "mae": {
+        "summarization": 3.03366935483871,
+        "structured": 2.4229838709677427,
+        "hybrid": 1.9439516129032257
+      }
+    }
+  ],
+  "overall": {
+    "mae_mean": {
+      "summarization": 3.4480313620071685,
+      "structured": 4.6890678870114355,
+      "hybrid": 2.486068441713603
+    },
+    "mae_std": {
+      "summarization": 0.9434054475657886,
+      "structured": 2.2045573539413446,
+      "hybrid": 0.5533160598552184
+    }
+  },
+  "fold_results_10": {
+    "mae_mean": {
+      "summarization": 3.290204225352112,
+      "structured": 4.41697786720322,
+      "hybrid": 2.3787449698189134
+    },
+    "mae_std": {
+      "summarization": 1.0989824747636636,
+      "structured": 1.9194367291844057,
+      "hybrid": 0.662254224276382
+    }
+  }
+}

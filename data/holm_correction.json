@@ -1,0 +1,29 @@
+[
+  {
+    "comparison": "summarization vs hybrid",
+    "t_stat": 16.25581402079623,
+    "p_raw": 0.00018454935545904186,
+    "p_bonferroni": 0.0005536480663771256,
+    "p_holm": 0.0005536480663771256,
+    "sig_bonferroni": "Yes",
+    "sig_holm": "Yes"
+  },
+  {
+    "comparison": "structured vs hybrid",
+    "t_stat": 10.11328696372014,
+    "p_raw": 0.000296639461607491,
+    "p_bonferroni": 0.0008899183848224731,
+    "p_holm": 0.000593278923214982,
+    "sig_bonferroni": "Yes",
+    "sig_holm": "Yes"
+  },
+  {
+    "comparison": "summarization vs structured",
+    "t_stat": -1.396358700591048,
+    "p_raw": 0.06396358700591048,
+    "p_bonferroni": 0.19189076101773145,
+    "p_holm": 0.06396358700591048,
+    "sig_bonferroni": "No",
+    "sig_holm": "No"
+  }
+]
