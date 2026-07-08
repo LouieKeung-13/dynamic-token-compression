@@ -221,7 +221,7 @@ Live Data → Dynamic Token Compression → Compressed Result
                                     If reused repeatedly → Preload & Cache
 ```
 
-See the [Preload & Cache README](../preload-and-cache/README.md) for context caching patterns, baseline hit rates, and A/B test methodology.
+See the https://github.com/LouieKeung-13/preload-and-cache/blob/main/README.md for context caching patterns, baseline hit rates, and A/B test methodology.
 
 ---
 
