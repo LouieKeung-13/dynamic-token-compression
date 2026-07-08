@@ -1,4 +1,4 @@
-#Dynamic Token Compression
+# Dynamic Token Compression
 
 > **Project:** Validate Dynamic Token Compression strategies across Parallel Search + Tavily dual sources  
 > **Author:** LouieKeung  
