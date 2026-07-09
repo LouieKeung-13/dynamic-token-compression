@@ -1,5 +1,5 @@
 # MEMORY.md - 雅琳的长期记忆
-> 最后更新：2026-07-08 18:52（搜索调研压缩铁则 + Dynamic Token Compression 纳入）
+> 最后更新：2026-07-09 03:00（GBrain 大版本升级记录纳入）
 ---
 
 ## 姜姜的偏好与约定
@@ -78,6 +78,13 @@
 - 缓存 AB Test 结果（07-06）：DeepSeek V4 Flash 97% vs Agnes 2.0 Flash 89%
 - **07-07 更新：** README 新增"Prerequisites and Baseline Considerations"章节，补充原生态基准命中率（20-30%）与前置条件说明，已推送到 GitHub
 - **07-07 更新：** 路径修正为 `reports/preload-and-cache/`，清理临时副本 `preload-and-cache-temp`
+
+### GBrain 大版本升级（2026-07-08 完成）
+- GBrain v0.41.29 → **v0.42.57.0**，pack 从 gbrain-base → **gbrain-base-v2**
+- Schema 迁移 107→122（15 个 migration），大版本迁移 v0.12.0→v0.31.0
+- 备份路径：`backups/gbrain-db.20260708`
+- 遗留：litellm-proxy.ts default_dims 4096 本地修改未提交
+- Autopilot 已重启（interval 300s，首轮 9 秒完成）
 
 ### Dynamic Token Compression — 搜索调研压缩策略（2026-07-08 完成）
 - 路径：`reports/dynamic-token-compression/`
