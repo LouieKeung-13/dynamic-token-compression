@@ -1,5 +1,5 @@
 # MEMORY.md - 雅琳的长期记忆
-> 最后更新：2026-07-11 21:31（增量提炼：贝小星封存 + 数据置信度 v2.0 + 模型配置 + 心跳教训 + mattpocock skills 借鉴 + 参考项目）
+> 最后更新：2026-07-12 03:00（记忆提炼例行检查 · 无新增）
 ---
 
 ## 姜姜的偏好与约定
@@ -140,6 +140,25 @@
 2. **Horizon 中文信源集成：** 需确认 Horizon 运行状态及部署方式（uv 直接运行 vs Docker Desktop）
 
 ## 已完成事项
+
+### 记忆提炼 + MinerU 配置检查（2026-07-12 凌晨）
+- **记忆提炼** — 7月11日指示（贝小星封存/回答方式调整/雅琳vsCodex分工）、数据置信度v2.0、模型配置等已全部提炼入 MEMORY.md
+- MEMORY.md 从 ~82KB 压缩至 10.6KB，结构清晰
+- **MinerU 补配** — 发现 Accenture / Auditor / Jupyter 三个 agent 缺 MinerU 章节，已全部补上
+- 现在全部 9 个 agent 都有 MinerU 文档解析能力：Peeler、Compiler、Academic Compliance、Lit Eng、Research Intake、Fixer、Accenture、Auditor、Jupyter
+
+### github-backup 修复（2026-07-12）
+- **问题1：** GitHub Secret Scanning 检测到 Lark 密钥在历史中，阻止 push
+- **方案：** 去掉 push，仅做本地 git add + commit，不再推送
+- **问题2：** timeout 120s/600s 不够，大量 `model-call-started` 超时
+- **方案：** timeoutSeconds 改为 0（不限时）
+- **问题3：** 飞书通知无法发送（delivery.mode=none，缺 chatId）
+- **方案：** delivery 改为 announce → feishu → ou_826e14c69b2ab0c2b487d7d77d193150
+
+### 飞书插件版本同步（2026-07-12 修复）
+- **问题：** `@openclaw/feishu@2026.6.9` 落后于 `OpenClaw@2026.6.11`，导致飞书 bot 请求 gateway 时 API 协议对不上，出现 "Something went wrong" 错误
+- **修复：** `npm update -g @openclaw/feishu` → 同步为 2026.6.11
+- **教训：** 每次 OpenClaw 升级后需检查飞书插件版本是否一致
 
 ### Cron 修复（2026-07-07）
 - **AIHOT 早报** — 原因为 isolated session 模型回退链中 agnes-2.0-flash 404 + claude-opus-4-8 403，补发成功
