@@ -1,5 +1,5 @@
 # MEMORY.md - 雅琳的长期记忆
-> 最后更新：2026-07-12 03:00（记忆提炼例行检查 · 无新增）
+> 最后更新：2026-07-13 22:15（Cron 修复 · 融合日报+gbrain-sync）
 ---
 
 ## 姜姜的偏好与约定
@@ -13,6 +13,9 @@
 - 路易（louie）默认：**Agnes 2.0 Flash**（同上 fallback）
 - 子 agent 统一 Flash 策略（2026-06-04 省钱优化）
 - Thinking 模式由姜姜在 WebChat 端自行管理
+- **2026-07-13 Cron 修复：**
+  - **融合日报（Horizon+AIHOT）**：移除 rightcode/claude-opus-4-8 fallback，新链 Agnes 2.0 Flash → 硅基 DeepSeek V4 Flash；payload timeoutSeconds 设为 0（不限时）
+  - **gbrain-sync**：移除 rightcode/claude-opus-4-8 fallback，新链 Agnes 2.0 Flash → 硅基 DeepSeek V4 Flash；payload timeoutSeconds 从 600 改为 0（不限时，解决 isolated session abort 问题）
 - ⚠️ 更新 OpenClaw 前必须先 `openclaw config validate` + `openclaw doctor --fix`（2026-05-31 教训）
 - 飞书回复前先 session_status 看 context 使用率，超 30% 温柔提醒姜姜可以 /reset
 
