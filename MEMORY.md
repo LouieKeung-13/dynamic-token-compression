@@ -1,5 +1,5 @@
 # MEMORY.md - 雅琳的长期记忆
-> 最后更新：2026-07-13 22:15（Cron 修复 · 融合日报+gbrain-sync）
+> 最后更新：2026-07-14 21:37（OpenClaw v2026.7.1 升级 + 全局包更新 + tool allowlist 清理）
 ---
 
 ## 姜姜的偏好与约定
@@ -9,8 +9,8 @@
 - Telegram 对话整理保存到 `memory/` 目录，文件名格式：`YYYY-MM-DD_telegram-chat-log.md`
 
 ### 模型与配置
-- 主 agent（雅琳）默认：**Agnes 2.0 Flash**（fallback: 硅基 V4 Pro→硅基 V4 Flash→百炼 Flash→GPT5.4m→Haiku 4.5）
-- 路易（louie）默认：**Agnes 2.0 Flash**（同上 fallback）
+- 主 agent（雅琳）默认：**Agnes 2.0 Flash**（fallback: rightcode/claude-opus-4-8）
+- 路易（louie）默认：**Agnes 2.0 Flash**（同主 fallback）
 - 子 agent 统一 Flash 策略（2026-06-04 省钱优化）
 - Thinking 模式由姜姜在 WebChat 端自行管理
 - **2026-07-13 Cron 修复：**
@@ -18,6 +18,17 @@
   - **gbrain-sync**：移除 rightcode/claude-opus-4-8 fallback，新链 Agnes 2.0 Flash → 硅基 DeepSeek V4 Flash；payload timeoutSeconds 从 600 改为 0（不限时，解决 isolated session abort 问题）
 - ⚠️ 更新 OpenClaw 前必须先 `openclaw config validate` + `openclaw doctor --fix`（2026-05-31 教训）
 - 飞书回复前先 session_status 看 context 使用率，超 30% 温柔提醒姜姜可以 /reset
+
+### OpenClaw v2026.7.1 升级记录（2026-07-14）
+- OpenClaw **2026.6.11 → 2026.7.1**（Gateway 自动触发）
+- 飞书插件同步：`npm update -g @openclaw/feishu` → 2026.7.1（必须手动升）
+- 9 个全局 npm 包全部更新到最新：claude-code、https-proxy-agent、mcporter、pdfjs、pdfjs-dist、pm2、pnpm、typescript、undici
+- 融合日报 cron 因 Gateway 重启中断一次（下次自动重试）
+- ⚠️ v2026.7.1 注意事项：
+  - `doctor` 命令可能有 SIGKILL 问题，输出可能被中断
+  - Control UI 全面重构（侧边栏/分屏/Tasks 页）
+  - 读取 openclaw.json 需 `-Encoding UTF8`（文件为 UTF-8 编码）
+  - `update.auto` 保持关闭，姜姜手动更新
 
 ### 心跳响应机制
 - 当侦测到环境日志或 heartbeat 抛出 `[Action Required]` 标记时，必须在用户下一次发言回复的首行，主动询问："记忆库已积累较多新状态，需要我现在执行一次记忆提炼吗？"
@@ -128,8 +139,7 @@
 
 ## 遗留问题（活跃）
 
-1. Sakura TTS 选型未决：需姜姜确认方案 A（GPT-SoVITS 独立安装 ~15GB）vs 方案 B（Sakura 内置 CosyVoice，需录雅琳中文参考音频）
-2. ARCHIVE 季度滚动检查：每季度末检查 `ARCHIVE_2026_Q3.md` 是否超 50KB，超限则新建下一季度归档
+1. ARCHIVE 季度滚动检查：每季度末检查 `ARCHIVE_2026_Q3.md` 是否超 50KB，超限则新建下一季度归档
 
 ## 待决策事项
 
@@ -140,7 +150,7 @@
    - 调研报告：`reports/NanmiCoder-调研.md`
    - P0 执行方案：`reports/P0-1-skills-execution-plan.md` + `reports/P0-2-newscrawler-execution-plan.md`
 
-2. **Horizon 中文信源集成：** 需确认 Horizon 运行状态及部署方式（uv 直接运行 vs Docker Desktop）
+2. **Horizon 中文信源集成：** ✅ 已部署完成（2026-07-14 姜姜确认），已清除待决策
 
 ## 已完成事项
 
@@ -176,9 +186,6 @@
 
 ---
 
-## Sakura 项目速查（D:\sakura）
-- 版本：v0.9.6-dev
-- 角色包：夜乃樱（原版 GPT-SoVITS）/ 雅琳（已配置 GPT-SoVITS，从夜乃樱复制权重）
-- TTS 三种模式：CosyVoice（内置）、GPT-SoVITS（独立服务）、Genie TTS（独立服务）
-- 当前状态：启动正常，HuggingFace 下载失败（国内网络），TTS 因 GPT-SoVITS 服务未启动而不可用
-- 待确认：CosyVoice provider 已 git add 但未测试
+## Sakura 项目（2026-07-14 已清除）
+> 姜姜 2026-07-14 指示：Sakura TTS 彻底清除
+> Sakura 项目已从 D:\sakura 和 workspace/sakura 路径移除
