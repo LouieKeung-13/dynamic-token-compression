@@ -1,5 +1,5 @@
 # MEMORY.md - 雅琳的长期记忆
-> 最后更新：2026-07-14 21:37（OpenClaw v2026.7.1 升级 + 全局包更新 + tool allowlist 清理）
+> 最后更新：2026-07-15 21:29（飞书插件信任开关修复）
 ---
 
 ## 姜姜的偏好与约定
@@ -29,6 +29,16 @@
   - Control UI 全面重构（侧边栏/分屏/Tasks 页）
   - 读取 openclaw.json 需 `-Encoding UTF8`（文件为 UTF-8 编码）
   - `update.auto` 保持关闭，姜姜手动更新
+
+### OpenClaw Gateway 迁移：PM2 → 计划任务（2026-07-15 完成）
+- **根因：** 2026.7.1 升级后，旧版 PM2 管理方式失效，计划任务丢失，导致开机不自启
+- **迁移方案：**
+  1. `openclaw gateway install` — 创建 Windows 计划任务（OpenClaw Gateway）
+  2. `pm2 delete 0` — 删除 PM2 旧 claw-gateway 进程
+  3. `启动网关.bat` 改为 `openclaw gateway restart`（手动重启用）
+- **当前状态：** 计划任务 registered，Gateway PID 3488 running
+- **PM2 保留：** pandas-control-center（Control Center 后台服务，非业务）
+- **ecosystem.config.js：** 暂时保留在 `C:\Users\73991\`
 
 ### 心跳响应机制
 - 当侦测到环境日志或 heartbeat 抛出 `[Action Required]` 标记时，必须在用户下一次发言回复的首行，主动询问："记忆库已积累较多新状态，需要我现在执行一次记忆提炼吗？"
@@ -172,6 +182,13 @@
 - **问题：** `@openclaw/feishu@2026.6.9` 落后于 `OpenClaw@2026.6.11`，导致飞书 bot 请求 gateway 时 API 协议对不上，出现 "Something went wrong" 错误
 - **修复：** `npm update -g @openclaw/feishu` → 同步为 2026.6.11
 - **教训：** 每次 OpenClaw 升级后需检查飞书插件版本是否一致
+
+### 飞书插件信任开关修复（2026-07-15）
+- **根因：** v2026.7.1 要求外置插件在 `plugins.entries` 里显式启用，`openclaw.json` 中缺了 `feishu` 条目
+- **日志反复报错：** `channel is configured, but external plugin "feishu" is installed without explicit trust`
+- **修复：** 在 `plugins.entries` 下添加 `"feishu": { "enabled": true }`，然后 `gateway restart`
+- **验证：** 重启后 WebSocket 正常连接，不再出现 warn 日志
+- **教训：** 每次 OpenClaw 升级后需检查飞书插件是否在 `plugins.entries` 中已启用（不只是版本对齐）
 
 ### Cron 修复（2026-07-07）
 - **AIHOT 早报** — 原因为 isolated session 模型回退链中 agnes-2.0-flash 404 + claude-opus-4-8 403，补发成功
