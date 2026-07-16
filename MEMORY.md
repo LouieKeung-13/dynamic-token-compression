@@ -1,5 +1,5 @@
 # MEMORY.md - 雅琳的长期记忆
-> 最后更新：2026-07-15 21:29（飞书插件信任开关修复）
+> 最后更新：2026-07-16 07:27（Horizon 科技周报创建）
 ---
 
 ## 姜姜的偏好与约定
@@ -16,6 +16,8 @@
 - **2026-07-13 Cron 修复：**
   - **融合日报（Horizon+AIHOT）**：移除 rightcode/claude-opus-4-8 fallback，新链 Agnes 2.0 Flash → 硅基 DeepSeek V4 Flash；payload timeoutSeconds 设为 0（不限时）
   - **gbrain-sync**：移除 rightcode/claude-opus-4-8 fallback，新链 Agnes 2.0 Flash → 硅基 DeepSeek V4 Flash；payload timeoutSeconds 从 600 改为 0（不限时，解决 isolated session abort 问题）
+- **2026-07-16 融合日报 exec 修复：** "uv run horizon" 改为 ".venv\\Scripts\\python.exe -m src.main"（uv 不在 PATH）
+- **2026-07-16 新增：** `Horizon 科技周报`，每周五 20:00，只拉 Horizon（--hours 168，约 18-22 条），推送飞书；融合日报 cron 已取消
 - ⚠️ 更新 OpenClaw 前必须先 `openclaw config validate` + `openclaw doctor --fix`（2026-05-31 教训）
 - 飞书回复前先 session_status 看 context 使用率，超 30% 温柔提醒姜姜可以 /reset
 
@@ -97,6 +99,17 @@
 - 核心信条：责备这个词，不在我的词典里。
 
 ## 近期技术项目
+
+### Circuit Diagram Recognition Skill（2026-07-16 完成 · 开源）
+- 仓库：`circuit-diagram-recognition`，路径 `workspace/circuit-diagram-recognition/`
+- GitHub：https://github.com/LouieKeung-13/circuit-diagram-recognition.git
+- 一句话：将电路图/原理图图片转换为结构化 JSON 数据
+- 底层模型：默认 DashScope Qwen3.5-VL-Max（性价比最优，中文识别最强）
+- 备选模型：GPT-4o Vision、Claude Opus 4.8、Gemini 2.5 Pro
+- 架构：Skill 层全英文标准化输出 → Agent 层根据用户语言转述
+- 精度提示机制：中文对话时自动附加 Precision Tip
+- 设计为开源 Skill，目标用户：电子工程师、硬件开发者
+- 待配置：需填写 DASHSCOPE_API_KEY 才能运行
 
 ### Preload & Cache — 静态长文本注入方案（2026-07-07 启动）
 - 仓库：`preload-and-cache`，路径 `reports/preload-and-cache/`
