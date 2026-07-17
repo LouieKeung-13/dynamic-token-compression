@@ -111,6 +111,18 @@
 - 设计为开源 Skill，目标用户：电子工程师、硬件开发者
 - 待配置：需填写 DASHSCOPE_API_KEY 才能运行
 
+### Skill Scheduler — 智能 Skill 调度引擎（2026-07-17 完成 · 开源）
+- 仓库：`skill-scheduler`，路径 `reports/skill-scheduler/`
+- GitHub：https://github.com/LouieKeung-13/skill-scheduler.git
+- 一句话：通用型智能调度框架，根据用户请求自动匹配最合适的技能，展示候选列表供用户选择
+- 核心算法：多因子加权评分（triggers 精确命中 40% + 模糊匹配 20% + description 语义 25% + category 优先级 10% + 基础分 5%）
+- 跨平台适配器：OpenClaw / Claude Code / Codex（同一套核心逻辑，通过 Adapter 接口注入 readFile/prompt/injectContext）
+- 中文长句优化：子串重叠匹配算法处理中文无天然分隔符场景
+- 测试：63/63 单元测试全部通过（parser/scorer/candidate/integration）
+- 文档：README.md（英文版默认）+ README_zh-CN.md（中文版），标准语言切换格式
+- catalog.json 包含 12 个通用 skill 示例（content-gen/media-tools/productivity/dev-tools 四类）
+- 设计原则：零硬编码、零隐私泄露、可插拔 skill 注册
+
 ### Preload & Cache — 静态长文本注入方案（2026-07-07 启动）
 - 仓库：`preload-and-cache`，路径 `reports/preload-and-cache/`
 - GitHub：https://github.com/LouieKeung-13/preload-and-cache.git
