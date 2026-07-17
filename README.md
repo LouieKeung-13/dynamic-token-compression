@@ -231,6 +231,6 @@ This project is for internal research and practical application purposes.
 
 ---
 
-*Compiled by LouieKeung · 2026 · Dynamic Token Compression Project*
+*Compiled by LouieKeung · 2026*
 
 For more detailed information, please send an email to: markdlouis1995@gmail.com
