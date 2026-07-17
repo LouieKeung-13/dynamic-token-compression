@@ -1,5 +1,13 @@
 # Dynamic Token Compression
 
+[![License: Internal](https://img.shields.io/badge/License-Internal-red.svg)](LICENSE)
+
+<p align="center">
+  <a href="README_zh-CN.md">
+    🇨🇳 中文版
+  </a>
+</p>
+
 > **Project:** Validate Dynamic Token Compression strategies across Parallel Search + Tavily dual sources  
 > **Author:** LouieKeung  
 > **Date:** 2026-07-08  
