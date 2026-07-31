@@ -76,16 +76,7 @@
 
 ## 近期技术项目
 
-### Amazon Product Finder（2026-07-31 完成）
-- **路径：** `projects/amazon-product-finder/`
-- **定位：** 亚马逊蓝海选品工具，5 个类目（红外/家具/户外庭院/户外/宠物）
-- **数据源：** Amazon 搜索联想 + BSR 榜单（0 预算）
-- **输出：** HTML 日报 + JSON，cron 每工作日 09:30 推送到飞书
-- **预留：** 卖家精灵 MCP 接口（config 已留开关）
-- **代理端口：** 7897
-- **状态：** v1.0 跑通，BSR 解析可用
-- **Cron ID：** 99cfcf44
-- **今日 TOP3 推荐：** outdoor rugs 9x12 / outdoor cushion covers / infrared heaters for indoor use
+
 
 ### Circuit Diagram Recognition Skill（2026-07-16 完成 · 开源）
 - GitHub：https://github.com/LouieKeung-13/circuit-diagram-recognition.git
@@ -136,18 +127,20 @@
 - **当前状态：** v1.0 已完成，货代/工具等资源信息后期由姜姜补充
 - **品类覆盖：** 家居 + 红外（已标注），通用模板可扩展
 
-### Amazon Product Finder（2026-07-31 新建）
+### Amazon Product Finder（2026-07-31 完成）
 - **路径：** `projects/amazon-product-finder/`
 - **定位：** 亚马逊蓝海选品工具，5 个类目（红外/家具/户外庭院/户外/宠物）
 - **数据源：** Amazon 搜索联想 + BSR 榜单（0 预算）
-- **输出：** HTML 日报 + JSON，cronic 每工作日 09:30 推送到飞书
+- **输出：** HTML 日报 + JSON，cron 每工作日 09:30 推送到飞书
 - **预留：** 卖家精灵 MCP 接口（config 已留开关）
 - **代理端口：** 7897
-- **状态：** v1.0 跑通，待优化 BSR 解析精度 + 后续加 Keepa
+- **状态：** v1.0 跑通，BSR 解析可用
+- **Cron ID：** 99cfcf44
 - **今日 TOP3 推荐：** outdoor rugs 9x12 / outdoor cushion covers / infrared heaters for indoor use
 
 ## 已完成事项
 - Amazon Product Finder 项目建立 + Cron 自动化（2026-07-31）
+- **Cron 全量升级 + 时间表调整（2026-07-31）：** 5个任务从凌晨全部迁到工作日白天；模型从 2.0-flash 升级到 2.5-flash；Horizon 周报从 20:00 改为 17:30；每个任务均配 fallback；周六日不触发，周一统一补跑
 - github-backup 修复（2026-07-12）
 - 飞书插件版本同步 + 信任开关修复（2026-07-15）
 - Cron 修复：AIHOT 早报/周报、每周深度回顾（2026-07-07）
