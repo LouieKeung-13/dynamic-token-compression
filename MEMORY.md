@@ -1,5 +1,5 @@
 # MEMORY.md - 雅琳的长期记忆
-> 最后更新：2026-07-18 00:20（四项目 README 中英文双语化）
+> 最后更新：2026-07-31 23:22（Cron 全量升级 + Horizon 周报时间调整）
 ---
 
 ## 姜姜的偏好与约定
@@ -9,15 +9,17 @@
 - Telegram 对话整理保存到 `memory/` 目录，文件名格式：`YYYY-MM-DD_telegram-chat-log.md`
 
 ### 模型与配置
-- 主 agent（雅琳）默认：**Agnes 2.0 Flash**（fallback: rightcode/claude-opus-4-8）
-- 子 agent 统一 Flash 策略（2026-06-04 省钱优化）
+- 主 agent（雅琳）默认：**Agnes 2.5 Flash**（fallback: siliconflow/deepseek-ai/DeepSeek-V4-Flash）
 - Thinking 模式由姜姜在 WebChat 端自行管理
-- **2026-07-13 Cron 修复：**
-  - **融合日报（Horizon+AIHOT）**：移除 rightcode/claude-opus-4-8 fallback，新链 Agnes 2.0 Flash → 硅基 DeepSeek V4 Flash；payload timeoutSeconds 设为 0（不限时）
-  - **gbrain-sync**：移除 rightcode/claude-opus-4-8 fallback，新链 Agnes 2.0 Flash → 硅基 DeepSeek V4 Flash；payload timeoutSeconds 从 600 改为 0
-- **2026-07-16 融合日报 exec 修复：** "uv run horizon" 改为 ".venv\\Scripts\\python.exe -m src.main"（uv 不在 PATH）
-- **2026-07-16 新增：** `Horizon 科技周报`，每周五 20:00，只拉 Horizon（--hours 168，约 18-22 条），推送飞书；融合日报 cron 已取消
-- ⚠️ 更新 OpenClaw 前必须先 `openclaw config validate` + `openclaw doctor --fix`（2026-05-31 教训）
+- **2026-07-31 Cron 全量升级：**
+  - 所有凌晨任务的 payload.model 从 `agnes-ai/agnes-2.0-flash` → `agnes-ai/agnes-2.5-flash`
+  - **aihot 早报**：每天 08:00 → 工作日 09:00（周六日不触发，周一正常跑）
+  - **memory-dreaming**：每天 03:00 → 工作日 09:30（周六日不触发，周一补上周五）
+  - **github-backup**：每天 00:05 → 工作日 10:00（周六日不触发，周一补备上周五/六文件）
+  - **gbrain-sync**：每天 02:00 → 工作日 10:30（周六日不触发，周一补同步）
+  - **每周深度回顾**：每周一 00:05 → 每周一 11:00
+  - **Horizon 科技周报**：每周五 20:00 → 每周五 17:30，模型升级到 2.5-flash
+- ⚠️ agnes-ai/agnes-2.0-flash 已从 allowlist 移除，所有 cron 必须用 2.5-flash
 - 飞书回复前先 session_status 看 context 使用率，超 30% 温柔提醒姜姜可以 /reset
 
 ### OpenClaw v2026.7.1 升级记录（2026-07-14）
@@ -74,6 +76,17 @@
 
 ## 近期技术项目
 
+### Amazon Product Finder（2026-07-31 完成）
+- **路径：** `projects/amazon-product-finder/`
+- **定位：** 亚马逊蓝海选品工具，5 个类目（红外/家具/户外庭院/户外/宠物）
+- **数据源：** Amazon 搜索联想 + BSR 榜单（0 预算）
+- **输出：** HTML 日报 + JSON，cron 每工作日 09:30 推送到飞书
+- **预留：** 卖家精灵 MCP 接口（config 已留开关）
+- **代理端口：** 7897
+- **状态：** v1.0 跑通，BSR 解析可用
+- **Cron ID：** 99cfcf44
+- **今日 TOP3 推荐：** outdoor rugs 9x12 / outdoor cushion covers / infrared heaters for indoor use
+
 ### Circuit Diagram Recognition Skill（2026-07-16 完成 · 开源）
 - GitHub：https://github.com/LouieKeung-13/circuit-diagram-recognition.git
 - 默认 DashScope Qwen3.5-VL-Max，开源 Skill
@@ -110,8 +123,6 @@
 ## 遗留问题
 1. ARCHIVE 季度滚动检查：每季度末检查归档是否超 50KB
 
-## 当前项目
-
 ### 亚马逊跨境 SOP 项目（2026-07-29 建立）
 - **两个独立项目：**
   - `amazon-logistics-sop` — 物流全链路 SOP（一人版，通用模板）
@@ -125,20 +136,18 @@
 - **当前状态：** v1.0 已完成，货代/工具等资源信息后期由姜姜补充
 - **品类覆盖：** 家居 + 红外（已标注），通用模板可扩展
 
-## 当前项目
-
 ### Amazon Product Finder（2026-07-31 新建）
 - **路径：** `projects/amazon-product-finder/`
 - **定位：** 亚马逊蓝海选品工具，5 个类目（红外/家具/户外庭院/户外/宠物）
 - **数据源：** Amazon 搜索联想 + BSR 榜单（0 预算）
-- **输出：** HTML 日报（适合发给同事）+ JSON
+- **输出：** HTML 日报 + JSON，cronic 每工作日 09:30 推送到飞书
 - **预留：** 卖家精灵 MCP 接口（config 已留开关）
 - **代理端口：** 7897
 - **状态：** v1.0 跑通，待优化 BSR 解析精度 + 后续加 Keepa
-- **Cron：** 每周一至周五 09:30 自动运行（cron ID: 99cfcf44）
-- **Delivery：** 飞书推送至用户 ou_826e14c69b2ab0c2b487d7d77d193150
+- **今日 TOP3 推荐：** outdoor rugs 9x12 / outdoor cushion covers / infrared heaters for indoor use
 
 ## 已完成事项
+- Amazon Product Finder 项目建立 + Cron 自动化（2026-07-31）
 - github-backup 修复（2026-07-12）
 - 飞书插件版本同步 + 信任开关修复（2026-07-15）
 - Cron 修复：AIHOT 早报/周报、每周深度回顾（2026-07-07）
