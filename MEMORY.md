@@ -1,5 +1,5 @@
 # MEMORY.md - 雅琳的长期记忆
-> 最后更新：2026-07-31 23:23（Cron 全量升级 + Horizon 周报时间调整 + Amazon Product Finder 去重）
+> 最后更新：2026-07-31 23:23（Cron 全量升级 + Horizon 周报时间调整 + Amazon Product Finder 去重 + W31 周报）
 ---
 
 ## 姜姜的偏好与约定
