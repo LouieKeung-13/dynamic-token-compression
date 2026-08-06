@@ -114,6 +114,45 @@
 ## 遗留问题
 1. ARCHIVE 季度滚动检查：每季度末检查归档是否超 50KB
 
+## 2026-08-05 Amazon Product Finder 整体更新
+
+### 卖家精灵 MCP 接入（方案 B）
+- Python 脚本不再直接调 MCP（删除了 `_get_mcp_tool()` hack），改为 `--preload` 读取 agent 预存的 JSON
+- Agent 在 cron turn 里先调 `sellersprite__keyword_research` → 写 `sprite_preload.json` → `exec python main.py --preload`
+- 全失败时静默降级到纯搜索联想模式
+
+### 类目结构大改（依据你的手写树形图）
+- `Infrared` → `Light Therapy Products`
+- `Furniture` → `Household Supplies`
+- `Outdoor Patio` 拆为 `Outdoor` 的二级类目
+- `Outdoor` 保留，下含 `Outdoor Sport`（二级）、`Outdoor Patio`（二级→三级：庭院家具/地毯/装饰/靠垫/伞）
+- `Household Supplies` 下含 `Home & Kitchen → Kitchen & Dining` + `Health & Household → 6个三级`
+- `Pet Supplies` 保留不动
+- `CATEGORY_TREE` 存入 config.py 供后续扩展
+- 所有旧类目名（Infrared/Furniture/Outdoor Patio 作为一级）已清除
+
+### 日报展示格式更新
+- `report.html` 改为按一级类目分 5 个区块展示，每类目各取 30 条（总最多 150 条）
+- 每个区块支持纯 CSS 折叠/展开（`<input type=\"checkbox\">`）
+- 节日数据独立展示在 \"Holiday Events\" 区块，默认折叠
+- 类目展示语言从中文改为英文
+- HTML 注释过滤已加入联想词采集层
+
+### Cron 更新
+- 旧 cron ID `99cfcf44` 删除，新 cron ID `c0af0274`
+- 执行时间：工作日 09:30（Asia/Shanghai），周一至周五
+- Payload：两阶段（Stage 1 agent 调 MCP → Stage 2 exec 跑脚本）
+- Delivery 改为 `mode: none`，不推送飞书
+
+### 数据清洗
+- `load_preload_sprite()` 统一 MCP 数据字段名对齐脚本格式
+- BSR 域名映射同步删除旧类目
+- 三个旧类目名（Infrared/Furniture/Outdoor Patio as 一级）已从代码库清除
+
+### 未完成
+- 三级类目种子词尚未补充，需要姜姜后续给出
+- MCP 数据返回可能受卖家精灵服务端影响，cron 跑时有 1 次 MCP 返回了空数组（8月5日当月无匹配）
+
 ## 2026-08-04 修复记录
 ### 每周深度回顾 cron 路径修复
 - **问题**：cron payload 中写的是 `memory/MEMORY.md`，但实际文件在 workspace 根目录 `MEMORY.md`
