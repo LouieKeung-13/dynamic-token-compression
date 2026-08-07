@@ -76,6 +76,20 @@
 
 ## 近期技术项目
 
+### BuyerMind — 亚马逊用户画像洞察系统（2026-08-06~08-07 · 进行中）
+- **路径：** `projects/amazon-user-insights/`
+- **定位：** 亚马逊用户画像与购买动机洞察系统，回答"他们为什么买、为什么不买"，可交付给客户的标准产品
+- **品牌：** BuyerMind（Buyer 橙色 + Mind 灰色，Plus Jakarta Sans）
+- **架构：** 5 阶段 SOP（采集→语义挖掘→竞品审计→画像合成→交付）
+- **数据源：** 卖家精灵 MCP（review/keyword/detail/competitor）+ Reddit + Google Trends
+- **当前状态：** Phase 1-4 完成，Phase 5（HTML 渲染）待启动
+- **关键洞察（红光理疗品类，24 个 ASIN）：**
+  - 三大痛点：电池续航不足 / 做工质量差 / 发热问题
+  - 六大动机：关节疼痛缓解 / 便携 / 易用 / 皮肤改善 / 日常保健 / 康复恢复
+  - 三大场景：办公室 / 睡前放松 / 开车通勤
+  - 价格带：手腕带 $30-37 / 手套 $65-78 / 面罩 $95-130 / 护肩 $50-76 / 护膝 $37-50
+- **产出：** 4 个用户画像 + 14 条优化建议 + 6 个产品迭代机会
+
 
 
 ### Circuit Diagram Recognition Skill（2026-07-16 完成 · 开源）
@@ -178,16 +192,19 @@
 - **当前状态：** v1.0 已完成，货代/工具等资源信息后期由姜姜补充
 - **品类覆盖：** 家居 + 红外（已标注），通用模板可扩展
 
-### Amazon Product Finder（2026-07-31 完成）
+### Amazon Product Finder（2026-08-06 重构完成）
 - **路径：** `projects/amazon-product-finder/`
-- **定位：** 亚马逊蓝海选品工具，5 个类目（红外/家具/户外庭院/户外/宠物）
-- **数据源：** Amazon 搜索联想 + BSR 榜单（0 预算）
-- **输出：** HTML 日报 + JSON，cron 每工作日 09:30 推送到飞书
-- **预留：** 卖家精灵 MCP 接口（config 已留开关）
-- **代理端口：** 7897
-- **状态：** v1.0 跑通，BSR 解析可用
-- **Cron ID：** 99cfcf44
-- **今日 TOP3 推荐：** outdoor rugs 9x12 / outdoor cushion covers / infrared heaters for indoor use
+- **定位：** 亚马逊蓝海选品工具，5 个一级类目深度竞品调研
+- **类目：** Light Therapy Products / Home & Kitchen / Health & Household / Patio, Lawn & Garden / Pet Supplies
+- **数据源：** 纯卖家精灵 MCP（44 项功能），不再使用 Amazon 搜索联想或 BSR 爬取
+- **节点 ID（写死）：** Light Therapy → 3760901, Home & Kitchen → 1055398, Health & Household → 3760901, Patio, Lawn & Garden → 2972638011, Pet Supplies → 2619533011
+- **架构：** 5 个子 agent 并行，每类目 29 次 MCP 调用（关键词三角+类目画像+竞品验证+竞品弱项+Google趋势），每类目产出 10 个关键词
+- **输出：** HTML 日报（概览条+评分+竞品列表+差评关键词+差异化建议）+ JSON + 运行日志
+- **日志：** 自动写入 `logs/YYYY-MM-DD.log`，汇总每类目选品/否决/待关注数
+- **推送：** cron delivery announce 模式，跑完后自动推送摘要到飞书
+- **标准化脚本：** `write_sprite.py`（子 agent 写入）+ `merge_sprite.py`（主 agent 合并）
+- **状态：** v2.0 重构完成，全 Python 实现，cron 已停用
+- **Cron ID：** 6312f7bb（已停用）
 
 ## 已完成事项
 - Amazon Product Finder 项目建立 + Cron 自动化（2026-07-31）
