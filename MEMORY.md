@@ -1,5 +1,5 @@
 # MEMORY.md - 长期记忆
-> 最后更新：2026-08-10 09:30（周一 memory-dreaming · 提炼 8/5-8/7 事件）
+> 最后更新：2026-08-10 11:00（周一每周深度回顾 · 生成 W33 周报）
 ---
 
 ## 核心身份
@@ -123,10 +123,11 @@
 - **品类覆盖：** 家居 + 红外（已标注），通用模板可扩展
 
 ## 已完成事项
-- **Mark 身份重构**（2026-08-07）：SOUL/IDENTITY/USER.md 全量重写
-- **BuyerMind Phase 5**（2026-08-07）：导航栏重构+标准文档落盘
-- **GBrain 补丁修复**（2026-08-07）：版本 0.42.57.0
-- **Amazon Product Finder cron 停用**（2026-08-05~07）
+- **Mark 身份重构**（2026-08-07）：SOUL/IDENTITY/USER.md 全量重写，雅琳→Mark
+- **BuyerMind Phase 1-5 全完成**（2026-08-07）：20 ASIN 全量数据 + 导航栏重构 + BUYERMIND_STANDARDS.md 落盘
+- **BuyerMind 导航栏 v2 重构**（2026-08-07）：5 级面包屑 + subnavbar + report-nav-v2.html
+- **GBrain 补丁修复**（2026-08-07）：版本 0.42.57.0，创建 .gbrain-version 文件
+- **Amazon Product Finder cron 停用**（2026-08-05~07）：改为主 agent 手动触发
 - **Cron 全量升级 + 时间表调整**（2026-07-31）
 - github-backup 修复（2026-07-12）
 - 飞书插件版本同步 + 信任开关修复（2026-07-15）
@@ -142,3 +143,4 @@
 ## 遗留问题
 1. ARCHIVE 季度滚动检查：每季度末检查归档是否超 50KB
 2. Amazon Product Finder 三级类目种子词尚未补充
+3. BuyerMind Market Snapshot Row 3/Extra 指标替换：FBA占比→供需比、A+覆盖率→平均评分数/月新增评论/点击集中度
